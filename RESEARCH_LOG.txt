@@ -1,0 +1,54 @@
+DISTINCTION-001 - RESEARCH LOG AND RESUME POINT
+Date: 2 December 2026
+
+Objective inherited from the conversation:
+Pursue curiosity as the discovery and repair of provable missing distinctions.
+The user requested no conversations with other agents; no other agents were used.
+
+1. Reviewed primary literature. The general ingredients have predecessors in
+   counterexample-guided abstraction refinement, synthesis, and compression
+   progress. Historical novelty was therefore left unestablished.
+2. Built the exact cyclic XOR world. Exploratory complete pair-feature search
+   did not find the horizon-three obstruction at n=4..11; it found it at n=12.
+3. Recovered the seed pair with supports {0,1,4,6} and {0,1,3,7}. A subsequent
+   exact-pair literature check identified the known homometric/music-theoretic
+   pair. The project explicitly credits this prior work.
+4. Recorded PROTOCOL.json after that exploration and before the comparative
+   synthesis run. This is an internal pilot design, not an external preregistration.
+5. Completed a census of every state for n=1..16: 131,070 states total.
+6. Ran seven horizons, twenty seeds and two deterministic search variants:
+   280 runs, 140 paired comparisons. Both found the exact parity rules.
+7. Counted oracle updates and feature reads INCLUDING final certification.
+   Aggregate ledger/restart ratio: 0.9999141089148426. Each horizon had median
+   ratio 1.0. No meaningful computational advantage was established.
+8. Tested recovered rules on 863,744 unseen-size prediction cases. Zero failures.
+9. Added a separate collision-triggered repair demonstration: the two witness
+   states seeded the ledger. The search rejected 29 templates and certified
+   four-cell parity. This is a supplied-grammar demonstration, not autonomous
+   grammar invention, and is separate from the matched performance comparison.
+10. Ran a nonlinear control; all 128 supplied single-parity candidates failed.
+11. Wrote proofs for all ring sizes for the repair, and infinite families of
+    obstructions via periodic repetition and dyadic block expansion.
+12. Independently replayed the complete census and all transfer predictions
+    with list-cell dynamics and direct feature sums. Checked all recorded
+    canonical, triggered and nonlinear refutations; checked 20 lifted pairs.
+    Five deliberate evidence mutations were rejected. See verification.json.
+13. Built and visually inspected all six pages of the research note.
+
+CURRENT STATUS
+The deterministic pilot, proofs, evidence and report are complete. No LLM
+comparison or paid inference experiment was run. No public repository or
+publication was created. The code and complete raw results are in the package.
+
+NEXT SUBSTANTIVE QUESTION
+Can a single model, in hidden nonlinear worlds, propose a useful operator that
+was absent from the original feature language? The proposed study is specified
+in NEXT_EXPERIMENT.json. It is not running in the background and is not claimed
+as completed. A fair test must avoid answer leakage from this conversation.
+
+REPOSITORY PACKAGING
+User selected owner Bropdrop and title New Language. The existing repository
+was verified as Bropdrop/New-Language- (including the trailing hyphen), public
+and initially empty. The exact saved experiment package was recovered and all
+archived checksums verified after the workspace expired during browser sign-in.
+Repository documentation and a pinned-action verification workflow were added.

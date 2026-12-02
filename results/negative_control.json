@@ -1,0 +1,1622 @@
+{
+  "candidate_count": 128,
+  "counterexample_count": 1,
+  "feature_cell_reads": 6912,
+  "feature_evaluations": 128,
+  "full_verifications": 1,
+  "horizon": 1,
+  "initial_examples": [],
+  "mode": "ledger",
+  "n": 12,
+  "nonlinear": true,
+  "oracle_cell_updates": 12,
+  "oracle_queries": 1,
+  "prefiltered": 127,
+  "seed": 0,
+  "status": "grammar_exhausted",
+  "total_cell_work": 6924,
+  "trace": [
+    {
+      "candidate": [
+        0
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "scan",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        4
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        6
+      ],
+      "expected": 6,
+      "predicted": 0,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        4
+      ],
+      "expected": 6,
+      "predicted": 12,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        4
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        4
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        5
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        4,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        5
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        4,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        4,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        4,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        4,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 0,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        4,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 12,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        4,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        4,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        4,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        4,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 12,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        4,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "expected": 6,
+      "predicted": 12,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        4,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "expected": 6,
+      "predicted": 0,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 0,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 8,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    },
+    {
+      "candidate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expected": 6,
+      "predicted": 4,
+      "source": "ledger",
+      "word": 1560
+    }
+  ],
+  "wall_seconds": 0.0015540970016445499,
+  "winner": null
+}

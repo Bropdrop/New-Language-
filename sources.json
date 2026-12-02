@@ -1,0 +1,43 @@
+[
+  {
+    "id": "CEGAR",
+    "authors": "Edmund Clarke, Orna Grumberg, Somesh Jha, Yuan Lu and Helmut Veith",
+    "title": "Counterexample-Guided Abstraction Refinement for Symbolic Model Checking",
+    "year": 2003,
+    "url": "https://www.cs.cmu.edu/~emc/papers/Papers%20In%20Refereed%20Journals/Counterexample-guided%20abstraction%20refinement.pdf",
+    "relevance": "Prior art for iterative abstraction refinement; the paper identifies a preliminary CAV 2000 version."
+  },
+  {
+    "id": "CEGIS",
+    "authors": "Armando Solar-Lezama",
+    "title": "Program Synthesis By Sketching",
+    "year": 2008,
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/EECS-2008-176.html",
+    "relevance": "Prior art for synthesis with a validator that produces new counterexamples."
+  },
+  {
+    "id": "COMPRESSION",
+    "authors": "Juergen Schmidhuber",
+    "title": "Driven by Compression Progress",
+    "year": 2009,
+    "url": "https://people.idsia.ch/~juergen/driven2009.pdf",
+    "relevance": "Prior art connecting curiosity and improved prediction/compression. First preprint version 2008."
+  },
+  {
+    "id": "HOMOMETRY",
+    "authors": "Franck Jedrzejewski and Tom Johnson",
+    "title": "The Structure of Z-Related Sets",
+    "year": 2013,
+    "url": "https://arxiv.org/pdf/1304.6608",
+    "relevance": "Example 2 on PDF page 6 explicitly gives {0,1,3,7} and {0,1,4,6}. Theorem 3 covers preservation by repetition. The seed pair and repetition property are not novel here."
+  },
+  {
+    "id": "MOTIVATION",
+    "authors": "Weiyi Kong, Shiyang Lai, Jinghua Piao and James Evans",
+    "title": "Multi-large language model systems exhibit robust semantic collapse",
+    "year": 2026,
+    "url": "https://www.nature.com/articles/s42256-026-01345-2",
+    "accessible_listing": "https://www.nature.com/natmachintell/articles?year=2026",
+    "relevance": "Motivating screenshot supplied by the user. The publisher's listing was accessible; the full article URL was inaccessible to the browser retrieval tool. The present experiment is not a replication or refutation."
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "checks": 863744,
+  "failures": 0,
+  "per_size": [
+    {
+      "checks": 57344,
+      "exhaustive": true,
+      "failures": 0,
+      "n": 13
+    },
+    {
+      "checks": 114688,
+      "exhaustive": true,
+      "failures": 0,
+      "n": 14
+    },
+    {
+      "checks": 229376,
+      "exhaustive": true,
+      "failures": 0,
+      "n": 15
+    },
+    {
+      "checks": 458752,
+      "exhaustive": true,
+      "failures": 0,
+      "n": 16
+    },
+    {
+      "checks": 896,
+      "exhaustive": false,
+      "failures": 0,
+      "n": 17
+    },
+    {
+      "checks": 896,
+      "exhaustive": false,
+      "failures": 0,
+      "n": 31
+    },
+    {
+      "checks": 896,
+      "exhaustive": false,
+      "failures": 0,
+      "n": 64
+    },
+    {
+      "checks": 896,
+      "exhaustive": false,
+      "failures": 0,
+      "n": 127
+    }
+  ]
+}

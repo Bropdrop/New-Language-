@@ -1,0 +1,566 @@
+{
+  "census": [
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 2,
+      "horizon": 3,
+      "n": 1,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 2,
+      "states": 2,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 3,
+      "horizon": 3,
+      "n": 2,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 4,
+      "states": 4,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 4,
+      "horizon": 3,
+      "n": 3,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 8,
+      "states": 8,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 6,
+      "horizon": 3,
+      "n": 4,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 16,
+      "states": 16,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 8,
+      "horizon": 3,
+      "n": 5,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 32,
+      "states": 32,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 13,
+      "horizon": 3,
+      "n": 6,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 64,
+      "states": 64,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 18,
+      "horizon": 3,
+      "n": 7,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 128,
+      "states": 128,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 29,
+      "horizon": 3,
+      "n": 8,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 256,
+      "states": 256,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 46,
+      "horizon": 3,
+      "n": 9,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 512,
+      "states": 512,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 75,
+      "horizon": 3,
+      "n": 10,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 1024,
+      "states": 1024,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 0,
+      "feature_classes": 126,
+      "horizon": 3,
+      "n": 11,
+      "optimal_accuracy": 1.0,
+      "optimal_correct": 2048,
+      "states": 2048,
+      "unavoidable_errors": 0
+    },
+    {
+      "ambiguous_classes": 6,
+      "ambiguous_histograms": [
+        {
+          "features": [
+            4,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4
+          ],
+          "outcomes": {
+            "4": 24,
+            "8": 24
+          },
+          "representatives": {
+            "4": "110010100000",
+            "8": "110100010000"
+          }
+        },
+        {
+          "features": [
+            5,
+            6,
+            6,
+            6,
+            8,
+            6,
+            6
+          ],
+          "outcomes": {
+            "4": 12,
+            "8": 24
+          },
+          "representatives": {
+            "4": "110101100000",
+            "8": "111010010000"
+          }
+        },
+        {
+          "features": [
+            5,
+            6,
+            8,
+            6,
+            6,
+            6,
+            6
+          ],
+          "outcomes": {
+            "4": 24,
+            "8": 24
+          },
+          "representatives": {
+            "4": "110011010000",
+            "8": "111001001000"
+          }
+        },
+        {
+          "features": [
+            7,
+            6,
+            6,
+            6,
+            8,
+            6,
+            6
+          ],
+          "outcomes": {
+            "4": 12,
+            "8": 24
+          },
+          "representatives": {
+            "4": "111110010100",
+            "8": "111101101000"
+          }
+        },
+        {
+          "features": [
+            7,
+            6,
+            8,
+            6,
+            6,
+            6,
+            6
+          ],
+          "outcomes": {
+            "4": 24,
+            "8": 24
+          },
+          "representatives": {
+            "4": "110011110100",
+            "8": "111011011000"
+          }
+        },
+        {
+          "features": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4
+          ],
+          "outcomes": {
+            "4": 24,
+            "8": 24
+          },
+          "representatives": {
+            "4": "111110101100",
+            "8": "111101110100"
+          }
+        }
+      ],
+      "feature_classes": 201,
+      "horizon": 3,
+      "n": 12,
+      "optimal_accuracy": 0.970703125,
+      "optimal_correct": 3976,
+      "states": 4096,
+      "unavoidable_errors": 120
+    },
+    {
+      "ambiguous_classes": 4,
+      "feature_classes": 374,
+      "horizon": 3,
+      "n": 13,
+      "optimal_accuracy": 0.990478515625,
+      "optimal_correct": 8114,
+      "states": 8192,
+      "unavoidable_errors": 78
+    },
+    {
+      "ambiguous_classes": 24,
+      "feature_classes": 615,
+      "horizon": 3,
+      "n": 14,
+      "optimal_accuracy": 0.958984375,
+      "optimal_correct": 15712,
+      "states": 16384,
+      "unavoidable_errors": 672
+    },
+    {
+      "ambiguous_classes": 46,
+      "feature_classes": 1144,
+      "horizon": 3,
+      "n": 15,
+      "optimal_accuracy": 0.9578857421875,
+      "optimal_correct": 31388,
+      "states": 32768,
+      "unavoidable_errors": 1380
+    },
+    {
+      "ambiguous_classes": 116,
+      "feature_classes": 1876,
+      "horizon": 3,
+      "n": 16,
+      "optimal_accuracy": 0.943359375,
+      "optimal_correct": 61824,
+      "states": 65536,
+      "unavoidable_errors": 3712
+    }
+  ],
+  "experiment": "DISTINCTION-001",
+  "lift_checks": [
+    {
+      "block_factor": 1,
+      "horizon": 3,
+      "n": 12,
+      "outcomes": [
+        4,
+        8
+      ],
+      "repeats": 1
+    },
+    {
+      "block_factor": 1,
+      "horizon": 3,
+      "n": 24,
+      "outcomes": [
+        8,
+        16
+      ],
+      "repeats": 2
+    },
+    {
+      "block_factor": 1,
+      "horizon": 3,
+      "n": 36,
+      "outcomes": [
+        12,
+        24
+      ],
+      "repeats": 3
+    },
+    {
+      "block_factor": 1,
+      "horizon": 3,
+      "n": 84,
+      "outcomes": [
+        28,
+        56
+      ],
+      "repeats": 7
+    },
+    {
+      "block_factor": 2,
+      "horizon": 6,
+      "n": 24,
+      "outcomes": [
+        8,
+        16
+      ],
+      "repeats": 1
+    },
+    {
+      "block_factor": 2,
+      "horizon": 6,
+      "n": 48,
+      "outcomes": [
+        16,
+        32
+      ],
+      "repeats": 2
+    },
+    {
+      "block_factor": 2,
+      "horizon": 6,
+      "n": 72,
+      "outcomes": [
+        24,
+        48
+      ],
+      "repeats": 3
+    },
+    {
+      "block_factor": 2,
+      "horizon": 6,
+      "n": 168,
+      "outcomes": [
+        56,
+        112
+      ],
+      "repeats": 7
+    },
+    {
+      "block_factor": 4,
+      "horizon": 12,
+      "n": 48,
+      "outcomes": [
+        16,
+        32
+      ],
+      "repeats": 1
+    },
+    {
+      "block_factor": 4,
+      "horizon": 12,
+      "n": 96,
+      "outcomes": [
+        32,
+        64
+      ],
+      "repeats": 2
+    },
+    {
+      "block_factor": 4,
+      "horizon": 12,
+      "n": 144,
+      "outcomes": [
+        48,
+        96
+      ],
+      "repeats": 3
+    },
+    {
+      "block_factor": 4,
+      "horizon": 12,
+      "n": 336,
+      "outcomes": [
+        112,
+        224
+      ],
+      "repeats": 7
+    },
+    {
+      "block_factor": 8,
+      "horizon": 24,
+      "n": 96,
+      "outcomes": [
+        32,
+        64
+      ],
+      "repeats": 1
+    },
+    {
+      "block_factor": 8,
+      "horizon": 24,
+      "n": 192,
+      "outcomes": [
+        64,
+        128
+      ],
+      "repeats": 2
+    },
+    {
+      "block_factor": 8,
+      "horizon": 24,
+      "n": 288,
+      "outcomes": [
+        96,
+        192
+      ],
+      "repeats": 3
+    },
+    {
+      "block_factor": 8,
+      "horizon": 24,
+      "n": 672,
+      "outcomes": [
+        224,
+        448
+      ],
+      "repeats": 7
+    },
+    {
+      "block_factor": 16,
+      "horizon": 48,
+      "n": 192,
+      "outcomes": [
+        64,
+        128
+      ],
+      "repeats": 1
+    },
+    {
+      "block_factor": 16,
+      "horizon": 48,
+      "n": 384,
+      "outcomes": [
+        128,
+        256
+      ],
+      "repeats": 2
+    },
+    {
+      "block_factor": 16,
+      "horizon": 48,
+      "n": 576,
+      "outcomes": [
+        192,
+        384
+      ],
+      "repeats": 3
+    },
+    {
+      "block_factor": 16,
+      "horizon": 48,
+      "n": 1344,
+      "outcomes": [
+        448,
+        896
+      ],
+      "repeats": 7
+    }
+  ],
+  "witness": {
+    "features": [
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      4
+    ],
+    "horizon": 3,
+    "n": 12,
+    "repair_offsets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "states": [
+      {
+        "full_mismatches": [
+          0,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "initial": "110010100000",
+        "populations": [
+          4,
+          6,
+          6,
+          4
+        ],
+        "repair_count": 4,
+        "trajectory": [
+          "110010100000",
+          "010111100001",
+          "111000100011",
+          "001001100100"
+        ],
+        "word": 83
+      },
+      {
+        "full_mismatches": [
+          0,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "initial": "110100010000",
+        "populations": [
+          4,
+          6,
+          6,
+          8
+        ],
+        "repair_count": 8,
+        "trajectory": [
+          "110100010000",
+          "011100110001",
+          "100101010011",
+          "101111110100"
+        ],
+        "word": 139
+      }
+    ]
+  }
+}

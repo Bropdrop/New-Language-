@@ -1,0 +1,301 @@
+{
+  "aggregate_ledger_work": 53365332,
+  "aggregate_restart_work": 53369916,
+  "aggregate_total_work_ratio": 0.9999141089148426,
+  "benchmark": [
+    {
+      "horizon": 1,
+      "max_total_work_ratio": 1.0,
+      "median_feature_evaluation_ratio": 1.0,
+      "median_total_work_ratio": 1.0,
+      "min_total_work_ratio": 1.0
+    },
+    {
+      "horizon": 2,
+      "max_total_work_ratio": 1.0001220405174518,
+      "median_feature_evaluation_ratio": 1.0,
+      "median_total_work_ratio": 1.0,
+      "min_total_work_ratio": 0.9998779818192911
+    },
+    {
+      "horizon": 3,
+      "max_total_work_ratio": 1.0,
+      "median_feature_evaluation_ratio": 1.0,
+      "median_total_work_ratio": 1.0,
+      "min_total_work_ratio": 0.9987148315387288
+    },
+    {
+      "horizon": 4,
+      "max_total_work_ratio": 1.000081330568094,
+      "median_feature_evaluation_ratio": 1.0,
+      "median_total_work_ratio": 1.0,
+      "min_total_work_ratio": 0.9997560777298967
+    },
+    {
+      "horizon": 5,
+      "max_total_work_ratio": 1.0003511235955056,
+      "median_feature_evaluation_ratio": 1.0,
+      "median_total_work_ratio": 1.0,
+      "min_total_work_ratio": 0.9989736664415935
+    },
+    {
+      "horizon": 6,
+      "max_total_work_ratio": 1.0002918997810752,
+      "median_feature_evaluation_ratio": 1.0,
+      "median_total_work_ratio": 1.0,
+      "min_total_work_ratio": 0.9989549409420114
+    },
+    {
+      "horizon": 7,
+      "max_total_work_ratio": 1.0025381526104418,
+      "median_feature_evaluation_ratio": 1.0,
+      "median_total_work_ratio": 1.0,
+      "min_total_work_ratio": 0.9967404219788689
+    }
+  ],
+  "benchmark_paired_comparisons": 140,
+  "benchmark_runs": 280,
+  "canonical_solutions": {
+    "1": [
+      0,
+      1
+    ],
+    "2": [
+      0,
+      2
+    ],
+    "3": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "4": [
+      0,
+      4
+    ],
+    "5": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "6": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "7": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "elapsed_seconds": 5.384510691001196,
+  "experiment": "DISTINCTION-001",
+  "model_calls": 0,
+  "negative_control_status": "grammar_exhausted",
+  "paid_inference_calls": 0,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "protocol_sha256": "92c37697e679c223d72930430ca6df624eff5873e3d5397ede98047e2bb1b404",
+  "python": "3.12.16",
+  "ring12": {
+    "ambiguous_classes": 6,
+    "ambiguous_histograms": [
+      {
+        "features": [
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4
+        ],
+        "outcomes": {
+          "4": 24,
+          "8": 24
+        },
+        "representatives": {
+          "4": "110010100000",
+          "8": "110100010000"
+        }
+      },
+      {
+        "features": [
+          5,
+          6,
+          6,
+          6,
+          8,
+          6,
+          6
+        ],
+        "outcomes": {
+          "4": 12,
+          "8": 24
+        },
+        "representatives": {
+          "4": "110101100000",
+          "8": "111010010000"
+        }
+      },
+      {
+        "features": [
+          5,
+          6,
+          8,
+          6,
+          6,
+          6,
+          6
+        ],
+        "outcomes": {
+          "4": 24,
+          "8": 24
+        },
+        "representatives": {
+          "4": "110011010000",
+          "8": "111001001000"
+        }
+      },
+      {
+        "features": [
+          7,
+          6,
+          6,
+          6,
+          8,
+          6,
+          6
+        ],
+        "outcomes": {
+          "4": 12,
+          "8": 24
+        },
+        "representatives": {
+          "4": "111110010100",
+          "8": "111101101000"
+        }
+      },
+      {
+        "features": [
+          7,
+          6,
+          8,
+          6,
+          6,
+          6,
+          6
+        ],
+        "outcomes": {
+          "4": 24,
+          "8": 24
+        },
+        "representatives": {
+          "4": "110011110100",
+          "8": "111011011000"
+        }
+      },
+      {
+        "features": [
+          8,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4
+        ],
+        "outcomes": {
+          "4": 24,
+          "8": 24
+        },
+        "representatives": {
+          "4": "111110101100",
+          "8": "111101110100"
+        }
+      }
+    ],
+    "feature_classes": 201,
+    "horizon": 3,
+    "n": 12,
+    "optimal_accuracy": 0.970703125,
+    "optimal_correct": 3976,
+    "states": 4096,
+    "unavoidable_errors": 120
+  },
+  "ring16": {
+    "ambiguous_classes": 116,
+    "feature_classes": 1876,
+    "horizon": 3,
+    "n": 16,
+    "optimal_accuracy": 0.943359375,
+    "optimal_correct": 61824,
+    "states": 65536,
+    "unavoidable_errors": 3712
+  },
+  "scope": "Deterministic program-synthesis pilot with a supplied parity grammar; no LLM creativity test.",
+  "smallest_obstruction_n_in_exhaustive_range": 12,
+  "transfer": {
+    "checks": 863744,
+    "failures": 0,
+    "per_size": [
+      {
+        "checks": 57344,
+        "exhaustive": true,
+        "failures": 0,
+        "n": 13
+      },
+      {
+        "checks": 114688,
+        "exhaustive": true,
+        "failures": 0,
+        "n": 14
+      },
+      {
+        "checks": 229376,
+        "exhaustive": true,
+        "failures": 0,
+        "n": 15
+      },
+      {
+        "checks": 458752,
+        "exhaustive": true,
+        "failures": 0,
+        "n": 16
+      },
+      {
+        "checks": 896,
+        "exhaustive": false,
+        "failures": 0,
+        "n": 17
+      },
+      {
+        "checks": 896,
+        "exhaustive": false,
+        "failures": 0,
+        "n": 31
+      },
+      {
+        "checks": 896,
+        "exhaustive": false,
+        "failures": 0,
+        "n": 64
+      },
+      {
+        "checks": 896,
+        "exhaustive": false,
+        "failures": 0,
+        "n": 127
+      }
+    ]
+  },
+  "version": "0.1.0"
+}

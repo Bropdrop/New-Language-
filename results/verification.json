@@ -1,0 +1,19 @@
+{
+  "canonical_candidate_refutations": 239,
+  "elapsed_seconds": 8.311885277998954,
+  "implementation": "Separate list-cell dynamics and direct sums; imports none of world.py, synthesis.py or run_experiment.py.",
+  "independent_census_states": 131070,
+  "independent_transfer_checks": 863744,
+  "lifted_certificates": 20,
+  "mutations_rejected": [
+    "altered future population",
+    "missing distance",
+    "changed initial cell",
+    "incorrect repair",
+    "false perfect pairwise accuracy"
+  ],
+  "nonlinear_candidate_refutations": 128,
+  "proof_status": "Executable finite verification plus separate written general proofs; no Lean or other proof-assistant compilation.",
+  "status": "PASS",
+  "triggered_repair_refutations": 29
+}

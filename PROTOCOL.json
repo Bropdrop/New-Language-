@@ -1,0 +1,23 @@
+{
+  "experiment": "DISTINCTION-001",
+  "version": "0.1.0",
+  "date": "2026-12-02",
+  "status": "Internal pilot protocol recorded after the exploratory collision search, before the comparative synthesis run; not an external preregistration.",
+  "world": "Binary cyclic arrays; synchronous x_i <- x_i XOR x_(i+1).",
+  "primary_question": "Can exact representation failures identify a necessary change of feature family and yield a compact, independently checked repair?",
+  "representation": "Population and cyclic mismatch counts at every separation, aggregated over positions.",
+  "exhaustive_ring_sizes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+  "obstruction_horizon": 3,
+  "synthesis_ring_size": 12,
+  "synthesis_horizons": [1, 2, 3, 4, 5, 6, 7],
+  "grammar": "P_A(x) = count of odd parities on translates of A; A contains 0 and is a subset of {0,...,7}. All 128 templates are available, ordered by arity then span; ties are seeded permutations.",
+  "strategies": ["ledger", "restart"],
+  "strategy_difference": "ledger checks saved counterexamples first; restart scans the same seeded permutation of states for each candidate. Both cache oracle labels and use identical candidate orders.",
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "work_accounting": "Uncached oracle cell updates plus feature cell reads; includes the successful candidate's full finite-domain certification. Report oracle queries, feature evaluations, reads, updates and wall time separately. Python/control/memory costs are not represented by the work proxy.",
+  "transfer_exhaustive_ring_sizes": [13, 14, 15, 16],
+  "transfer_sampled_ring_sizes": [17, 31, 64, 127],
+  "transfer_samples_per_size": 128,
+  "negative_control": "Apply the same parity grammar to the one-step population of x_(i-1) XOR (x_i OR x_(i+1)); report grammar exhaustion.",
+  "limits": "A deterministic synthesis pilot with an author-supplied grammar. No LLM arms, free-form creativity comparison, weight training, paid inference, novelty claim, or conclusion about subjective curiosity. Exact finite certification is distinguished from the written general proofs."
+}

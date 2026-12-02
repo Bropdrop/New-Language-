@@ -1,0 +1,135 @@
+DISTINCTION-001: EXACT CLAIMS AND PROOFS
+2 December 2026 | Pilot v0.1.0
+
+Status: mathematical exposition plus independently replayed finite computations.
+No proof-assistant compilation is claimed. Historical novelty is not established.
+The seed homometric pair and the general synthesis tradition have prior literature.
+
+1. DEFINITIONS
+
+Let n >= 1 and x belong to {0,1}^n, with indices interpreted modulo n.
+F(x)_i = x_i XOR x_(i+1), with synchronous update.
+W(x) = sum_i x_i.
+D_d(x) = sum_i (x_i XOR x_(i+d)).
+Phi(x) = (W(x), D_1(x), ..., D_floor(n/2)(x)).
+The prediction target is Y_h(x) = W(F^h(x)).
+P_A(x) = sum_i XOR_{a in A} x_(i+a).
+Each repeated offset is included with multiplicity in XOR; offsets that coincide
+modulo a small n cancel in pairs. These are counts over positions, not the full
+labelled values of all pairs of cells.
+
+Phi determines every aggregated binary pair table at every cyclic separation.
+Indeed D_(n-d)=D_d. At distance d, the counts of 10 and 01 are both D_d/2 because
+the two marginals have the same W. Thus count(11)=W-D_d/2 and
+count(00)=n-W-D_d/2. All pair statistics in this claim are translation-aggregated.
+
+2. REPRESENTATION OBSTRUCTION
+
+If Phi(a)=Phi(b) and Y(a)!=Y(b), there is no function g such that
+g(Phi(x))=Y(x) for every x. Proof: the input of g is equal for a and b, so its
+output must be equal too. It cannot equal two different target values.
+
+The same obstruction applies to a randomized predictor's expected exact-match
+accuracy on a balanced distribution on this pair: its output distribution is
+the same for both cases, so average accuracy cannot exceed 1/2.
+This assumes the predictor receives only Phi, the fixed n, and the task; extra
+state measurements or a trajectory can supply information excluded by Phi.
+
+For n=12 use the following strings, with position zero at the left:
+a = 110010100000, with support {0,1,4,6};
+b = 110100010000, with support {0,1,3,7}.
+Both have W=4 and (D_1,...,D_6)=(6,6,6,6,6,4).
+Their population trajectories through tick three are respectively
+(4,6,6,4) and (4,6,6,8).
+Therefore Y_3 is not any function of the complete aggregated pair representation.
+
+The pair itself is known in homometry and music theory. See Jedrzejewski and
+Johnson, The Structure of Z-Related Sets (2013), Example 2 on PDF page 6.
+The claim here is its verified use as a representation obstruction for this
+specific dynamical prediction task. This is not a priority claim for the pair.
+
+3. EXACT FINITE ACCURACY CEILING
+
+Under the uniform distribution on all 2^n initial strings, partition the strings
+by Phi. For a feature class C and target value y, let N(C,y) be its frequency.
+An optimal exact-match predictor must choose a most frequent y for each C.
+Its maximum number of correct predictions is sum_C max_y N(C,y).
+This proves optimality for every deterministic function of Phi, including any
+arbitrarily complicated downstream model. Randomization cannot improve the mean.
+
+Independent exhaustive enumeration finds, at n=12, 201 feature classes, six
+ambiguous classes, and 3976 correct states out of 4096 at best. The unavoidable
+error count is 120; maximum accuracy is 97.0703125 percent. At n=16 the maximum
+is 61824/65536 = 94.3359375 percent. These are exact uniform-distribution ceilings,
+not performance measurements from a trained classifier.
+
+All states for n=1,...,11 were checked and there is no obstruction for this
+particular horizon and representation. Thus n=12 is the minimum positive ring
+length for this particular failure, conditional on the executable exhaustive
+verification. The census also covers every state through n=16.
+
+4. EXACT REPAIR AND THE GENERAL LINEAR IDENTITY
+
+Over the field of two elements, F=I+S where S shifts a sequence by one cell.
+The commuting-operator binomial identity gives
+F^h = sum_{j=0}^h (binomial(h,j) mod 2) S^j.
+Consequently Y_h(x)=P_Ah(x), where A_h is the set of j with odd binomial(h,j).
+For h=3, A_3={0,1,2,3}. This proves the four-cell parity repair for every n,
+not merely the sizes used to select and test it.
+
+Equivalently, if h has binary digits h_k, repeated squaring gives
+(1+z)^h = product_{k:h_k=1} (1+z^(2^k)) in F_2[z].
+The surviving exponents are exactly the binary submasks of h.
+In particular A_(2^k)={0,2^k}. This is elementary characteristic-two algebra,
+not a newly claimed theorem. The solver recovered the following supports from
+its supplied template grammar; the independent verifier checks them by binomial
+coefficients rather than importing the solver's symbolic implementation:
+h=1: {0,1}; h=2: {0,2}; h=3: {0,1,2,3}; h=4: {0,4};
+h=5: {0,1,4,5}; h=6: {0,2,4,6}; h=7: {0,1,2,3,4,5,6,7}.
+
+Nothing in the obstruction proves that a four-cell parity count is the only
+possible repair or that no other kind of smaller representation could work.
+It proves that the OLD complete pair-statistics representation cannot work.
+
+5. ARBITRARILY LARGE RINGS BY PERIODIC REPETITION
+
+Let R_m repeat a length-12 string m times, for integer m>=1.
+Then W(R_m x)=m W(x), and for any displacement d,
+D_d(R_m x)=m D_(d mod 12)(x).
+Also F(R_m x)=R_m(F(x)), since every local neighbourhood repeats.
+Thus the repeated pair has identical complete pair statistics on n=12m, while
+Y_3(R_m a)=4m and Y_3(R_m b)=8m.
+The obstruction therefore holds on infinitely many ring lengths.
+Preservation of homometry by repetition has prior literature: Jedrzejewski and
+Johnson (2013), Theorem 3. The calculation above includes the dynamical target.
+
+6. ARBITRARILY LONG HORIZONS BY DYADIC BLOCK EXPANSION
+
+Let B_q replace each bit by a block of q identical bits, where q=2^k, k>=0.
+For a displacement d=u q+r with 0<=r<q,
+D_d(B_q x)=(q-r)D_u(x)+r D_(u+1)(x).
+Proof: in each source block, q-r starting positions land in block i+u, and
+r starting positions land in block i+u+1. This counts every pair exactly once.
+Hence equal complete pair spectra remain equal after block expansion.
+
+In characteristic two, F^q=I+S^q. Since a shift by q moves one entire block,
+F^q B_q=B_q F. Iterating three times gives F^(3q)B_q=B_q F^3.
+Combining block expansion and m-fold repetition therefore gives a collision at
+n=12mq, horizon h=3q, with outcomes 4mq and 8mq, for every m>=1 and q=2^k.
+Twenty finite instances were independently checked as implementation checks;
+the general statement follows from the algebraic proof, not from those samples.
+
+7. WHAT THE COMPUTATION DOES AND DOES NOT ESTABLISH
+
+The implementation finds a certified representational failure and a compact
+repair in an author-supplied finite parity language. It does not autonomously
+invent its initial grammar, choose its own universe, or establish LLM creativity.
+The primary positive results are the exact obstruction, repair and transfer.
+The ledger-vs-restart comparison is effectively a tie once all certification
+work is counted. It does not support a general efficiency advantage.
+
+The nonlinear control exhausts all 128 single-parity templates. It proves that
+no template in THAT finite grammar matches every 12-cell input for that control.
+It does not prove impossibility for other feature languages or all nonlinear
+worlds. A future stronger experiment must allow genuinely different operators
+and evaluate a single model on hidden worlds with full compute accounting.

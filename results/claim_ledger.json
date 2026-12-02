@@ -1,0 +1,11 @@
+[
+  {"claim":"Equal complete aggregated pair statistics can hide different three-step populations.","status":"VERIFIED","basis":"Explicit 12-cell witness, separately replayed."},
+  {"claim":"The old pair representation can achieve at most 3976/4096 uniform accuracy on 12-cell inputs.","status":"VERIFIED_FINITE","basis":"Exact feature-class histogram and independent census."},
+  {"claim":"Four-cell parity predicts the third-step population for every ring size.","status":"WRITTEN_PROOF_AND_FINITE_REPLAY","basis":"F=I+S over F_2 and binomial expansion; not proof-assistant compiled."},
+  {"claim":"Obstructions exist for n=12*m*2^k and horizon=3*2^k, for all positive m and nonnegative k.","status":"WRITTEN_PROOF_AND_SAMPLE_CHECKS","basis":"Periodic repetition, block mismatch formula and F^(2^k)=I+S^(2^k)."},
+  {"claim":"The seven recovered rules passed 863744 predictions on unseen ring sizes.","status":"VERIFIED_FINITE","basis":"Full independent replay; 860160 exhaustive and 3584 sampled cases."},
+  {"claim":"Counterexample memory gives a meaningful speed advantage in this pilot.","status":"NOT_SUPPORTED","basis":"Aggregate cell-work saving about 0.008589 percent; per-horizon median ratios all 1.0."},
+  {"claim":"The existing finite single-parity grammar handles the nonlinear control.","status":"REFUTED_FOR_THIS_GRAMMAR_AND_DOMAIN","basis":"One independently checked counterexample for each of 128 candidates."},
+  {"claim":"This work establishes a new historical theory of curiosity or a new homometric pair.","status":"NOT_CLAIMED","basis":"Relevant prior literature identified and credited."},
+  {"claim":"A language model autonomously invented a new feature language in this experiment.","status":"NOT_TESTED","basis":"Deterministic search over supplied templates; no LLM experimental arms."}
+]

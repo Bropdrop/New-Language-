@@ -1,0 +1,12 @@
+{
+  "status": "PROPOSED_NOT_RUN",
+  "goal": "Test whether a single model can identify a representation failure and propose a genuinely different compact feature language in hidden worlds.",
+  "rationale": "The present exact results support representation repair but not a computational advantage of counterexample memory or a claim of LLM creativity.",
+  "agents": "One model per independent run; no dialogue or communication between agents.",
+  "world_families": ["nonlinear local Boolean dynamics", "small deterministic finite-state processes", "graph transformations with exact bounded checkers"],
+  "arms": ["missing-distinction certificates plus persistent evidence", "same model and evidence budget with unrestricted exploration", "random experiment selection under the same total budget"],
+  "controls": ["identical model version and decoding settings", "equal total token, checker, oracle and execution budgets", "precommitted seeds and worlds held out from prompt development", "all retries and rejected proposals charged", "family-level holdout rather than only larger examples", "measure novelty relative to supplied primitives and task examples"],
+  "metrics": ["held-out prediction accuracy", "description length including all new operators and interpreter changes", "total discovery plus certification work", "valid family-insufficiency certificates", "successful repairs requiring operators absent from the initial feature language"],
+  "failure_criteria": ["no reliable gain over equal-budget controls", "success depends on leaking the true dynamics or answer templates", "new concepts reduce to case-specific lookup tables", "claims fail independent replay"],
+  "current_boundary": "No API trial was run in this milestone. This file is an explicit future protocol, not evidence of completed model experimentation."
+}
