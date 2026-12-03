@@ -1,0 +1,77 @@
+{
+  "altered_allocation": "mismatch in allocation commitment",
+  "altered_frozen_submission": "different frozen records",
+  "computation_limits": [
+    "candidate_literal_visits",
+    "contrast_coordinates",
+    "edge_tests",
+    "matrix_updates",
+    "orbit_rotations",
+    "partner_tests",
+    "priority_hashes",
+    "profile_literal_visits",
+    "rank_cells",
+    "signature_states",
+    "witness_tests"
+  ],
+  "fabricated_success": "mismatch in all verdicts and splits",
+  "false_label": "refuted",
+  "forbidden_oracle": "invalid_input",
+  "omit_f2": [
+    [
+      6,
+      8,
+      8,
+      4,
+      8,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      8,
+      8,
+      4,
+      8,
+      8,
+      0,
+      0,
+      -2
+    ]
+  ],
+  "omitted_reserved_length": "mismatch in certification scope",
+  "profile_only": "equal labels",
+  "query_and_request_limits": [
+    32,
+    40
+  ],
+  "renamed_triple": "no information added",
+  "repeated_global_orbit": "mismatch in independent selection and actual population",
+  "unreachable_query_length": {
+    "classes": 299,
+    "states": 4096,
+    "unequal_target_pairs": 0
+  },
+  "witness_only_fit": {
+    "development": {
+      "checked": 4098,
+      "errors": 2,
+      "first": [
+        "0",
+        1,
+        -10
+      ]
+    },
+    "reserved": {
+      "checked": 16384,
+      "errors": 16384,
+      "first": [
+        "00000000000000",
+        14,
+        16
+      ]
+    }
+  }
+}
