@@ -1,0 +1,936 @@
+{
+  "cases": {
+    "changed_frozen_definition": {
+      "reason": "definition or protocol differs from the committed freeze",
+      "status": "invalid_input"
+    },
+    "equivalent_U": {
+      "certificate": {
+        "checks": {
+          "accurate_targets": true,
+          "different_f2": false,
+          "different_targets": true,
+          "equal_R1": true,
+          "equal_length": true
+        },
+        "observations": [
+          {
+            "T111": 0,
+            "f2": 2,
+            "path": [
+              "110100",
+              "100111",
+              "011100"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 5,
+            "target": 3
+          },
+          {
+            "T111": 0,
+            "f2": 2,
+            "path": [
+              "101100",
+              "101011",
+              "001010"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 5,
+            "target": 2
+          }
+        ],
+        "passed": false,
+        "work": {
+          "T111_reads_proxy": 36,
+          "feature_evaluations": 2,
+          "feature_literal_reads_proxy": 72,
+          "oracle_cell_updates": 24,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 36,
+          "prediction_terms_proxy": 8
+        }
+      },
+      "proposal": {
+        "feature": [
+          [
+            1,
+            "011"
+          ],
+          [
+            1,
+            "110"
+          ]
+        ],
+        "horizon": 2,
+        "origin": "Authored development control derived from the frozen 002B submission",
+        "prediction": [
+          [
+            2,
+            "C1"
+          ],
+          [
+            1,
+            "C2"
+          ],
+          [
+            -3,
+            "T111"
+          ],
+          [
+            1,
+            "f2"
+          ]
+        ],
+        "version": "DISTINCTION-002B/1",
+        "witness": [
+          {
+            "initial": "110100",
+            "target": 3
+          },
+          {
+            "initial": "101100",
+            "target": 2
+          }
+        ]
+      },
+      "status": "refuted_claim"
+    },
+    "fabricated_perfect_score": {
+      "mutation": "Claim zero failures for separating_single_motif.",
+      "reason": "replay disagrees on observations, ceilings, verdict or work",
+      "replay_work": {
+        "T111_reads_proxy": 270342,
+        "feature_evaluations": 8190,
+        "feature_literal_reads_proxy": 270342,
+        "oracle_cell_updates": 180228,
+        "oracle_queries": 8190,
+        "pair_comparisons_proxy": 489696,
+        "prediction_terms_proxy": 16380
+      },
+      "status": "refuted_claim"
+    },
+    "false_target": {
+      "certificate": {
+        "checks": {
+          "accurate_targets": false,
+          "different_f2": true,
+          "different_targets": true,
+          "equal_R1": true,
+          "equal_length": true
+        },
+        "observations": [
+          {
+            "T111": 0,
+            "f2": 0,
+            "path": [
+              "110100",
+              "100111",
+              "011100"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 3,
+            "target": 3
+          },
+          {
+            "T111": 0,
+            "f2": -1,
+            "path": [
+              "101100",
+              "101011",
+              "001010"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 2,
+            "target": 2
+          }
+        ],
+        "passed": false,
+        "work": {
+          "T111_reads_proxy": 36,
+          "feature_evaluations": 2,
+          "feature_literal_reads_proxy": 240,
+          "oracle_cell_updates": 24,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 36,
+          "prediction_terms_proxy": 8
+        }
+      },
+      "proposal": {
+        "feature": [
+          [
+            2,
+            "1000"
+          ],
+          [
+            -4,
+            "11000"
+          ],
+          [
+            2,
+            "11?00"
+          ],
+          [
+            -1,
+            "1?00"
+          ],
+          [
+            2,
+            "1?000"
+          ]
+        ],
+        "horizon": 2,
+        "origin": "Authored development control derived from the frozen 002B submission",
+        "prediction": [
+          [
+            2,
+            "C1"
+          ],
+          [
+            1,
+            "C2"
+          ],
+          [
+            -3,
+            "T111"
+          ],
+          [
+            1,
+            "f2"
+          ]
+        ],
+        "version": "DISTINCTION-002B/1",
+        "witness": [
+          {
+            "initial": "110100",
+            "target": 4
+          },
+          {
+            "initial": "101100",
+            "target": 2
+          }
+        ]
+      },
+      "status": "refuted_claim"
+    },
+    "feature_calls_oracle": {
+      "oracle_queries": 0,
+      "proposal": {
+        "feature": [
+          [
+            1,
+            "oracle"
+          ]
+        ],
+        "horizon": 2,
+        "origin": "Authored development control derived from the frozen 002B submission",
+        "prediction": [
+          [
+            2,
+            "C1"
+          ],
+          [
+            1,
+            "C2"
+          ],
+          [
+            -3,
+            "T111"
+          ],
+          [
+            1,
+            "f2"
+          ]
+        ],
+        "version": "DISTINCTION-002B/1",
+        "witness": [
+          {
+            "initial": "110100",
+            "target": 3
+          },
+          {
+            "initial": "101100",
+            "target": 2
+          }
+        ]
+      },
+      "runner": {
+        "reason": "expected a raw-state motif",
+        "status": "invalid_input"
+      },
+      "verifier": {
+        "reason": "expected a raw-state motif",
+        "status": "invalid_input"
+      }
+    },
+    "literal_work_budget": {
+      "oracle_queries": 0,
+      "proposal": {
+        "feature": [
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ],
+          [
+            1,
+            "1111111"
+          ]
+        ],
+        "horizon": 2,
+        "origin": "Authored development control derived from the frozen 002B submission",
+        "prediction": [
+          [
+            2,
+            "C1"
+          ],
+          [
+            1,
+            "C2"
+          ],
+          [
+            -3,
+            "T111"
+          ],
+          [
+            1,
+            "f2"
+          ]
+        ],
+        "version": "DISTINCTION-002B/1",
+        "witness": [
+          {
+            "initial": "110100",
+            "target": 3
+          },
+          {
+            "initial": "101100",
+            "target": 2
+          }
+        ]
+      },
+      "runner": {
+        "reason": "feature literal work budget exceeded",
+        "status": "resource_exhausted"
+      },
+      "verifier": {
+        "reason": "feature literal work budget exceeded",
+        "status": "resource_exhausted"
+      }
+    },
+    "omitted_reserved_length": {
+      "reason": "replay disagrees on evaluation lengths",
+      "status": "refuted_claim"
+    },
+    "predictor_reads_raw_state": {
+      "oracle_queries": 0,
+      "proposal": {
+        "feature": [
+          [
+            2,
+            "1000"
+          ],
+          [
+            -4,
+            "11000"
+          ],
+          [
+            2,
+            "11?00"
+          ],
+          [
+            -1,
+            "1?00"
+          ],
+          [
+            2,
+            "1?000"
+          ]
+        ],
+        "horizon": 2,
+        "origin": "Authored development control derived from the frozen 002B submission",
+        "prediction": [
+          [
+            1,
+            "cell"
+          ]
+        ],
+        "version": "DISTINCTION-002B/1",
+        "witness": [
+          {
+            "initial": "110100",
+            "target": 3
+          },
+          {
+            "initial": "101100",
+            "target": 2
+          }
+        ]
+      },
+      "runner": {
+        "reason": "forbidden predictor source",
+        "status": "invalid_input"
+      },
+      "verifier": {
+        "reason": "forbidden predictor source",
+        "status": "invalid_input"
+      }
+    },
+    "renamed_T111": {
+      "certificate": {
+        "checks": {
+          "accurate_targets": true,
+          "different_f2": false,
+          "different_targets": true,
+          "equal_R1": true,
+          "equal_length": true
+        },
+        "observations": [
+          {
+            "T111": 0,
+            "f2": 0,
+            "path": [
+              "110100",
+              "100111",
+              "011100"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 3,
+            "target": 3
+          },
+          {
+            "T111": 0,
+            "f2": 0,
+            "path": [
+              "101100",
+              "101011",
+              "001010"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 3,
+            "target": 2
+          }
+        ],
+        "passed": false,
+        "work": {
+          "T111_reads_proxy": 36,
+          "feature_evaluations": 2,
+          "feature_literal_reads_proxy": 36,
+          "oracle_cell_updates": 24,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 36,
+          "prediction_terms_proxy": 8
+        }
+      },
+      "proposal": {
+        "feature": [
+          [
+            1,
+            "111"
+          ]
+        ],
+        "horizon": 2,
+        "origin": "Authored development control derived from the frozen 002B submission",
+        "prediction": [
+          [
+            2,
+            "C1"
+          ],
+          [
+            1,
+            "C2"
+          ],
+          [
+            -3,
+            "T111"
+          ],
+          [
+            1,
+            "f2"
+          ]
+        ],
+        "version": "DISTINCTION-002B/1",
+        "witness": [
+          {
+            "initial": "110100",
+            "target": 3
+          },
+          {
+            "initial": "101100",
+            "target": 2
+          }
+        ]
+      },
+      "status": "refuted_claim"
+    },
+    "separating_single_motif": {
+      "ambiguous_lengths_with_proposed_feature": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "certificate": {
+        "checks": {
+          "accurate_targets": true,
+          "different_f2": true,
+          "different_targets": true,
+          "equal_R1": true,
+          "equal_length": true
+        },
+        "observations": [
+          {
+            "T111": 0,
+            "f2": 0,
+            "path": [
+              "110100",
+              "100111",
+              "011100"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 3,
+            "target": 3
+          },
+          {
+            "T111": 0,
+            "f2": 1,
+            "path": [
+              "101100",
+              "101011",
+              "001010"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 2,
+            "target": 2
+          }
+        ],
+        "passed": true,
+        "work": {
+          "T111_reads_proxy": 36,
+          "feature_evaluations": 2,
+          "feature_literal_reads_proxy": 36,
+          "oracle_cell_updates": 24,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 36,
+          "prediction_terms_proxy": 4
+        }
+      },
+      "checked": 8190,
+      "failures": 7843,
+      "first_counterexample": {
+        "T111": 0,
+        "f2": 0,
+        "path": [
+          "0",
+          "0",
+          "0"
+        ],
+        "phi": [
+          0
+        ],
+        "prediction": 3,
+        "target": 0
+      },
+      "proposal": {
+        "feature": [
+          [
+            1,
+            "1?00"
+          ]
+        ],
+        "horizon": 2,
+        "origin": "Authored development control derived from the frozen 002B submission",
+        "prediction": [
+          [
+            3,
+            "one"
+          ],
+          [
+            -1,
+            "f2"
+          ]
+        ],
+        "version": "DISTINCTION-002B/1",
+        "witness": [
+          {
+            "initial": "110100",
+            "target": 3
+          },
+          {
+            "initial": "101100",
+            "target": 2
+          }
+        ]
+      },
+      "status": "refuted_claim",
+      "work": {
+        "T111_reads_proxy": 270342,
+        "feature_evaluations": 8190,
+        "feature_literal_reads_proxy": 270342,
+        "oracle_cell_updates": 180228,
+        "oracle_queries": 8190,
+        "pair_comparisons_proxy": 489696,
+        "prediction_terms_proxy": 16380
+      }
+    },
+    "unequal_R1": {
+      "certificate": {
+        "checks": {
+          "accurate_targets": true,
+          "different_f2": true,
+          "different_targets": true,
+          "equal_R1": false,
+          "equal_length": true
+        },
+        "observations": [
+          {
+            "T111": 1,
+            "f2": 1,
+            "path": [
+              "11100100",
+              "10011111",
+              "01110000"
+            ],
+            "phi": [
+              4,
+              4,
+              6,
+              4,
+              4
+            ],
+            "prediction": 3,
+            "target": 3
+          },
+          {
+            "T111": 0,
+            "f2": 0,
+            "path": [
+              "11011000",
+              "10010101",
+              "01110101"
+            ],
+            "phi": [
+              4,
+              4,
+              6,
+              4,
+              4
+            ],
+            "prediction": 5,
+            "target": 5
+          }
+        ],
+        "passed": false,
+        "work": {
+          "T111_reads_proxy": 48,
+          "feature_evaluations": 2,
+          "feature_literal_reads_proxy": 320,
+          "oracle_cell_updates": 32,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 64,
+          "prediction_terms_proxy": 8
+        }
+      },
+      "proposal": {
+        "feature": [
+          [
+            2,
+            "1000"
+          ],
+          [
+            -4,
+            "11000"
+          ],
+          [
+            2,
+            "11?00"
+          ],
+          [
+            -1,
+            "1?00"
+          ],
+          [
+            2,
+            "1?000"
+          ]
+        ],
+        "horizon": 2,
+        "origin": "Authored development control derived from the frozen 002B submission",
+        "prediction": [
+          [
+            2,
+            "C1"
+          ],
+          [
+            1,
+            "C2"
+          ],
+          [
+            -3,
+            "T111"
+          ],
+          [
+            1,
+            "f2"
+          ]
+        ],
+        "version": "DISTINCTION-002B/1",
+        "witness": [
+          {
+            "initial": "11100100",
+            "target": 3
+          },
+          {
+            "initial": "11011000",
+            "target": 5
+          }
+        ]
+      },
+      "status": "refuted_claim"
+    },
+    "witness_fitting_predictor": {
+      "ambiguous_lengths_with_proposed_feature": [],
+      "certificate": {
+        "checks": {
+          "accurate_targets": true,
+          "different_f2": true,
+          "different_targets": true,
+          "equal_R1": true,
+          "equal_length": true
+        },
+        "observations": [
+          {
+            "T111": 0,
+            "f2": 0,
+            "path": [
+              "110100",
+              "100111",
+              "011100"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 3,
+            "target": 3
+          },
+          {
+            "T111": 0,
+            "f2": -1,
+            "path": [
+              "101100",
+              "101011",
+              "001010"
+            ],
+            "phi": [
+              3,
+              4,
+              4,
+              2
+            ],
+            "prediction": 2,
+            "target": 2
+          }
+        ],
+        "passed": true,
+        "work": {
+          "T111_reads_proxy": 36,
+          "feature_evaluations": 2,
+          "feature_literal_reads_proxy": 240,
+          "oracle_cell_updates": 24,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 36,
+          "prediction_terms_proxy": 4
+        }
+      },
+      "checked": 8190,
+      "failures": 6764,
+      "first_counterexample": {
+        "T111": 0,
+        "f2": 0,
+        "path": [
+          "0",
+          "0",
+          "0"
+        ],
+        "phi": [
+          0
+        ],
+        "prediction": 3,
+        "target": 0
+      },
+      "proposal": {
+        "feature": [
+          [
+            2,
+            "1000"
+          ],
+          [
+            -4,
+            "11000"
+          ],
+          [
+            2,
+            "11?00"
+          ],
+          [
+            -1,
+            "1?00"
+          ],
+          [
+            2,
+            "1?000"
+          ]
+        ],
+        "horizon": 2,
+        "origin": "Authored development control derived from the frozen 002B submission",
+        "prediction": [
+          [
+            3,
+            "one"
+          ],
+          [
+            1,
+            "f2"
+          ]
+        ],
+        "version": "DISTINCTION-002B/1",
+        "witness": [
+          {
+            "initial": "110100",
+            "target": 3
+          },
+          {
+            "initial": "101100",
+            "target": 2
+          }
+        ]
+      },
+      "status": "refuted_claim",
+      "work": {
+        "T111_reads_proxy": 270342,
+        "feature_evaluations": 8190,
+        "feature_literal_reads_proxy": 1802280,
+        "oracle_cell_updates": 180228,
+        "oracle_queries": 8190,
+        "pair_comparisons_proxy": 489696,
+        "prediction_terms_proxy": 16380
+      }
+    }
+  },
+  "model_calls": 0,
+  "paid_inference_calls": 0
+}

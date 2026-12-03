@@ -1,0 +1,237 @@
+{
+  "algebra_replay_work": {
+    "calibration_oracle_cell_outputs": 524288,
+    "candidate_local_rule_calls": 128,
+    "identity_local_rule_calls": 128,
+    "interpolation_subset_summands": 7776
+  },
+  "algebraic_candidates": 32,
+  "calibration_cases": 65536,
+  "candidate_description_sizes": [
+    {
+      "feature_bytes": 122,
+      "polarity": 0,
+      "prediction_bytes": 69
+    },
+    {
+      "feature_bytes": 159,
+      "polarity": 1,
+      "prediction_bytes": 68
+    },
+    {
+      "feature_bytes": 146,
+      "polarity": 2,
+      "prediction_bytes": 49
+    },
+    {
+      "feature_bytes": 133,
+      "polarity": 3,
+      "prediction_bytes": 49
+    },
+    {
+      "feature_bytes": 146,
+      "polarity": 4,
+      "prediction_bytes": 58
+    },
+    {
+      "feature_bytes": 144,
+      "polarity": 5,
+      "prediction_bytes": 59
+    },
+    {
+      "feature_bytes": 156,
+      "polarity": 6,
+      "prediction_bytes": 59
+    },
+    {
+      "feature_bytes": 147,
+      "polarity": 7,
+      "prediction_bytes": 59
+    },
+    {
+      "feature_bytes": 109,
+      "polarity": 8,
+      "prediction_bytes": 40
+    },
+    {
+      "feature_bytes": 108,
+      "polarity": 9,
+      "prediction_bytes": 59
+    },
+    {
+      "feature_bytes": 96,
+      "polarity": 10,
+      "prediction_bytes": 40
+    },
+    {
+      "feature_bytes": 96,
+      "polarity": 11,
+      "prediction_bytes": 57
+    },
+    {
+      "feature_bytes": 96,
+      "polarity": 12,
+      "prediction_bytes": 30
+    },
+    {
+      "feature_bytes": 96,
+      "polarity": 13,
+      "prediction_bytes": 57
+    },
+    {
+      "feature_bytes": 109,
+      "polarity": 14,
+      "prediction_bytes": 58
+    },
+    {
+      "feature_bytes": 108,
+      "polarity": 15,
+      "prediction_bytes": 59
+    },
+    {
+      "feature_bytes": 124,
+      "polarity": 16,
+      "prediction_bytes": 68
+    },
+    {
+      "feature_bytes": 122,
+      "polarity": 17,
+      "prediction_bytes": 68
+    },
+    {
+      "feature_bytes": 110,
+      "polarity": 18,
+      "prediction_bytes": 59
+    },
+    {
+      "feature_bytes": 111,
+      "polarity": 19,
+      "prediction_bytes": 66
+    },
+    {
+      "feature_bytes": 110,
+      "polarity": 20,
+      "prediction_bytes": 58
+    },
+    {
+      "feature_bytes": 111,
+      "polarity": 21,
+      "prediction_bytes": 67
+    },
+    {
+      "feature_bytes": 124,
+      "polarity": 22,
+      "prediction_bytes": 76
+    },
+    {
+      "feature_bytes": 122,
+      "polarity": 23,
+      "prediction_bytes": 77
+    },
+    {
+      "feature_bytes": 74,
+      "polarity": 24,
+      "prediction_bytes": 40
+    },
+    {
+      "feature_bytes": 74,
+      "polarity": 25,
+      "prediction_bytes": 57
+    },
+    {
+      "feature_bytes": 61,
+      "polarity": 26,
+      "prediction_bytes": 57
+    },
+    {
+      "feature_bytes": 62,
+      "polarity": 27,
+      "prediction_bytes": 57
+    },
+    {
+      "feature_bytes": 61,
+      "polarity": 28,
+      "prediction_bytes": 40
+    },
+    {
+      "feature_bytes": 62,
+      "polarity": 29,
+      "prediction_bytes": 57
+    },
+    {
+      "feature_bytes": 74,
+      "polarity": 30,
+      "prediction_bytes": 57
+    },
+    {
+      "feature_bytes": 74,
+      "polarity": 31,
+      "prediction_bytes": 57
+    }
+  ],
+  "cyclic_identity": {
+    "failures": 0,
+    "neighbourhoods_checked": 32,
+    "potential_by_vertex": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      1,
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      3
+    ]
+  },
+  "development_cases": 8190,
+  "model_calls": 0,
+  "paid_inference_calls": 0,
+  "prediction_failures": 0,
+  "replay_work": {
+    "development": {
+      "T111_reads_proxy": 270342,
+      "feature_evaluations": 8190,
+      "feature_literal_reads_proxy": 1802280,
+      "oracle_cell_updates": 180228,
+      "oracle_queries": 8190,
+      "pair_comparisons_proxy": 489696,
+      "prediction_terms_proxy": 32760
+    },
+    "reserved": {
+      "T111_reads_proxy": 5627904,
+      "feature_evaluations": 122880,
+      "feature_literal_reads_proxy": 37519360,
+      "oracle_cell_updates": 3751936,
+      "oracle_queries": 122880,
+      "pair_comparisons_proxy": 14073856,
+      "prediction_terms_proxy": 491520
+    },
+    "search": [
+      {
+        "T111_reads_proxy": 1026,
+        "oracle_cell_updates": 684,
+        "oracle_queries": 76,
+        "pair_comparisons_proxy": 732
+      }
+    ],
+    "witness": {
+      "T111_reads_proxy": 36,
+      "feature_evaluations": 2,
+      "feature_literal_reads_proxy": 240,
+      "oracle_cell_updates": 24,
+      "oracle_queries": 2,
+      "pair_comparisons_proxy": 36,
+      "prediction_terms_proxy": 8
+    }
+  },
+  "reserved_cases": 122880,
+  "status": "verified_finite"
+}

@@ -4,7 +4,8 @@ from collections import Counter, defaultdict
 from hashlib import sha256
 
 from world import nonlinear_step, parse_state, rotate, spectrum, text_state
-from .contract import canonical, frozen, save, validate
+from .contract import Exhausted, Invalid, canonical, frozen, save, validate
+from experiments.distinction_002a.contract import emit
 
 
 def starting(word, n):
@@ -113,6 +114,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory")
     directory = parser.parse_args().directory
-    result = evaluate(frozen(directory), range(13, 17))
+    try:
+        result = evaluate(frozen(directory), range(13, 17))
+    except (Invalid, Exhausted) as exc:
+        emit({"status": exc.status, "reason": str(exc)})
+        raise SystemExit(4 if isinstance(exc, Exhausted) else 2)
+
     save(directory, "reserved.json", result)
-    raise SystemExit(result["status"] != "verified_finite")
+    raise SystemExit(0 if result["status"] == "verified_finite" else 3)

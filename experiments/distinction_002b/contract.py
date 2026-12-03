@@ -70,8 +70,13 @@ def seal(directory):
 
 def frozen(directory):
     expected = read(ROOT, "freeze.json")
-    if seal(directory) != expected or read(directory, "freeze.json") != expected:
+    with (Path(directory) / "proposal.json").open("rb") as handle:
+        raw = handle.read(8193)
+    if len(raw) > 8192:
+        raise Exhausted("proposal byte budget exceeded")
+    actual = {"proposal_sha256": sha256(raw).hexdigest(), "protocol_sha256": file_hash(ROOT / "protocol.json")}
+    if actual != expected or read(directory, "freeze.json") != expected:
         raise Invalid("definition or protocol differs from the committed freeze")
-    p = read(directory, "proposal.json")
+    p = json.loads(raw)  # Parse the exact bytes whose digest was checked.
     validate(p)
     return p
