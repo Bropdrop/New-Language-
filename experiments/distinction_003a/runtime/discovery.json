@@ -1,0 +1,77 @@
+{
+  "runs": [
+    {
+      "arm": "guided",
+      "investigator_peak_rss_kib": 12928,
+      "trial": "draw-0",
+      "wall_seconds": 0.38919466999959695
+    },
+    {
+      "arm": "random",
+      "investigator_peak_rss_kib": 16896,
+      "trial": "draw-0",
+      "wall_seconds": 0.15558993200011173
+    },
+    {
+      "arm": "guided",
+      "investigator_peak_rss_kib": 18944,
+      "trial": "draw-1",
+      "wall_seconds": 0.4028117999996539
+    },
+    {
+      "arm": "random",
+      "investigator_peak_rss_kib": 19328,
+      "trial": "draw-1",
+      "wall_seconds": 0.14884801399966818
+    },
+    {
+      "arm": "guided",
+      "investigator_peak_rss_kib": 19328,
+      "trial": "draw-2",
+      "wall_seconds": 0.38524940600018454
+    },
+    {
+      "arm": "random",
+      "investigator_peak_rss_kib": 19456,
+      "trial": "draw-2",
+      "wall_seconds": 0.15337958300005994
+    },
+    {
+      "arm": "guided",
+      "investigator_peak_rss_kib": 19968,
+      "trial": "draw-3",
+      "wall_seconds": 0.41029937300027086
+    },
+    {
+      "arm": "random",
+      "investigator_peak_rss_kib": 20096,
+      "trial": "draw-3",
+      "wall_seconds": 0.14203908499985118
+    },
+    {
+      "arm": "guided",
+      "investigator_peak_rss_kib": 20224,
+      "trial": "control-identity",
+      "wall_seconds": 0.38998444699973334
+    },
+    {
+      "arm": "random",
+      "investigator_peak_rss_kib": 20352,
+      "trial": "control-identity",
+      "wall_seconds": 0.12594276099935087
+    },
+    {
+      "arm": "guided",
+      "investigator_peak_rss_kib": 20480,
+      "trial": "control-two-step",
+      "wall_seconds": 0.3866415499996947
+    },
+    {
+      "arm": "random",
+      "investigator_peak_rss_kib": 20480,
+      "trial": "control-two-step",
+      "wall_seconds": 0.14828240299993922
+    }
+  ],
+  "scope": "Linux child peak RSS; wall includes staging server lifecycle"
+}
