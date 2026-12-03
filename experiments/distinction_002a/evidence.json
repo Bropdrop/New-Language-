@@ -1,0 +1,1204 @@
+{
+  "certificate": {
+    "checks": {
+      "different_features": true,
+      "different_targets": true,
+      "equal_phi": true,
+      "same_length": true,
+      "true_target_claims": true
+    },
+    "observations": [
+      {
+        "feature": 1,
+        "initial": "11100100",
+        "next": "10011111",
+        "phi": [
+          4,
+          4,
+          6,
+          4,
+          4
+        ],
+        "prediction": 6,
+        "target": 6
+      },
+      {
+        "feature": 0,
+        "initial": "11011000",
+        "next": "10010101",
+        "phi": [
+          4,
+          4,
+          6,
+          4,
+          4
+        ],
+        "prediction": 4,
+        "target": 4
+      }
+    ]
+  },
+  "cost": {
+    "exhaustive": {
+      "feature_evaluations": 131070,
+      "feature_node_visits_proxy": 9961480,
+      "oracle_cell_updates": 1966082,
+      "oracle_queries": 131070,
+      "pair_comparisons_proxy": 14563552,
+      "prediction_node_visits_proxy": 1441770
+    },
+    "model_calls": 0,
+    "paid_inference_calls": 0,
+    "witness": {
+      "feature_evaluations": 2,
+      "feature_node_visits_proxy": 82,
+      "oracle_cell_updates": 16,
+      "oracle_queries": 2,
+      "pair_comparisons_proxy": 64,
+      "prediction_node_visits_proxy": 22
+    }
+  },
+  "description_size": {
+    "feature_bytes": 59,
+    "feature_nodes": 6,
+    "prediction_bytes": 105,
+    "prediction_nodes": 11,
+    "proposal_bytes": 352
+  },
+  "evaluation": {
+    "by_size": [
+      {
+        "cases_sha256": "dfc42d7338713b44e585cd2120eb869a4d89b8df15a34f06b30f8ed904c9ffd7",
+        "checked": 2,
+        "failures": 0,
+        "n": 1,
+        "split": "development"
+      },
+      {
+        "cases_sha256": "79cc7de64668207e7438b1f5a608ad31fb78b5a095cf25227e741f4b30dbca6e",
+        "checked": 4,
+        "failures": 0,
+        "n": 2,
+        "split": "development"
+      },
+      {
+        "cases_sha256": "df0ff1c19ffdef89efa31dbb82c41cdfb3cad0a75b9342aa4a8aafee902e82d0",
+        "checked": 8,
+        "failures": 0,
+        "n": 3,
+        "split": "development"
+      },
+      {
+        "cases_sha256": "faaca2ae355b7e09156587b7f2da242ccb4cc5173872a6f5a60e62a882477276",
+        "checked": 16,
+        "failures": 0,
+        "n": 4,
+        "split": "development"
+      },
+      {
+        "cases_sha256": "c59d61c1ddfd5c95156415ac700e5b4db30fb2d5d881ca314f2fe608f342e5ae",
+        "checked": 32,
+        "failures": 0,
+        "n": 5,
+        "split": "development"
+      },
+      {
+        "cases_sha256": "bf93017582ce03bfc7da0d36544509449a9decbbf00fcac1556d1923bebefbde",
+        "checked": 64,
+        "failures": 0,
+        "n": 6,
+        "split": "development"
+      },
+      {
+        "cases_sha256": "db7b235e2f96e4223578e758acdefdeb1827a14e75f82cb0391bee33c02327b5",
+        "checked": 128,
+        "failures": 0,
+        "n": 7,
+        "split": "development"
+      },
+      {
+        "cases_sha256": "41856ece54dcc2a1c3c638122bc8950dd744bf9b30b95012da2e1c800ab2d4c9",
+        "checked": 256,
+        "failures": 0,
+        "n": 8,
+        "split": "development"
+      },
+      {
+        "cases_sha256": "29803ff55f4abab85e2b7f4686b3ab0031665e4be308e044564256676b10dc08",
+        "checked": 512,
+        "failures": 0,
+        "n": 9,
+        "split": "reserved"
+      },
+      {
+        "cases_sha256": "db70abc9a7f885ba159df7148edd400df63068ad088da0cfa1d438f551ac2444",
+        "checked": 1024,
+        "failures": 0,
+        "n": 10,
+        "split": "reserved"
+      },
+      {
+        "cases_sha256": "8a08b0a6205dda51604b77ffd69dcc5b23776f94f74c070e73ab6b614485321b",
+        "checked": 2048,
+        "failures": 0,
+        "n": 11,
+        "split": "reserved"
+      },
+      {
+        "cases_sha256": "62df1ebde7d35a8fb74fad71451a9dd545b3d53997d68eaaa1d838ba9f7a4ada",
+        "checked": 4096,
+        "failures": 0,
+        "n": 12,
+        "split": "reserved"
+      },
+      {
+        "cases_sha256": "8da833eddcfa561fdbc4c682bf6dbc062a92fb7bc0299224f5fd81a11918d175",
+        "checked": 8192,
+        "failures": 0,
+        "n": 13,
+        "split": "reserved"
+      },
+      {
+        "cases_sha256": "c66d07eb54a6ebb2fec2d3b9c97ac8892e65b737a2ac18e48da63fe80406acef",
+        "checked": 16384,
+        "failures": 0,
+        "n": 14,
+        "split": "reserved"
+      },
+      {
+        "cases_sha256": "07a15051ec66336934ca96d755f92a0f9c29c619609ea8944fa9fd757cacbf6f",
+        "checked": 32768,
+        "failures": 0,
+        "n": 15,
+        "split": "reserved"
+      },
+      {
+        "cases_sha256": "018b8766c8b5cf2dd5db09c9fdd1c26a31352dca70993e592dc06886132f0b15",
+        "checked": 65536,
+        "failures": 0,
+        "n": 16,
+        "split": "reserved"
+      }
+    ],
+    "ceiling_n8": {
+      "extended": {
+        "ambiguous": 0,
+        "cases": 256,
+        "classes": 30,
+        "histograms": [
+          {
+            "key": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "target_counts": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "key": [
+              1,
+              2,
+              2,
+              2,
+              2,
+              0
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              2,
+              2,
+              4,
+              4,
+              4,
+              0
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              2,
+              4,
+              2,
+              4,
+              4,
+              0
+            ],
+            "target_counts": [
+              [
+                4,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              2,
+              4,
+              4,
+              2,
+              4,
+              0
+            ],
+            "target_counts": [
+              [
+                6,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              2,
+              4,
+              4,
+              4,
+              0,
+              0
+            ],
+            "target_counts": [
+              [
+                6,
+                4
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              2,
+              4,
+              6,
+              6,
+              1
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              4,
+              4,
+              4,
+              6,
+              0
+            ],
+            "target_counts": [
+              [
+                4,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              4,
+              6,
+              4,
+              2,
+              0
+            ],
+            "target_counts": [
+              [
+                6,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              6,
+              2,
+              6,
+              2,
+              0
+            ],
+            "target_counts": [
+              [
+                5,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              6,
+              4,
+              2,
+              6,
+              0
+            ],
+            "target_counts": [
+              [
+                7,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              2,
+              4,
+              6,
+              8,
+              2
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              4,
+              4,
+              6,
+              4,
+              1
+            ],
+            "target_counts": [
+              [
+                4,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              4,
+              6,
+              4,
+              4,
+              0
+            ],
+            "target_counts": [
+              [
+                4,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              4,
+              6,
+              4,
+              4,
+              1
+            ],
+            "target_counts": [
+              [
+                6,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              4,
+              8,
+              4,
+              0,
+              0
+            ],
+            "target_counts": [
+              [
+                6,
+                4
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              6,
+              4,
+              2,
+              8,
+              0
+            ],
+            "target_counts": [
+              [
+                5,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              6,
+              4,
+              4,
+              4,
+              0
+            ],
+            "target_counts": [
+              [
+                5,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              8,
+              0,
+              8,
+              0,
+              0
+            ],
+            "target_counts": [
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              2,
+              4,
+              6,
+              6,
+              3
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              4,
+              4,
+              4,
+              6,
+              2
+            ],
+            "target_counts": [
+              [
+                4,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              4,
+              6,
+              4,
+              2,
+              1
+            ],
+            "target_counts": [
+              [
+                4,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              6,
+              2,
+              6,
+              2,
+              1
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              6,
+              4,
+              2,
+              6,
+              0
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              6,
+              2,
+              4,
+              4,
+              4,
+              4
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              6,
+              4,
+              2,
+              4,
+              4,
+              3
+            ],
+            "target_counts": [
+              [
+                2,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              6,
+              4,
+              4,
+              2,
+              4,
+              2
+            ],
+            "target_counts": [
+              [
+                2,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              6,
+              4,
+              4,
+              4,
+              0,
+              2
+            ],
+            "target_counts": [
+              [
+                2,
+                4
+              ]
+            ]
+          },
+          {
+            "key": [
+              7,
+              2,
+              2,
+              2,
+              2,
+              5
+            ],
+            "target_counts": [
+              [
+                1,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              8,
+              0,
+              0,
+              0,
+              0,
+              8
+            ],
+            "target_counts": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "optimal_correct": 256
+      },
+      "old": {
+        "ambiguous": 1,
+        "cases": 256,
+        "classes": 29,
+        "histograms": [
+          {
+            "key": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "target_counts": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "key": [
+              1,
+              2,
+              2,
+              2,
+              2
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              2,
+              2,
+              4,
+              4,
+              4
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              2,
+              4,
+              2,
+              4,
+              4
+            ],
+            "target_counts": [
+              [
+                4,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              2,
+              4,
+              4,
+              2,
+              4
+            ],
+            "target_counts": [
+              [
+                6,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              2,
+              4,
+              4,
+              4,
+              0
+            ],
+            "target_counts": [
+              [
+                6,
+                4
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              2,
+              4,
+              6,
+              6
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              4,
+              4,
+              4,
+              6
+            ],
+            "target_counts": [
+              [
+                4,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              4,
+              6,
+              4,
+              2
+            ],
+            "target_counts": [
+              [
+                6,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              6,
+              2,
+              6,
+              2
+            ],
+            "target_counts": [
+              [
+                5,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              3,
+              6,
+              4,
+              2,
+              6
+            ],
+            "target_counts": [
+              [
+                7,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              2,
+              4,
+              6,
+              8
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              4,
+              4,
+              6,
+              4
+            ],
+            "target_counts": [
+              [
+                4,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              4,
+              6,
+              4,
+              4
+            ],
+            "target_counts": [
+              [
+                4,
+                8
+              ],
+              [
+                6,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              4,
+              8,
+              4,
+              0
+            ],
+            "target_counts": [
+              [
+                6,
+                4
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              6,
+              4,
+              2,
+              8
+            ],
+            "target_counts": [
+              [
+                5,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              6,
+              4,
+              4,
+              4
+            ],
+            "target_counts": [
+              [
+                5,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              4,
+              8,
+              0,
+              8,
+              0
+            ],
+            "target_counts": [
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              2,
+              4,
+              6,
+              6
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              4,
+              4,
+              4,
+              6
+            ],
+            "target_counts": [
+              [
+                4,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              4,
+              6,
+              4,
+              2
+            ],
+            "target_counts": [
+              [
+                4,
+                16
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              6,
+              2,
+              6,
+              2
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              5,
+              6,
+              4,
+              2,
+              6
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              6,
+              2,
+              4,
+              4,
+              4
+            ],
+            "target_counts": [
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              6,
+              4,
+              2,
+              4,
+              4
+            ],
+            "target_counts": [
+              [
+                2,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              6,
+              4,
+              4,
+              2,
+              4
+            ],
+            "target_counts": [
+              [
+                2,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              6,
+              4,
+              4,
+              4,
+              0
+            ],
+            "target_counts": [
+              [
+                2,
+                4
+              ]
+            ]
+          },
+          {
+            "key": [
+              7,
+              2,
+              2,
+              2,
+              2
+            ],
+            "target_counts": [
+              [
+                1,
+                8
+              ]
+            ]
+          },
+          {
+            "key": [
+              8,
+              0,
+              0,
+              0,
+              0
+            ],
+            "target_counts": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "optimal_correct": 248
+      }
+    },
+    "checked": 131070,
+    "failures": 0,
+    "first_counterexample": null,
+    "split_cases": {
+      "development": 510,
+      "reserved": 130560
+    }
+  },
+  "experiment": "DISTINCTION-002A/v1",
+  "proposal": {
+    "feature": [
+      "count",
+      [
+        "and",
+        [
+          "and",
+          [
+            "cell",
+            -1
+          ],
+          [
+            "cell",
+            0
+          ]
+        ],
+        [
+          "cell",
+          1
+        ]
+      ]
+    ],
+    "name": "T111",
+    "origin": "Author-supplied development fixture for DISTINCTION-002A",
+    "prediction": [
+      "add",
+      [
+        "sub",
+        [
+          "scale",
+          3,
+          [
+            "W"
+          ]
+        ],
+        [
+          "scale",
+          3,
+          [
+            "C",
+            1
+          ]
+        ]
+      ],
+      [
+        "sub",
+        [
+          "scale",
+          2,
+          [
+            "feature"
+          ]
+        ],
+        [
+          "scale",
+          2,
+          [
+            "C",
+            2
+          ]
+        ]
+      ]
+    ],
+    "witness": [
+      {
+        "initial": "11100100",
+        "target": 6
+      },
+      {
+        "initial": "11011000",
+        "target": 4
+      }
+    ]
+  },
+  "status": "verified_finite"
+}

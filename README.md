@@ -2,7 +2,7 @@
 
 **Research into finding what a representation cannot distinguish, and developing a more useful language of explanation.**
 
-**Status:** the exact deterministic pilot, DISTINCTION-001, is complete. Autonomous invention of a new grammar has **not** yet been demonstrated.
+**DISTINCTION-001** completed the supplied-grammar pilot. **DISTINCTION-002A** independently verified an author-supplied representation extension on 131,070 states of one nonlinear world. The blinded model study remains proposed.
 
 ## The research question
 
@@ -10,7 +10,7 @@ Can a single investigator prove that its current concepts are insufficient, then
 
 Here, a *grammar* means the allowed building blocks of a representation: counts, relationships, logical operators, and composition rules. Finding an expression within a supplied grammar and introducing an operator absent from that grammar are different achievements.
 
-## First result
+## DISTINCTION-001 — supplied-grammar pilot
 
 The binary rings `110010100000` and `110100010000` have equal population and equal aggregated pair statistics at every cyclic separation. Under `next[i] = current[i] XOR current[i+1]`, their populations after three ticks are **4** and **8**.
 
@@ -32,7 +32,7 @@ No predictor restricted to those initial summaries can predict both correctly. A
 
 The work proxy includes final certification but excludes Python control overhead and memory costs. This pilot does not support a meaningful efficiency advantage from retaining counterexamples.
 
-## Reproduce
+## Reproduce DISTINCTION-001
 
 Python 3.10+; standard library only for the experiment and verifier:
 
@@ -57,7 +57,19 @@ To regenerate the optional PDF and figure, install `matplotlib` and `reportlab`,
 
 Written general proofs, exhaustive finite verification and sampled checks are distinguished explicitly. No proof-assistant compilation is claimed.
 
-## Next milestone: grammar expansion
+## DISTINCTION-002A — offline representation extension
+
+Two eight-cell rings have the same population and every cyclic pair mismatch count, yet their populations after one nonlinear step are 6 and 4. The supplied triple count `T111` is 1 and 0 on these inputs. At length eight it raises the optimal uniform exact-match accuracy from 248/256 (96.875%) to 256/256. A separate cell-list verifier checked the submitted repair on all 510 development states of lengths 1–8 and all 130,560 reserved states of lengths 9–16, with zero errors.
+
+The framework accepts bounded JSON feature definitions and prediction expressions. It checks the separation certificate and the predictive repair separately. A control predictor fit both witness targets and still failed on 121,118 states. Run the manifest check, regeneration, independent replay and controls from the repository root.
+
+```bash
+bash experiments/distinction_002a/reproduce.sh
+```
+
+The experiment used an author-supplied example in one known world family and made zero model or paid inference calls. See the [contract, derivation, work counts and reproduction commands](experiments/distinction_002a/README.md).
+
+## Proposed blinded model study
 
 The next target is a single model in hidden nonlinear worlds, able to propose an operator or composition rule absent from its starting feature language. Compare certificate-driven exploration against equal-budget controls, hold out whole world families, and charge all interpreter changes, failed proposals and certification work.
 

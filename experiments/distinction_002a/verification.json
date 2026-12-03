@@ -1,0 +1,33 @@
+{
+  "evidence_agrees": true,
+  "independent_replay_cost": {
+    "exhaustive": {
+      "feature_evaluations": 131070,
+      "feature_node_visits_proxy": 9961480,
+      "oracle_cell_updates": 1966082,
+      "oracle_queries": 131070,
+      "pair_comparisons_proxy": 14563552,
+      "prediction_node_visits_proxy": 1441770
+    },
+    "model_calls": 0,
+    "paid_inference_calls": 0,
+    "witness": {
+      "feature_evaluations": 2,
+      "feature_node_visits_proxy": 82,
+      "oracle_cell_updates": 16,
+      "oracle_queries": 2,
+      "pair_comparisons_proxy": 64,
+      "prediction_node_visits_proxy": 22
+    }
+  },
+  "prediction_failures": 0,
+  "replayed_cases": 131070,
+  "status": "verified_finite",
+  "witness_checks": {
+    "different_features": true,
+    "different_targets": true,
+    "equal_phi": true,
+    "same_length": true,
+    "true_target_claims": true
+  }
+}

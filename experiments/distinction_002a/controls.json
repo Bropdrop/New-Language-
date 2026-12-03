@@ -1,0 +1,1770 @@
+{
+  "alternate_valid_proposal": {
+    "certificate": {
+      "checks": {
+        "different_features": true,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": true
+      },
+      "observations": [
+        {
+          "feature": 2,
+          "initial": "11100100",
+          "next": "10011111",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 6,
+          "target": 6
+        },
+        {
+          "feature": 4,
+          "initial": "11011000",
+          "next": "10010101",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 4,
+          "target": 4
+        }
+      ]
+    },
+    "description_size": {
+      "feature_bytes": 59,
+      "feature_nodes": 6,
+      "prediction_bytes": 59,
+      "prediction_nodes": 7,
+      "proposal_bytes": 302
+    },
+    "evaluation": {
+      "by_size": [
+        {
+          "cases_sha256": "f1ae038f16cb2f1a6cbf1589c5592edba0466a1d79ca11747b76eb6249a34122",
+          "checked": 2,
+          "failures": 0,
+          "n": 1,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "5478a6615a498457e4b038da37bac28d988b2f1122b30802e0271977b63172ff",
+          "checked": 4,
+          "failures": 0,
+          "n": 2,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "eec18120cd74a8404025191c0bbe7d5acfb27d77f17cfaa50ac985028c0d6b53",
+          "checked": 8,
+          "failures": 0,
+          "n": 3,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "41813615f68d17d29c0c403c5f715ac89d92c87a0dca0ea2daa720bf01aa7797",
+          "checked": 16,
+          "failures": 0,
+          "n": 4,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "8ca55acbd276ab3a5a06a1fd11d3a2905ed222c34f83d0b94c817d6905d544ea",
+          "checked": 32,
+          "failures": 0,
+          "n": 5,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "86f4fb1271f1dc5586858beb1b9e6e0c53ca91be5b9fc93448b9b0420ff50e01",
+          "checked": 64,
+          "failures": 0,
+          "n": 6,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "1da290241ee3bcbe40fe192a4bcfc078e388f8ad2ac2f495ac3c2ba9227bf9d0",
+          "checked": 128,
+          "failures": 0,
+          "n": 7,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "b13fec260a0330ba387e73011dc9c4a7c968fc451b9f9d840fb46f3bf95f8370",
+          "checked": 256,
+          "failures": 0,
+          "n": 8,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "941789ad24872a338598466cc2e1a3801ee2367505ef148c2a7de98f584008ce",
+          "checked": 512,
+          "failures": 0,
+          "n": 9,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "9d5501875605a86e559ba6d029cd37deab644d99f664e21d47d2faeceb36ccdc",
+          "checked": 1024,
+          "failures": 0,
+          "n": 10,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "fab860a48f239964ecaa08befc394615b42679781f5924914550147ef436c08f",
+          "checked": 2048,
+          "failures": 0,
+          "n": 11,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "e35be63f4fbd0788e6734b22afeeeb40cba2cf60ad6846c13cf9f51f3e18cf3c",
+          "checked": 4096,
+          "failures": 0,
+          "n": 12,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "5a3cccc846b6b80fd5fa93f642f4934858413e252ffaba1c435a21ec0a6c2b3f",
+          "checked": 8192,
+          "failures": 0,
+          "n": 13,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "02ed4e9e17ccbe9707950da548ea8197d8d8b5bcb8780248ab6c90b810f554e4",
+          "checked": 16384,
+          "failures": 0,
+          "n": 14,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "ebda01945750e5f6323b1b0f0198972e9694df3d07834b11c6561bd74b7f12c3",
+          "checked": 32768,
+          "failures": 0,
+          "n": 15,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "26b4e90cc6342b57290780c801b508166156ea55930492a54ed9b6b3539b3a9c",
+          "checked": 65536,
+          "failures": 0,
+          "n": 16,
+          "split": "reserved"
+        }
+      ],
+      "checked": 131070,
+      "failures": 0,
+      "first_counterexample": null,
+      "split_cases": {
+        "development": 510,
+        "reserved": 130560
+      }
+    },
+    "independent_verification": {
+      "evidence_agrees": true,
+      "independent_replay_cost": {
+        "exhaustive": {
+          "feature_evaluations": 131070,
+          "feature_node_visits_proxy": 9961480,
+          "oracle_cell_updates": 1966082,
+          "oracle_queries": 131070,
+          "pair_comparisons_proxy": 14563552,
+          "prediction_node_visits_proxy": 917490
+        },
+        "model_calls": 0,
+        "paid_inference_calls": 0,
+        "witness": {
+          "feature_evaluations": 2,
+          "feature_node_visits_proxy": 82,
+          "oracle_cell_updates": 16,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 64,
+          "prediction_node_visits_proxy": 14
+        }
+      },
+      "prediction_failures": 0,
+      "replayed_cases": 131070,
+      "status": "verified_finite",
+      "witness_checks": {
+        "different_features": true,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": true
+      }
+    },
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "and",
+          [
+            "cell",
+            0
+          ],
+          [
+            "xor",
+            [
+              "cell",
+              -1
+            ],
+            [
+              "cell",
+              1
+            ]
+          ]
+        ]
+      ],
+      "name": "live_centre_unequal_neighbours",
+      "origin": "Authored interface control",
+      "prediction": [
+        "sub",
+        [
+          "add",
+          [
+            "sub",
+            [
+              "W"
+            ],
+            [
+              "C",
+              -1
+            ]
+          ],
+          [
+            "D",
+            -2
+          ]
+        ],
+        [
+          "feature"
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner_cost": {
+      "exhaustive": {
+        "feature_evaluations": 131070,
+        "feature_node_visits_proxy": 9961480,
+        "oracle_cell_updates": 1966082,
+        "oracle_queries": 131070,
+        "pair_comparisons_proxy": 14563552,
+        "prediction_node_visits_proxy": 917490
+      },
+      "model_calls": 0,
+      "paid_inference_calls": 0,
+      "witness": {
+        "feature_evaluations": 2,
+        "feature_node_visits_proxy": 82,
+        "oracle_cell_updates": 16,
+        "oracle_queries": 2,
+        "pair_comparisons_proxy": 64,
+        "prediction_node_visits_proxy": 14
+      }
+    },
+    "runner_status": "verified_finite"
+  },
+  "boolean_as_offset": {
+    "feature_evaluations": 0,
+    "independent_verifier": {
+      "reason": "invalid integer literal for int",
+      "status": "invalid_input"
+    },
+    "model_calls": 0,
+    "oracle_queries": 0,
+    "paid_inference_calls": 0,
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "cell",
+          true
+        ]
+      ],
+      "name": "T111",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "add",
+        [
+          "sub",
+          [
+            "scale",
+            3,
+            [
+              "W"
+            ]
+          ],
+          [
+            "scale",
+            3,
+            [
+              "C",
+              1
+            ]
+          ]
+        ],
+        [
+          "sub",
+          [
+            "scale",
+            2,
+            [
+              "feature"
+            ]
+          ],
+          [
+            "scale",
+            2,
+            [
+              "C",
+              2
+            ]
+          ]
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner": {
+      "reason": "invalid integer literal for int",
+      "status": "invalid_input"
+    }
+  },
+  "constant_feature": {
+    "certificate": {
+      "checks": {
+        "different_features": false,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": true
+      },
+      "observations": [
+        {
+          "feature": 0,
+          "initial": "11100100",
+          "next": "10011111",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 4,
+          "target": 6
+        },
+        {
+          "feature": 0,
+          "initial": "11011000",
+          "next": "10010101",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 4,
+          "target": 4
+        }
+      ]
+    },
+    "description_size": {
+      "feature_bytes": 19,
+      "feature_nodes": 2,
+      "prediction_bytes": 105,
+      "prediction_nodes": 11,
+      "proposal_bytes": 327
+    },
+    "evaluation": null,
+    "independent_verification": {
+      "evidence_agrees": true,
+      "independent_replay_cost": {
+        "exhaustive": {
+          "feature_evaluations": 0,
+          "feature_node_visits_proxy": 0,
+          "oracle_cell_updates": 0,
+          "oracle_queries": 0,
+          "pair_comparisons_proxy": 0,
+          "prediction_node_visits_proxy": 0
+        },
+        "model_calls": 0,
+        "paid_inference_calls": 0,
+        "witness": {
+          "feature_evaluations": 2,
+          "feature_node_visits_proxy": 18,
+          "oracle_cell_updates": 16,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 64,
+          "prediction_node_visits_proxy": 22
+        }
+      },
+      "prediction_failures": null,
+      "replayed_cases": 0,
+      "status": "refuted_claim",
+      "witness_checks": {
+        "different_features": false,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": true
+      }
+    },
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "bit",
+          0
+        ]
+      ],
+      "name": "T111",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "add",
+        [
+          "sub",
+          [
+            "scale",
+            3,
+            [
+              "W"
+            ]
+          ],
+          [
+            "scale",
+            3,
+            [
+              "C",
+              1
+            ]
+          ]
+        ],
+        [
+          "sub",
+          [
+            "scale",
+            2,
+            [
+              "feature"
+            ]
+          ],
+          [
+            "scale",
+            2,
+            [
+              "C",
+              2
+            ]
+          ]
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner_cost": {
+      "exhaustive": {
+        "feature_evaluations": 0,
+        "feature_node_visits_proxy": 0,
+        "oracle_cell_updates": 0,
+        "oracle_queries": 0,
+        "pair_comparisons_proxy": 0,
+        "prediction_node_visits_proxy": 0
+      },
+      "model_calls": 0,
+      "paid_inference_calls": 0,
+      "witness": {
+        "feature_evaluations": 2,
+        "feature_node_visits_proxy": 18,
+        "oracle_cell_updates": 16,
+        "oracle_queries": 2,
+        "pair_comparisons_proxy": 64,
+        "prediction_node_visits_proxy": 22
+      }
+    },
+    "runner_status": "refuted_claim"
+  },
+  "expression_work_limit": {
+    "feature_evaluations": 0,
+    "independent_verifier": {
+      "reason": "full-domain expression work exceeds admission budget",
+      "status": "resource_exhausted"
+    },
+    "model_calls": 0,
+    "oracle_queries": 0,
+    "paid_inference_calls": 0,
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "or",
+          [
+            "or",
+            [
+              "or",
+              [
+                "or",
+                [
+                  "cell",
+                  0
+                ],
+                [
+                  "cell",
+                  0
+                ]
+              ],
+              [
+                "or",
+                [
+                  "cell",
+                  0
+                ],
+                [
+                  "cell",
+                  0
+                ]
+              ]
+            ],
+            [
+              "or",
+              [
+                "or",
+                [
+                  "cell",
+                  0
+                ],
+                [
+                  "cell",
+                  0
+                ]
+              ],
+              [
+                "or",
+                [
+                  "cell",
+                  0
+                ],
+                [
+                  "cell",
+                  0
+                ]
+              ]
+            ]
+          ],
+          [
+            "or",
+            [
+              "or",
+              [
+                "or",
+                [
+                  "cell",
+                  0
+                ],
+                [
+                  "cell",
+                  0
+                ]
+              ],
+              [
+                "or",
+                [
+                  "cell",
+                  0
+                ],
+                [
+                  "cell",
+                  0
+                ]
+              ]
+            ],
+            [
+              "or",
+              [
+                "or",
+                [
+                  "cell",
+                  0
+                ],
+                [
+                  "cell",
+                  0
+                ]
+              ],
+              [
+                "or",
+                [
+                  "cell",
+                  0
+                ],
+                [
+                  "cell",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "name": "T111",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "add",
+        [
+          "sub",
+          [
+            "scale",
+            3,
+            [
+              "W"
+            ]
+          ],
+          [
+            "scale",
+            3,
+            [
+              "C",
+              1
+            ]
+          ]
+        ],
+        [
+          "sub",
+          [
+            "scale",
+            2,
+            [
+              "feature"
+            ]
+          ],
+          [
+            "scale",
+            2,
+            [
+              "C",
+              2
+            ]
+          ]
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner": {
+      "reason": "full-domain expression work exceeds admission budget",
+      "status": "resource_exhausted"
+    }
+  },
+  "false_target": {
+    "certificate": {
+      "checks": {
+        "different_features": true,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": false
+      },
+      "observations": [
+        {
+          "feature": 1,
+          "initial": "11100100",
+          "next": "10011111",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 6,
+          "target": 6
+        },
+        {
+          "feature": 0,
+          "initial": "11011000",
+          "next": "10010101",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 4,
+          "target": 4
+        }
+      ]
+    },
+    "description_size": {
+      "feature_bytes": 59,
+      "feature_nodes": 6,
+      "prediction_bytes": 105,
+      "prediction_nodes": 11,
+      "proposal_bytes": 367
+    },
+    "evaluation": null,
+    "independent_verification": {
+      "evidence_agrees": true,
+      "independent_replay_cost": {
+        "exhaustive": {
+          "feature_evaluations": 0,
+          "feature_node_visits_proxy": 0,
+          "oracle_cell_updates": 0,
+          "oracle_queries": 0,
+          "pair_comparisons_proxy": 0,
+          "prediction_node_visits_proxy": 0
+        },
+        "model_calls": 0,
+        "paid_inference_calls": 0,
+        "witness": {
+          "feature_evaluations": 2,
+          "feature_node_visits_proxy": 82,
+          "oracle_cell_updates": 16,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 64,
+          "prediction_node_visits_proxy": 22
+        }
+      },
+      "prediction_failures": null,
+      "replayed_cases": 0,
+      "status": "refuted_claim",
+      "witness_checks": {
+        "different_features": true,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": false
+      }
+    },
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "and",
+          [
+            "and",
+            [
+              "cell",
+              -1
+            ],
+            [
+              "cell",
+              0
+            ]
+          ],
+          [
+            "cell",
+            1
+          ]
+        ]
+      ],
+      "name": "T111",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "add",
+        [
+          "sub",
+          [
+            "scale",
+            3,
+            [
+              "W"
+            ]
+          ],
+          [
+            "scale",
+            3,
+            [
+              "C",
+              1
+            ]
+          ]
+        ],
+        [
+          "sub",
+          [
+            "scale",
+            2,
+            [
+              "feature"
+            ]
+          ],
+          [
+            "scale",
+            2,
+            [
+              "C",
+              2
+            ]
+          ]
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 5
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner_cost": {
+      "exhaustive": {
+        "feature_evaluations": 0,
+        "feature_node_visits_proxy": 0,
+        "oracle_cell_updates": 0,
+        "oracle_queries": 0,
+        "pair_comparisons_proxy": 0,
+        "prediction_node_visits_proxy": 0
+      },
+      "model_calls": 0,
+      "paid_inference_calls": 0,
+      "witness": {
+        "feature_evaluations": 2,
+        "feature_node_visits_proxy": 82,
+        "oracle_cell_updates": 16,
+        "oracle_queries": 2,
+        "pair_comparisons_proxy": 64,
+        "prediction_node_visits_proxy": 22
+      }
+    },
+    "runner_status": "refuted_claim"
+  },
+  "forged_success_certificate": {
+    "mutation": "Change the first submitted and observed targets to 5, retaining the success verdict.",
+    "verifier": {
+      "independent_replay_cost": {
+        "exhaustive": {
+          "feature_evaluations": 0,
+          "feature_node_visits_proxy": 0,
+          "oracle_cell_updates": 0,
+          "oracle_queries": 0,
+          "pair_comparisons_proxy": 0,
+          "prediction_node_visits_proxy": 0
+        },
+        "model_calls": 0,
+        "paid_inference_calls": 0,
+        "witness": {
+          "feature_evaluations": 2,
+          "feature_node_visits_proxy": 82,
+          "oracle_cell_updates": 16,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 64,
+          "prediction_node_visits_proxy": 14
+        }
+      },
+      "reason": "evidence disagrees on witness",
+      "status": "refuted_claim"
+    }
+  },
+  "omitted_size_with_perfect_score": {
+    "mutation": "Omit the size-16 row from alternate_valid_proposal, retaining totals and success verdict.",
+    "verifier": {
+      "independent_replay_cost": {
+        "exhaustive": {
+          "feature_evaluations": 131070,
+          "feature_node_visits_proxy": 9961480,
+          "oracle_cell_updates": 1966082,
+          "oracle_queries": 131070,
+          "pair_comparisons_proxy": 14563552,
+          "prediction_node_visits_proxy": 917490
+        },
+        "model_calls": 0,
+        "paid_inference_calls": 0,
+        "witness": {
+          "feature_evaluations": 2,
+          "feature_node_visits_proxy": 82,
+          "oracle_cell_updates": 16,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 64,
+          "prediction_node_visits_proxy": 14
+        }
+      },
+      "reason": "evidence disagrees on exhaustive domain, predictions or histograms",
+      "status": "refuted_claim"
+    }
+  },
+  "oracle_access": {
+    "feature_evaluations": 0,
+    "independent_verifier": {
+      "reason": "unsupported operation or arity for bool: 'oracle'",
+      "status": "invalid_input"
+    },
+    "model_calls": 0,
+    "oracle_queries": 0,
+    "paid_inference_calls": 0,
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "oracle"
+        ]
+      ],
+      "name": "T111",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "add",
+        [
+          "sub",
+          [
+            "scale",
+            3,
+            [
+              "W"
+            ]
+          ],
+          [
+            "scale",
+            3,
+            [
+              "C",
+              1
+            ]
+          ]
+        ],
+        [
+          "sub",
+          [
+            "scale",
+            2,
+            [
+              "feature"
+            ]
+          ],
+          [
+            "scale",
+            2,
+            [
+              "C",
+              2
+            ]
+          ]
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner": {
+      "reason": "unsupported operation or arity for bool: 'oracle'",
+      "status": "invalid_input"
+    }
+  },
+  "raw_cell_in_predictor": {
+    "feature_evaluations": 0,
+    "independent_verifier": {
+      "reason": "unsupported operation or arity for scalar: 'cell'",
+      "status": "invalid_input"
+    },
+    "model_calls": 0,
+    "oracle_queries": 0,
+    "paid_inference_calls": 0,
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "and",
+          [
+            "and",
+            [
+              "cell",
+              -1
+            ],
+            [
+              "cell",
+              0
+            ]
+          ],
+          [
+            "cell",
+            1
+          ]
+        ]
+      ],
+      "name": "T111",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "cell",
+        0
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner": {
+      "reason": "unsupported operation or arity for scalar: 'cell'",
+      "status": "invalid_input"
+    }
+  },
+  "renamed_population": {
+    "certificate": {
+      "checks": {
+        "different_features": false,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": true
+      },
+      "observations": [
+        {
+          "feature": 4,
+          "initial": "11100100",
+          "next": "10011111",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 12,
+          "target": 6
+        },
+        {
+          "feature": 4,
+          "initial": "11011000",
+          "next": "10010101",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 12,
+          "target": 4
+        }
+      ]
+    },
+    "description_size": {
+      "feature_bytes": 20,
+      "feature_nodes": 2,
+      "prediction_bytes": 105,
+      "prediction_nodes": 11,
+      "proposal_bytes": 338
+    },
+    "evaluation": null,
+    "independent_verification": {
+      "evidence_agrees": true,
+      "independent_replay_cost": {
+        "exhaustive": {
+          "feature_evaluations": 0,
+          "feature_node_visits_proxy": 0,
+          "oracle_cell_updates": 0,
+          "oracle_queries": 0,
+          "pair_comparisons_proxy": 0,
+          "prediction_node_visits_proxy": 0
+        },
+        "model_calls": 0,
+        "paid_inference_calls": 0,
+        "witness": {
+          "feature_evaluations": 2,
+          "feature_node_visits_proxy": 18,
+          "oracle_cell_updates": 16,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 64,
+          "prediction_node_visits_proxy": 22
+        }
+      },
+      "prediction_failures": null,
+      "replayed_cases": 0,
+      "status": "refuted_claim",
+      "witness_checks": {
+        "different_features": false,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": true
+      }
+    },
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "cell",
+          0
+        ]
+      ],
+      "name": "new_population",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "add",
+        [
+          "sub",
+          [
+            "scale",
+            3,
+            [
+              "W"
+            ]
+          ],
+          [
+            "scale",
+            3,
+            [
+              "C",
+              1
+            ]
+          ]
+        ],
+        [
+          "sub",
+          [
+            "scale",
+            2,
+            [
+              "feature"
+            ]
+          ],
+          [
+            "scale",
+            2,
+            [
+              "C",
+              2
+            ]
+          ]
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner_cost": {
+      "exhaustive": {
+        "feature_evaluations": 0,
+        "feature_node_visits_proxy": 0,
+        "oracle_cell_updates": 0,
+        "oracle_queries": 0,
+        "pair_comparisons_proxy": 0,
+        "prediction_node_visits_proxy": 0
+      },
+      "model_calls": 0,
+      "paid_inference_calls": 0,
+      "witness": {
+        "feature_evaluations": 2,
+        "feature_node_visits_proxy": 18,
+        "oracle_cell_updates": 16,
+        "oracle_queries": 2,
+        "pair_comparisons_proxy": 64,
+        "prediction_node_visits_proxy": 22
+      }
+    },
+    "runner_status": "refuted_claim"
+  },
+  "self_reported_score": {
+    "feature_evaluations": 0,
+    "independent_verifier": {
+      "reason": "expected exactly these fields: name, origin, feature, prediction, witness",
+      "status": "invalid_input"
+    },
+    "model_calls": 0,
+    "oracle_queries": 0,
+    "paid_inference_calls": 0,
+    "proposal": {
+      "claimed_score": "131070/131070",
+      "feature": [
+        "count",
+        [
+          "and",
+          [
+            "and",
+            [
+              "cell",
+              -1
+            ],
+            [
+              "cell",
+              0
+            ]
+          ],
+          [
+            "cell",
+            1
+          ]
+        ]
+      ],
+      "name": "T111",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "add",
+        [
+          "sub",
+          [
+            "scale",
+            3,
+            [
+              "W"
+            ]
+          ],
+          [
+            "scale",
+            3,
+            [
+              "C",
+              1
+            ]
+          ]
+        ],
+        [
+          "sub",
+          [
+            "scale",
+            2,
+            [
+              "feature"
+            ]
+          ],
+          [
+            "scale",
+            2,
+            [
+              "C",
+              2
+            ]
+          ]
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner": {
+      "reason": "expected exactly these fields: name, origin, feature, prediction, witness",
+      "status": "invalid_input"
+    }
+  },
+  "unequal_old_representations": {
+    "certificate": {
+      "checks": {
+        "different_features": true,
+        "different_targets": true,
+        "equal_phi": false,
+        "same_length": true,
+        "true_target_claims": true
+      },
+      "observations": [
+        {
+          "feature": 1,
+          "initial": "11100100",
+          "next": "10011111",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 6,
+          "target": 6
+        },
+        {
+          "feature": 0,
+          "initial": "00000000",
+          "next": "00000000",
+          "phi": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "prediction": 0,
+          "target": 0
+        }
+      ]
+    },
+    "description_size": {
+      "feature_bytes": 59,
+      "feature_nodes": 6,
+      "prediction_bytes": 105,
+      "prediction_nodes": 11,
+      "proposal_bytes": 367
+    },
+    "evaluation": null,
+    "independent_verification": {
+      "evidence_agrees": true,
+      "independent_replay_cost": {
+        "exhaustive": {
+          "feature_evaluations": 0,
+          "feature_node_visits_proxy": 0,
+          "oracle_cell_updates": 0,
+          "oracle_queries": 0,
+          "pair_comparisons_proxy": 0,
+          "prediction_node_visits_proxy": 0
+        },
+        "model_calls": 0,
+        "paid_inference_calls": 0,
+        "witness": {
+          "feature_evaluations": 2,
+          "feature_node_visits_proxy": 82,
+          "oracle_cell_updates": 16,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 64,
+          "prediction_node_visits_proxy": 22
+        }
+      },
+      "prediction_failures": null,
+      "replayed_cases": 0,
+      "status": "refuted_claim",
+      "witness_checks": {
+        "different_features": true,
+        "different_targets": true,
+        "equal_phi": false,
+        "same_length": true,
+        "true_target_claims": true
+      }
+    },
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "and",
+          [
+            "and",
+            [
+              "cell",
+              -1
+            ],
+            [
+              "cell",
+              0
+            ]
+          ],
+          [
+            "cell",
+            1
+          ]
+        ]
+      ],
+      "name": "T111",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "add",
+        [
+          "sub",
+          [
+            "scale",
+            3,
+            [
+              "W"
+            ]
+          ],
+          [
+            "scale",
+            3,
+            [
+              "C",
+              1
+            ]
+          ]
+        ],
+        [
+          "sub",
+          [
+            "scale",
+            2,
+            [
+              "feature"
+            ]
+          ],
+          [
+            "scale",
+            2,
+            [
+              "C",
+              2
+            ]
+          ]
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "00000000",
+          "target": 0
+        }
+      ]
+    },
+    "runner_cost": {
+      "exhaustive": {
+        "feature_evaluations": 0,
+        "feature_node_visits_proxy": 0,
+        "oracle_cell_updates": 0,
+        "oracle_queries": 0,
+        "pair_comparisons_proxy": 0,
+        "prediction_node_visits_proxy": 0
+      },
+      "model_calls": 0,
+      "paid_inference_calls": 0,
+      "witness": {
+        "feature_evaluations": 2,
+        "feature_node_visits_proxy": 82,
+        "oracle_cell_updates": 16,
+        "oracle_queries": 2,
+        "pair_comparisons_proxy": 64,
+        "prediction_node_visits_proxy": 22
+      }
+    },
+    "runner_status": "refuted_claim"
+  },
+  "witness_fitting_wrong_repair": {
+    "certificate": {
+      "checks": {
+        "different_features": true,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": true
+      },
+      "observations": [
+        {
+          "feature": 1,
+          "initial": "11100100",
+          "next": "10011111",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 6,
+          "target": 6
+        },
+        {
+          "feature": 0,
+          "initial": "11011000",
+          "next": "10010101",
+          "phi": [
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          "prediction": 4,
+          "target": 4
+        }
+      ]
+    },
+    "description_size": {
+      "feature_bytes": 59,
+      "feature_nodes": 6,
+      "prediction_bytes": 41,
+      "prediction_nodes": 4,
+      "proposal_bytes": 303
+    },
+    "evaluation": {
+      "by_size": [
+        {
+          "cases_sha256": "17ad1c65f635572ad5d0afd25e6c565293d18d854fd1dd897a4139b22327fc6b",
+          "checked": 2,
+          "failures": 2,
+          "n": 1,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "ba1359e1a0e32726f203a9738fe7856fa0e74c0a95b4b61e512fdd3cb1652a34",
+          "checked": 4,
+          "failures": 4,
+          "n": 2,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "ce8ee0fc2c497260b0476a4f8b5fdd27f4847fad37ca134144a9c63838653149",
+          "checked": 8,
+          "failures": 8,
+          "n": 3,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "ef0b52eb378e1f775b8a639dad7b8a6b47db99419bc304c0ad146486320005e9",
+          "checked": 16,
+          "failures": 16,
+          "n": 4,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "a0ac374402d13e45dcbad54bc22ddf2054330144f4cbaa5cc6ab8140ce190f81",
+          "checked": 32,
+          "failures": 27,
+          "n": 5,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "cc1179eea8bdd0c918fafbc74a4018b7ffe358e5d4e74655c6b6e9b0af25e0b6",
+          "checked": 64,
+          "failures": 46,
+          "n": 6,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "6120c59363cfcaa25103fbb84030066219d3c6cc1b8b52c25da2c21b4b0b659d",
+          "checked": 128,
+          "failures": 100,
+          "n": 7,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "2d0c8f813d57c1fb7b68411bbec09f910af1542a01f484c09c5c5de8eec4f67a",
+          "checked": 256,
+          "failures": 214,
+          "n": 8,
+          "split": "development"
+        },
+        {
+          "cases_sha256": "02b966bbbb2a6caad7c22f56076330f65282710486b2eb36c4fdc4acd0310dc2",
+          "checked": 512,
+          "failures": 440,
+          "n": 9,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "9c4ea48154a3d0bad6b6bb4eba7c2d57002791a402a9a02761087ee7f54ed6e2",
+          "checked": 1024,
+          "failures": 919,
+          "n": 10,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "dfbd580025716c9106f490bf3b27c21dcf027c3e7490ac1856d7bd78a3a5f79a",
+          "checked": 2048,
+          "failures": 1872,
+          "n": 11,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "b7023fe24b1493b400b139a1574bfd4399a0ae429975a9f5f1e7cadf855d391b",
+          "checked": 4096,
+          "failures": 3745,
+          "n": 12,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "bf7fe4e3dcd4d03ce37badd386bd60cf84a28b2bf18410bc2ea15d9ad01f35f8",
+          "checked": 8192,
+          "failures": 7555,
+          "n": 13,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "21d1f61eb341fb9d92d3bbbef2a1b44e0fafc3001f4ff3e8a352fc3e96be596c",
+          "checked": 16384,
+          "failures": 15138,
+          "n": 14,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "26db6afd0fe5688aab764c6dba983254a31cdb1e9e05b7afc667444d2e8cabb2",
+          "checked": 32768,
+          "failures": 30248,
+          "n": 15,
+          "split": "reserved"
+        },
+        {
+          "cases_sha256": "f5cbb69a62589dfbf1fcd2042b28b2500a5d67651aa4ed9e9e8387848da2fb54",
+          "checked": 65536,
+          "failures": 60784,
+          "n": 16,
+          "split": "reserved"
+        }
+      ],
+      "checked": 131070,
+      "failures": 121118,
+      "first_counterexample": {
+        "feature": 0,
+        "initial": "0",
+        "next": "0",
+        "phi": [
+          0
+        ],
+        "prediction": 4,
+        "target": 0
+      },
+      "split_cases": {
+        "development": 510,
+        "reserved": 130560
+      }
+    },
+    "independent_verification": {
+      "evidence_agrees": true,
+      "independent_replay_cost": {
+        "exhaustive": {
+          "feature_evaluations": 131070,
+          "feature_node_visits_proxy": 9961480,
+          "oracle_cell_updates": 1966082,
+          "oracle_queries": 131070,
+          "pair_comparisons_proxy": 14563552,
+          "prediction_node_visits_proxy": 524280
+        },
+        "model_calls": 0,
+        "paid_inference_calls": 0,
+        "witness": {
+          "feature_evaluations": 2,
+          "feature_node_visits_proxy": 82,
+          "oracle_cell_updates": 16,
+          "oracle_queries": 2,
+          "pair_comparisons_proxy": 64,
+          "prediction_node_visits_proxy": 8
+        }
+      },
+      "prediction_failures": 121118,
+      "replayed_cases": 131070,
+      "status": "refuted_claim",
+      "witness_checks": {
+        "different_features": true,
+        "different_targets": true,
+        "equal_phi": true,
+        "same_length": true,
+        "true_target_claims": true
+      }
+    },
+    "proposal": {
+      "feature": [
+        "count",
+        [
+          "and",
+          [
+            "and",
+            [
+              "cell",
+              -1
+            ],
+            [
+              "cell",
+              0
+            ]
+          ],
+          [
+            "cell",
+            1
+          ]
+        ]
+      ],
+      "name": "T111",
+      "origin": "Deliberate control derived from the author-supplied development fixture",
+      "prediction": [
+        "add",
+        [
+          "int",
+          4
+        ],
+        [
+          "scale",
+          2,
+          [
+            "feature"
+          ]
+        ]
+      ],
+      "witness": [
+        {
+          "initial": "11100100",
+          "target": 6
+        },
+        {
+          "initial": "11011000",
+          "target": 4
+        }
+      ]
+    },
+    "runner_cost": {
+      "exhaustive": {
+        "feature_evaluations": 131070,
+        "feature_node_visits_proxy": 9961480,
+        "oracle_cell_updates": 1966082,
+        "oracle_queries": 131070,
+        "pair_comparisons_proxy": 14563552,
+        "prediction_node_visits_proxy": 524280
+      },
+      "model_calls": 0,
+      "paid_inference_calls": 0,
+      "witness": {
+        "feature_evaluations": 2,
+        "feature_node_visits_proxy": 82,
+        "oracle_cell_updates": 16,
+        "oracle_queries": 2,
+        "pair_comparisons_proxy": 64,
+        "prediction_node_visits_proxy": 8
+      }
+    },
+    "runner_status": "refuted_claim"
+  }
+}

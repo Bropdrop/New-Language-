@@ -8,7 +8,11 @@
 - Matched search comparison with its effectively null result preserved.
 - Nonlinear control that correctly reports grammar exhaustion.
 
-## Next: DISTINCTION-002
+## Complete — DISTINCTION-002A offline framework validation
+
+An author-supplied feature separates an eight-cell nonlinear witness that defeats every function of the starting representation. A bounded proposal interpreter and an independent verifier agreed on the exact repair over 131,070 states, including 130,560 states at reserved sizes in this world family. Controls distinguish refuted claims, invalid inputs and exhausted budgets. See the [results and protocol](experiments/distinction_002a/README.md).
+
+## Proposed — DISTINCTION-002 blinded model study
 
 Can a single model diagnose a representational failure and propose an operator absent from its initial grammar?
 
