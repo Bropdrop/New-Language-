@@ -1,0 +1,8 @@
+[
+  {"claim":"Observation-only synthesis found finitely exact population predictors on all four fresh rule instances in both arms.","status":"VERIFIED_FINITE","basis":"Eight frozen fresh predictors independently evaluated on 8190 development and 122880 reserved states each."},
+  {"claim":"The investigators identified and certified an R2 information loss within the observation budget on the fresh instances.","status":"NOT_ACHIEVED","basis":"All eight fresh submissions had a null witness after 32 population disclosures. Primary success was 0/4 in each arm."},
+  {"claim":"The synthesized measurements carry information beyond R2 in these instances.","status":"POST_FREEZE_EVALUATOR_EVIDENCE","basis":"An evaluator census found R2-equal pairs with different true targets in each draw. The finitely exact frozen predictors use only R2 and g, so g must separate those pairs. These witnesses were unavailable to proposal selection."},
+  {"claim":"No extension was needed on the two fixed regression targets over the evaluated domain.","status":"VERIFIED_FINITE","basis":"Both strategies submitted exact R2-only expressions on both controls."},
+  {"claim":"Certificate-guided queries improved the primary outcome under this protocol.","status":"NO_OBSERVED_GAIN","basis":"Both arms achieved zero witnessed repairs on four matched draws. They have different planning and fitting costs."},
+  {"claim":"The pilot establishes globally compact or faster explanations, a universal identity, autonomous grammar invention, model discovery or transfer across world families.","status":"NOT_ESTABLISHED","basis":"Fixed languages, one seed permutation, a structured solver and four fresh local tables. No blinded model trial or family holdout."}
+]

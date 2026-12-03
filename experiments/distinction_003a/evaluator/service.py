@@ -8,7 +8,8 @@ import socketserver
 import sqlite3
 import threading
 
-from ..wire import Exhausted, Invalid, decode, digest, pack, read, save, state, validate
+from ..setup_trial import specification
+from ..wire import ROOT, Exhausted, Invalid, decode, digest, pack, read, save, state, validate
 from .worlds import pilot_worlds, population
 
 
@@ -20,11 +21,24 @@ def initialize(directory, world):
         db.execute("CREATE TABLE events (seq INTEGER PRIMARY KEY, request BLOB, response BLOB, terminal INTEGER)")
 
 
-def fresh(directory, registry):
+def fresh(directory, registry, setup_path):
+    setup = read(setup_path)
+    if setup != specification(ROOT/"packet",setup["model_version"],setup["decoding_settings"]):
+        raise Invalid("frozen setup differs from evaluator or public packet")
+    if Path(directory).exists():
+        raise Invalid("session directory already exists")
     # One registry for all future trials, including abandoned allocations.
     excluded = {w["table"] for w in pilot_worlds().values() if w["kind"] == "table4"}
     # The identity regression also has a four-cell truth table.
-    excluded.add(0xAAAA)
+    for offset in range(4):
+        excluded.add(sum(((i >> offset) & 1) << i for i in range(16)))
+    for offset in (0,1):
+        def known_rule(mask):
+            a,b,c = [(mask >> (offset+j)) & 1 for j in range(3)]
+            return a ^ (b | c)
+        excluded.add(sum(known_rule(i) << i for i in range(16)))
+    for offset in range(3):
+        excluded.add(sum((((i >> offset) ^ (i >> (offset+1))) & 1) << i for i in range(16)))
     with sqlite3.connect(registry, isolation_level=None) as db:
         db.execute("CREATE TABLE IF NOT EXISTS issued (rule INTEGER PRIMARY KEY)")
         db.execute("BEGIN IMMEDIATE")
@@ -35,7 +49,13 @@ def fresh(directory, registry):
         rule = secrets.choice(available)
         db.execute("INSERT INTO issued VALUES (?)", (rule,))
         db.commit()
-    initialize(directory, {"kind": "table4", "table": rule})
+    world = {"kind":"table4","table":rule}
+    initialize(directory,world)
+    salt = secrets.token_hex(32)
+    save(Path(directory)/"salt.json",salt)
+    (Path(directory)/"setup.json").write_bytes(setup_path.read_bytes())
+    save(Path(directory)/"commitment.json",{"sha256":digest(bytes.fromhex(salt)+pack(world)),
+                                           "setup_sha256":digest(setup_path.read_bytes())})
 
 
 def transcript(directory):
@@ -58,6 +78,9 @@ def respond(directory, raw):
             if type(message) is not dict or len(message) != 1:
                 raise Invalid("one action required")
             action, value = next(iter(message.items()))
+            if len(history) == 39 and action not in ("stop","submit"):
+                terminal = True
+                raise Exhausted("request limit")
             if action == "observe":
                 queried = {decode(q)["observe"] for q, a, _ in history if "population" in decode(a)}
                 if len(queried) >= 32:
@@ -81,8 +104,8 @@ def respond(directory, raw):
             if terminal:
                 answer["frozen_sha256"] = digest(pack(message))
         if len(history) == 39 and not terminal:
-            # The final request still gets its ordinary disclosure. No next request is admitted.
             terminal = True
+            answer = {"error":"resource_exhausted","frozen_sha256":digest(pack(message))}
         db.execute("INSERT INTO events(request,response,terminal) VALUES (?,?,?)",
                    (pack(message), pack(answer), terminal))
         return answer
@@ -127,19 +150,28 @@ if __name__ == "__main__":
     init = cmds.add_parser("fresh")
     init.add_argument("directory", type=Path)
     init.add_argument("registry", type=Path)
+    init.add_argument("setup", type=Path)
     serve = cmds.add_parser("serve")
     serve.add_argument("directory", type=Path)
     serve.add_argument("socket")
+    close = cmds.add_parser("close", help="operator closes an expired guest with no submission")
+    close.add_argument("directory", type=Path)
     export = cmds.add_parser("export")
     export.add_argument("directory", type=Path)
     export.add_argument("output", type=Path)
     args = parser.parse_args()
     if args.action == "fresh":
         os.umask(0o077)
-        fresh(args.directory, args.registry)
+        fresh(args.directory, args.registry, args.setup)
     elif args.action == "serve":
         with server(args.directory, args.socket) as service:
             service.serve_forever()
+    elif args.action == "close":
+        answer = respond(args.directory, b'{"stop":"resource_exhausted"}')
+        if "frozen_sha256" in answer:
+            save(args.directory/"operator_close.json",{"event":len(transcript(args.directory)),
+                                                      "reason":"investigator disconnected at expiry"})
+        print(answer)
     else:
         events = transcript(args.directory)
         if not events or "frozen_sha256" not in events[-1]["response"]:

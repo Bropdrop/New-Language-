@@ -2,7 +2,6 @@
 import argparse
 from contextlib import contextmanager
 import json
-import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -36,11 +35,14 @@ def freeze(directory):
                 initialize(instance, world)
                 start = time.monotonic()
                 with background(instance, endpoint):
-                    proc = subprocess.run([sys.executable, "-E", "-s", "-B", "baseline.py", arm],
-                                          cwd=stage, env={"ORACLE_SOCKET": str(endpoint), "LC_ALL": "C"},
-                                          capture_output=True, text=True, timeout=90)
-                if proc.returncode:
-                    if proc.returncode not in (-9, -24) and "MemoryError" not in proc.stderr:
+                    try:
+                        proc = subprocess.run([sys.executable, "-E", "-s", "-B", "baseline.py", arm],
+                                              cwd=stage, env={"ORACLE_SOCKET": str(endpoint), "LC_ALL": "C"},
+                                              capture_output=True, text=True, timeout=90)
+                    except subprocess.TimeoutExpired:
+                        proc = None
+                if proc is None or proc.returncode:
+                    if proc is not None and proc.returncode not in (-9, -24) and "MemoryError" not in proc.stderr:
                         raise RuntimeError(proc.stderr)
                     respond(instance, b'{"stop":"resource_exhausted"}')
                     stats = {"fit_attempts": [], "discovery_work": None, "maxrss_kib": None}
