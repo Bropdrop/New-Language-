@@ -1,0 +1,18 @@
+{
+  "checked": 65536,
+  "coefficient_order": [
+    "n",
+    "W",
+    "C1",
+    "C2",
+    "T111"
+  ],
+  "coefficient_rows_sha256": "7a8ca1b3261b081f22e16b833c62a524b4555dac12a1951119b996d2eda3ff98",
+  "failures": 0,
+  "model_calls": 0,
+  "oracle_cell_outputs": 524288,
+  "paid_inference_calls": 0,
+  "ring_length": 8,
+  "rules": 256,
+  "states_per_rule": 256
+}
