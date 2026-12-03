@@ -1,0 +1,166 @@
+{
+  "columns": [
+    "n",
+    "W",
+    "C1",
+    "C2",
+    "C3",
+    "T111",
+    "M(11?1)",
+    "M(1?11)",
+    "M(1111)"
+  ],
+  "states": [
+    "00010001101001",
+    "00001001100101",
+    "00011010011101",
+    "00010111001011",
+    "00011010111111",
+    "00010111101111",
+    "00000000000000",
+    "00000000000001",
+    "00000000000011"
+  ],
+  "rows": [
+    [
+      14,
+      5,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      14,
+      5,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      14,
+      7,
+      3,
+      3,
+      3,
+      1,
+      2,
+      0,
+      0
+    ],
+    [
+      14,
+      7,
+      3,
+      3,
+      3,
+      1,
+      0,
+      2,
+      0
+    ],
+    [
+      14,
+      9,
+      6,
+      6,
+      5,
+      4,
+      4,
+      4,
+      3
+    ],
+    [
+      14,
+      9,
+      6,
+      6,
+      5,
+      4,
+      3,
+      4,
+      2
+    ],
+    [
+      14,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      14,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      14,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "augmentation_scan": [
+    {
+      "state": "00000000000000",
+      "added": true,
+      "rank_after": 7
+    },
+    {
+      "state": "00000000000001",
+      "added": true,
+      "rank_after": 8
+    },
+    {
+      "state": "00000000000010",
+      "added": false,
+      "rank_after": 8
+    },
+    {
+      "state": "00000000000011",
+      "added": true,
+      "rank_after": 9
+    }
+  ],
+  "candidate_states_rank_tested": 10,
+  "solver_matrix_orders": [
+    3,
+    6
+  ],
+  "diagnostic_determinant": -2,
+  "old_term_determinant": 70,
+  "full_determinant": 140,
+  "planning_label_queries": 0,
+  "inherited_length14_planning": {
+    "states": 16384,
+    "fibres": 972,
+    "target_queries": 0,
+    "reference_differences": 15412,
+    "distinct_nonzero_rank_tests": 3,
+    "bit_rotations": 114688,
+    "mismatch_popcounts": 114688,
+    "motif_popcounts": 147456
+  }
+}
