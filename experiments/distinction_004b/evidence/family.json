@@ -1,0 +1,73 @@
+{
+  "equal_after_pairs": [
+    4294967296,
+    1174405120,
+    362807296,
+    99205120,
+    40247296,
+    11005120,
+    3839500
+  ],
+  "tables": 4294967296,
+  "failures_at_14": 4195762176,
+  "sufficient_at_14_but_fail_elsewhere": 95365620,
+  "sufficient_at_every_length": 3839500,
+  "some_failure": 4291127796,
+  "examples": [
+    {
+      "name": "zero",
+      "table": 0,
+      "populations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "five_way_AND",
+      "table": 2147483648,
+      "populations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "inherited_f2_fixture",
+      "table": 1768516010,
+      "populations": [
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        10,
+        10,
+        8,
+        8
+      ]
+    }
+  ],
+  "half_assignments": 131072
+}

@@ -1,0 +1,92 @@
+{
+  "geometry": {
+    "mixed_minor": {
+      "zero_based_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "signed_minor": -2
+    },
+    "local_minors": [
+      {
+        "zero_based_columns": [
+          0,
+          1,
+          3
+        ],
+        "signed_minor": 2
+      },
+      {
+        "zero_based_columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "signed_minor": 2
+      }
+    ],
+    "five_way_AND_ambiguous_fibres": [
+      0,
+      2
+    ]
+  },
+  "f2": {
+    "old_supports": [
+      0,
+      1,
+      3,
+      5,
+      9,
+      7,
+      11,
+      13,
+      15,
+      17
+    ],
+    "old_coefficients": [
+      0,
+      3,
+      -4,
+      -3,
+      -3,
+      6,
+      4,
+      3,
+      -6,
+      -2
+    ],
+    "span_five_supports": [
+      19,
+      21,
+      23,
+      25,
+      27,
+      29,
+      31
+    ],
+    "span_five_coefficients": [
+      2,
+      2,
+      -4,
+      2,
+      -2,
+      -2,
+      4
+    ]
+  },
+  "classification": {
+    "unit_table_local_inputs": 1024,
+    "direct_unit_endpoint_populations": 384,
+    "sufficient_from_coefficient_criterion": 3839500
+  },
+  "verifier_states": 49152,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
