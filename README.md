@@ -2,7 +2,7 @@
 
 **Research into finding what a representation cannot distinguish, and developing a more useful language of explanation.**
 
-**DISTINCTION-001** completed the supplied-grammar pilot. **DISTINCTION-002A** independently verified an author-supplied representation extension on 131,070 states of one nonlinear world. The blinded model study remains proposed.
+**DISTINCTION-001** completed the supplied-grammar pilot. **DISTINCTION-002A** independently verified an author-supplied representation extension on 131,070 states of one nonlinear world. **DISTINCTION-002B** found and independently verified a second extension beyond the improved representation for the two-step target. The blinded model study remains proposed.
 
 ## The research question
 
@@ -68,6 +68,16 @@ bash experiments/distinction_002a/reproduce.sh
 ```
 
 The experiment used an author-supplied example in one known world family and made zero model or paid inference calls. See the [contract, derivation, work counts and reproduction commands](experiments/distinction_002a/README.md).
+
+## DISTINCTION-002B — a second information-bearing measurement
+
+The two six-cell states `110100` and `101100` share every cyclic pair mismatch count and the 002A triple count. After two nonlinear updates their populations are 3 and 2. A signed count of five initial-state motifs is 0 and −1 on this pair. Adding it raises the six-cell uniform accuracy ceiling from 58/64 to 64/64 and gives an exact predictor on all 131,070 states at lengths 1–16.
+
+The development investigation derived the feature by local Boolean expansion after checking all 256 three-cell rules on every eight-cell state. The proposal was frozen before evaluating lengths 13–16. The independent replay also checked the general cyclic identity on all 32 five-cell neighbourhoods. See the [derivation, costs, controls and claim ledger](experiments/distinction_002b/README.md).
+
+```bash
+bash experiments/distinction_002b/reproduce.sh
+```
 
 ## Proposed blinded model study
 

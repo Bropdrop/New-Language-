@@ -1,0 +1,1083 @@
+{
+  "baseline": {
+    "canonical_bytes": 171,
+    "expression": [
+      "count",
+      [
+        "xor",
+        [
+          "xor",
+          [
+            "cell",
+            -2
+          ],
+          [
+            "or",
+            [
+              "cell",
+              -1
+            ],
+            [
+              "cell",
+              0
+            ]
+          ]
+        ],
+        [
+          "or",
+          [
+            "xor",
+            [
+              "cell",
+              -1
+            ],
+            [
+              "or",
+              [
+                "cell",
+                0
+              ],
+              [
+                "cell",
+                1
+              ]
+            ]
+          ],
+          [
+            "xor",
+            [
+              "cell",
+              0
+            ],
+            [
+              "or",
+              [
+                "cell",
+                1
+              ],
+              [
+                "cell",
+                2
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "simulation_rule_calls_per_position": 2,
+    "unshared_cell_reads_per_position": 9
+  },
+  "certificate": {
+    "checks": {
+      "accurate_targets": true,
+      "different_f2": true,
+      "different_targets": true,
+      "equal_R1": true,
+      "equal_length": true
+    },
+    "observations": [
+      {
+        "T111": 0,
+        "f2": 0,
+        "path": [
+          "110100",
+          "100111",
+          "011100"
+        ],
+        "phi": [
+          3,
+          4,
+          4,
+          2
+        ],
+        "prediction": 3,
+        "target": 3
+      },
+      {
+        "T111": 0,
+        "f2": -1,
+        "path": [
+          "101100",
+          "101011",
+          "001010"
+        ],
+        "phi": [
+          3,
+          4,
+          4,
+          2
+        ],
+        "prediction": 2,
+        "target": 2
+      }
+    ],
+    "passed": true,
+    "work": {
+      "T111_reads_proxy": 36,
+      "feature_evaluations": 2,
+      "feature_literal_reads_proxy": 240,
+      "oracle_cell_updates": 24,
+      "oracle_queries": 2,
+      "pair_comparisons_proxy": 36,
+      "prediction_terms_proxy": 8
+    }
+  },
+  "derivation_work": {
+    "coefficient_subtractions": 2560,
+    "local_rule_calls": 128,
+    "local_table_rows": 32,
+    "polarity_candidates": 32
+  },
+  "description_size": {
+    "feature_bytes": 61,
+    "feature_literals": 20,
+    "feature_terms": 5,
+    "prediction_bytes": 40,
+    "prediction_terms": 4,
+    "submission_bytes": 347
+  },
+  "evaluation": {
+    "by_size": [
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 0,
+            "classes": 2,
+            "optimal_correct": 2
+          },
+          "R1": {
+            "ambiguous": 0,
+            "classes": 2,
+            "optimal_correct": 2
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 2,
+            "optimal_correct": 2
+          }
+        },
+        "checked": 2,
+        "failures": 0,
+        "n": 1,
+        "rows_sha256": "4c6d826dc22e837b92964ac03bbc8034600396cf9a5e3ce4dcd38ab0610fe595"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 0,
+            "classes": 3,
+            "optimal_correct": 4
+          },
+          "R1": {
+            "ambiguous": 0,
+            "classes": 3,
+            "optimal_correct": 4
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 3,
+            "optimal_correct": 4
+          }
+        },
+        "checked": 4,
+        "failures": 0,
+        "n": 2,
+        "rows_sha256": "084fa45249818209473497bb67ee803533066a89d8f384a2c1c6c8cbcf9da2ef"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 0,
+            "classes": 4,
+            "optimal_correct": 8
+          },
+          "R1": {
+            "ambiguous": 0,
+            "classes": 4,
+            "optimal_correct": 8
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 4,
+            "optimal_correct": 8
+          }
+        },
+        "checked": 8,
+        "failures": 0,
+        "n": 3,
+        "rows_sha256": "025cee5e17bdb7794854d5c4b6d88571194657d07be33fe472b6d7e0517bcbe6"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 0,
+            "classes": 6,
+            "optimal_correct": 16
+          },
+          "R1": {
+            "ambiguous": 0,
+            "classes": 6,
+            "optimal_correct": 16
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 6,
+            "optimal_correct": 16
+          }
+        },
+        "checked": 16,
+        "failures": 0,
+        "n": 4,
+        "rows_sha256": "84e63d1665bfec2d228df3d5dc01e3178ca179cf8f8ed058451da3baabbab0ad"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 0,
+            "classes": 8,
+            "optimal_correct": 32
+          },
+          "R1": {
+            "ambiguous": 0,
+            "classes": 8,
+            "optimal_correct": 32
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 8,
+            "optimal_correct": 32
+          }
+        },
+        "checked": 32,
+        "failures": 0,
+        "n": 5,
+        "rows_sha256": "48b356ab1d21dccbf82a7e93ad349ae86c98d8ae9d35698fcebc2fd784d3ab1f"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 1,
+            "classes": 13,
+            "histograms": [
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                [
+                  1,
+                  2,
+                  2,
+                  2
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  2,
+                  2,
+                  4,
+                  4
+                ],
+                [
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  2,
+                  4,
+                  2,
+                  4
+                ],
+                [
+                  [
+                    2,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  2,
+                  4,
+                  4,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  2,
+                  4,
+                  6
+                ],
+                [
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  4,
+                  4,
+                  2
+                ],
+                [
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  6,
+                  0,
+                  6
+                ],
+                [
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              [
+                [
+                  4,
+                  2,
+                  4,
+                  4
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  4,
+                  4,
+                  2,
+                  4
+                ],
+                [
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  4,
+                  4,
+                  4,
+                  0
+                ],
+                [
+                  [
+                    6,
+                    3
+                  ]
+                ]
+              ],
+              [
+                [
+                  5,
+                  2,
+                  2,
+                  2
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  6,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "optimal_correct": 58
+          },
+          "R1": {
+            "ambiguous": 1,
+            "classes": 13,
+            "histograms": [
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                [
+                  1,
+                  2,
+                  2,
+                  2,
+                  0
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  2,
+                  2,
+                  4,
+                  4,
+                  0
+                ],
+                [
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  2,
+                  4,
+                  2,
+                  4,
+                  0
+                ],
+                [
+                  [
+                    2,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  2,
+                  4,
+                  4,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  2,
+                  4,
+                  6,
+                  1
+                ],
+                [
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  4,
+                  4,
+                  2,
+                  0
+                ],
+                [
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  6,
+                  0,
+                  6,
+                  0
+                ],
+                [
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              [
+                [
+                  4,
+                  2,
+                  4,
+                  4,
+                  2
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  4,
+                  4,
+                  2,
+                  4,
+                  1
+                ],
+                [
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  4,
+                  4,
+                  4,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    6,
+                    3
+                  ]
+                ]
+              ],
+              [
+                [
+                  5,
+                  2,
+                  2,
+                  2,
+                  3
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  6,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "optimal_correct": 58
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 14,
+            "histograms": [
+              [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                [
+                  1,
+                  2,
+                  2,
+                  2,
+                  0,
+                  3
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  2,
+                  2,
+                  4,
+                  4,
+                  0,
+                  2
+                ],
+                [
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  2,
+                  4,
+                  2,
+                  4,
+                  0,
+                  1
+                ],
+                [
+                  [
+                    2,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  2,
+                  4,
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    3
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  2,
+                  4,
+                  6,
+                  1,
+                  2
+                ],
+                [
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  4,
+                  4,
+                  2,
+                  0,
+                  -1
+                ],
+                [
+                  [
+                    2,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  4,
+                  4,
+                  2,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  3,
+                  6,
+                  0,
+                  6,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    3,
+                    2
+                  ]
+                ]
+              ],
+              [
+                [
+                  4,
+                  2,
+                  4,
+                  4,
+                  2,
+                  1
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  4,
+                  4,
+                  2,
+                  4,
+                  1,
+                  0
+                ],
+                [
+                  [
+                    4,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  4,
+                  4,
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  [
+                    6,
+                    3
+                  ]
+                ]
+              ],
+              [
+                [
+                  5,
+                  2,
+                  2,
+                  2,
+                  3,
+                  0
+                ],
+                [
+                  [
+                    3,
+                    6
+                  ]
+                ]
+              ],
+              [
+                [
+                  6,
+                  0,
+                  0,
+                  0,
+                  6,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "optimal_correct": 64
+          }
+        },
+        "checked": 64,
+        "failures": 0,
+        "n": 6,
+        "rows_sha256": "a6e8d7f1fbfcfce267903473b43ec19130d37f83b7127877aac1b10ccf5f0829"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 2,
+            "classes": 18,
+            "optimal_correct": 114
+          },
+          "R1": {
+            "ambiguous": 2,
+            "classes": 18,
+            "optimal_correct": 114
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 20,
+            "optimal_correct": 128
+          }
+        },
+        "checked": 128,
+        "failures": 0,
+        "n": 7,
+        "rows_sha256": "fa784f28df50db21f5e429b454d57961ef1f8c4f71bc69676345c74d0e9a40d1"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 6,
+            "classes": 29,
+            "optimal_correct": 208
+          },
+          "R1": {
+            "ambiguous": 5,
+            "classes": 30,
+            "optimal_correct": 216
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 35,
+            "optimal_correct": 256
+          }
+        },
+        "checked": 256,
+        "failures": 0,
+        "n": 8,
+        "rows_sha256": "7db7197e04417015a5fc9ca7116f23ad37be4f14bf00ae677d02bb76fe5e3d47"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 10,
+            "classes": 46,
+            "optimal_correct": 422
+          },
+          "R1": {
+            "ambiguous": 10,
+            "classes": 46,
+            "optimal_correct": 422
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 56,
+            "optimal_correct": 512
+          }
+        },
+        "checked": 512,
+        "failures": 0,
+        "n": 9,
+        "rows_sha256": "e3b738134bc5930474da0e5c306fc472e43076afbd1530e3cc5cc1ec4a5d4eee"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 20,
+            "classes": 75,
+            "optimal_correct": 794
+          },
+          "R1": {
+            "ambiguous": 20,
+            "classes": 78,
+            "optimal_correct": 824
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 98,
+            "optimal_correct": 1024
+          }
+        },
+        "checked": 1024,
+        "failures": 0,
+        "n": 10,
+        "rows_sha256": "d21ce2cf9ca2da46137a44f28c5a3a50d1143dafe75060053302e639aa490e56"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 40,
+            "classes": 126,
+            "optimal_correct": 1608
+          },
+          "R1": {
+            "ambiguous": 40,
+            "classes": 126,
+            "optimal_correct": 1608
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 166,
+            "optimal_correct": 2048
+          }
+        },
+        "checked": 2048,
+        "failures": 0,
+        "n": 11,
+        "rows_sha256": "cf2646c455912418f77ffbf7b6623470a28a73b2929bb980f2ea61dab32d1d06"
+      },
+      {
+        "ceilings": {
+          "Phi": {
+            "ambiguous": 80,
+            "classes": 201,
+            "optimal_correct": 2914
+          },
+          "R1": {
+            "ambiguous": 78,
+            "classes": 218,
+            "optimal_correct": 3130
+          },
+          "R2": {
+            "ambiguous": 0,
+            "classes": 299,
+            "optimal_correct": 4096
+          }
+        },
+        "checked": 4096,
+        "failures": 0,
+        "n": 12,
+        "rows_sha256": "c20b6065f038808a01e8f6ed7f564f29ddcf9113ad5c1f38f8b312098e7161d8"
+      }
+    ],
+    "checked": 8190,
+    "failures": 0,
+    "first_counterexample": null,
+    "model_calls": 0,
+    "paid_inference_calls": 0,
+    "status": "verified_finite",
+    "work": {
+      "T111_reads_proxy": 270342,
+      "feature_evaluations": 8190,
+      "feature_literal_reads_proxy": 1802280,
+      "oracle_cell_updates": 180228,
+      "oracle_queries": 8190,
+      "pair_comparisons_proxy": 489696,
+      "prediction_terms_proxy": 32760
+    }
+  },
+  "model_calls": 0,
+  "paid_inference_calls": 0,
+  "search": [
+    {
+      "horizon": 2,
+      "scanned_by_length": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        14
+      ],
+      "status": "obstruction",
+      "witness": [
+        {
+          "initial": "110100",
+          "target": 3
+        },
+        {
+          "initial": "101100",
+          "target": 2
+        }
+      ],
+      "work": {
+        "T111_reads_proxy": 1026,
+        "oracle_cell_updates": 684,
+        "oracle_queries": 76,
+        "pair_comparisons_proxy": 732
+      }
+    }
+  ],
+  "selected_polarity": 28,
+  "status": "verified_finite"
+}

@@ -1,0 +1,9 @@
+[
+  {"claim":"At fixed length, R1 determines the population after one update for every three-cell binary rule.","status":"WRITTEN_DERIVATION_AND_FINITE_REPLAY","basis":"Eight multilinear coefficients group into n, W, C1, C2 and T111. Independently checked 65536 eight-cell rule/state cases."},
+  {"claim":"R1 loses information needed for the two-step population under the existing nonlinear update.","status":"CERTIFIED","basis":"At length six, 110100 and 101100 have the same (3,4,4,2,0) R1 tuple and targets 3 and 2."},
+  {"claim":"The signed five-motif measurement carries information beyond R1.","status":"CERTIFIED","basis":"It is 0 and -1 on that equal-R1 witness. All inputs to its definition are initial cells."},
+  {"claim":"2C1+C2-3T111+f2 predicts the two-step population at every positive ring length.","status":"WRITTEN_DERIVATION_AND_FINITE_REPLAY","basis":"Local Boolean expansion, cyclic summation, independent check of all 32 local cases, and 8190 development plus 122880 reserved predictions with zero errors."},
+  {"claim":"Uniform exact-match ceilings at the witness length are 58/64 for Phi, 58/64 for R1 and 64/64 for R2.","status":"VERIFIED_FINITE","basis":"Independent feature-class outcome histograms. R2 has zero ambiguous classes at each length from 1 through 16."},
+  {"claim":"The submitted motif decomposition is globally minimal, necessary term by term, faster, or reusable across world families.","status":"NOT_ESTABLISHED","basis":"Selection ranked 32 polarity expansions for a single target. Description and operation counts are specific to the contract."},
+  {"claim":"A blinded model autonomously discovered a new grammar.","status":"NOT_TESTED","basis":"Development investigation using mathematical derivation and deterministic search. Zero experimental model calls and zero paid inference calls."}
+]

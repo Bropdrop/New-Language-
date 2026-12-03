@@ -23,6 +23,8 @@ jobs:
           python-version: '3.12'
       - name: Check the committed evidence manifest
         run: sha256sum --check SHA256SUMS.txt
+      - name: Verify and regenerate DISTINCTION-002B before the pilot writes fresh timing records
+        run: bash experiments/distinction_002b/reproduce.sh
       - name: Independently replay the committed evidence
         run: python verify.py
       - name: Reproduce the experiment

@@ -12,6 +12,10 @@
 
 An author-supplied feature separates an eight-cell nonlinear witness that defeats every function of the starting representation. A bounded proposal interpreter and an independent verifier agreed on the exact repair over 131,070 states, including 130,560 states at reserved sizes in this world family. Controls distinguish refuted claims, invalid inputs and exhausted budgets. See the [results and protocol](experiments/distinction_002a/README.md).
 
+## Complete — DISTINCTION-002B second representation extension
+
+A six-cell witness proves that the 002A representation still loses information about the two-step target. A derived signed motif count repairs that failure. Independent replay found zero errors on all 8,190 development and 122,880 reserved states in the known world. The per-milestone ledger records the finite and algebraic claims, measured description sizes and limits on generalization. [DISTINCTION-002B evidence](experiments/distinction_002b/README.md)
+
 ## Proposed — DISTINCTION-002 blinded model study
 
 Can a single model diagnose a representational failure and propose an operator absent from its initial grammar?

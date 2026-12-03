@@ -1,0 +1,55 @@
+{
+  "feature": [
+    [
+      2,
+      "1000"
+    ],
+    [
+      -4,
+      "11000"
+    ],
+    [
+      2,
+      "11?00"
+    ],
+    [
+      -1,
+      "1?00"
+    ],
+    [
+      2,
+      "1?000"
+    ]
+  ],
+  "horizon": 2,
+  "origin": "Integer multilinear derivation and deterministic polarity ranking during DISTINCTION-002B",
+  "prediction": [
+    [
+      2,
+      "C1"
+    ],
+    [
+      1,
+      "C2"
+    ],
+    [
+      -3,
+      "T111"
+    ],
+    [
+      1,
+      "f2"
+    ]
+  ],
+  "version": "DISTINCTION-002B/1",
+  "witness": [
+    {
+      "initial": "110100",
+      "target": 3
+    },
+    {
+      "initial": "101100",
+      "target": 2
+    }
+  ]
+}
