@@ -1,0 +1,4 @@
+All 12 deterministic transcripts and freeze hashes match byte for byte.
+Reviewer in-process adapter; transport and isolation were not replayed.
+003A numerical review, in-process regeneration, controls and pair diagnostic passed.
+Socket transport, child process caps and model isolation are outside this command.

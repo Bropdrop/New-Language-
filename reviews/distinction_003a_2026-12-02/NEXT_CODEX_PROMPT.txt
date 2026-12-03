@@ -1,0 +1,68 @@
+Continue Bropdrop/New-Language- with DISTINCTION-003B: witness reachability and informative query selection.
+
+This is an operator/implementation task, not the clean investigator context for a blinded model trial. Implement and run the next OFFLINE deterministic milestone. Do not repeat DISTINCTION-003A, run a live model, spend API credits, or start the larger grammar-invention/family-holdout study.
+
+FIRST CHECK CURRENT MAIN
+
+Fetch actual main and inspect open PRs before editing. DISTINCTION-003A was merged in PR #3 at 44a603c4ca10214038271704a8141d354377e686. Read AGENTS.md, README.md, THEORY.txt, ROADMAP.md, NEXT_EXPERIMENT.json, all relevant claim ledgers, and reviews/distinction_003a_2026-12-02/README.md with its evidence and scripts. Check whether 003B already exists; continue actual current work instead of overwriting or duplicating it.
+
+Read the original 003A protocol, reproduction script, independent verifier, baseline, frozen transcripts, RUN_MODEL.md and runtime/guest_probe.json. Confirm the original scientific manifests. Necessary commits, pushes, PRs and merges after verification are authorized. One assistant only: no subagents or conversations with other agents. Deterministic checker programs are permitted.
+
+PRESERVE THE BASELINE
+
+003A remains 4/4 finitely exact fresh predictors and 0/4 investigator-certified extensions in EACH arm. Both old-only controls passed. Keep every 001, 002A, 002B and 003A scientific file and original score unchanged. Put new code, protocol, ledgers and results under experiments/distinction_003b/. Do not award retrospective investigator credit for evaluator witnesses.
+
+The independent operator review reproduced six deterministic evidence files byte for byte through an explicitly labelled in-process adapter. The unmodified local reproduction command was blocked at Unix-socket creation after the committed verifier passed. The original main CI passed on its compatible host. Do not conflate these checks or claim local transport/isolation verification.
+
+The new diagnostic found:
+- All sixteen non-rotational equal-R2 pairs in each guided transcript have identical four-cell histograms. Such pairs have equal targets under EVERY one-step four-input table, since the target is the dot product of that histogram and the table.
+- The guided last sixteen queries added only two rotation orbits. Queries 17-28 are twelve rotations of one state. Guided covered 17 orbits overall, random 30. The policy excluded the anchor's orbit but not every previously observed orbit.
+- At length 12 there are 299 R2 classes, only one with differing four-cell histograms. Draws 1-3 each have 144 target-disagreeing pairs; draw 0 has none. Draw 0 first has a witness at length 13. All four exposed draws have witnesses at length 13.
+Treat these four worlds and all their revealed witnesses as DEVELOPMENT material only.
+
+QUESTION AND MATCHED DESIGN
+
+Test whether separately fixing rotation redundancy and selecting potentially informative equal-R2 pairs improves OBSERVED witness acquisition under a fixed 32-query budget. Factor query length to distinguish domain reachability from selection quality.
+
+Use eight fresh four-input tables, two fixed old-only controls, two precommitted query-priority seeds, two separate query domains (exactly length 12 or exactly length 13), and four deterministic policies. This is 160 frozen submissions: 128 on fresh worlds and 32 controls. The eight fresh worlds are the independent instance units; repeated seeds, lengths and arms are matched conditions, not additional independent worlds.
+
+The four policies are:
+1. Seeded random continuation.
+2. Legacy equal-R2/non-anchor-rotation pairing, preserving its selection semantics after the shared prefix.
+3. Equal-R2 pairing that globally excludes every already observed rotation orbit after the shared prefix.
+4. The same global rotation exclusion plus selection of nonzero PUBLIC candidate-feature contrasts within R2 classes.
+
+For each length and seed, all policies receive the same first sixteen queried states and targets. Select that prefix deterministically from the seeded permutation while skipping repeated rotation orbits. Thereafter each policy has sixteen remaining valid queries. Define all tie breaks and fallbacks before fresh allocation. Spend at most 32 distinct states, preserve a single terminal decision, and count rejected requests and resource failures. No answer-dependent retries or trial replacement.
+
+For policy 4, use only raw-state measurements in the supplied vocabulary. Prefer pairs differing in the three span-four products M(11?1), M(1?11), M(1111), before moving to the published span-five product vocabulary. Prefer contrast directions not already spanned by tried contrasts, with exact arithmetic and charged work. Permit two previously unobserved endpoints when no observed anchor offers an informative partner; reserve enough remaining query slots for both. Do not require the rare useful R2 class to appear in the common prefix. Specify deterministic choice order, widening, post-witness fill and budget fallback completely in the frozen protocol.
+
+Never use private tables, simulator calls, evaluator classifications or known witness strings to choose investigator queries. A difference in a candidate feature is only a hypothesis: only two ACTUAL oracle observations with equal full R2 and unequal targets can earn certificate credit. Do not count repeated rotations or repeated contrast directions as new independent evidence. Include contrast selection and linear-algebra costs in the ledger.
+
+Keep the 003A feature language and final fitting procedure fixed across all four policies. Changing query policy must not quietly enlarge the grammar or give one arm rule access. The candidate vocabulary is deliberately well matched to this family; acknowledge this advantage.
+
+FREEZE BEFORE FRESH EVALUATION
+
+1. Develop on the exposed 003A cases and explicit fixtures only. Set concrete, equal per-run caps for signature work, orbit canonicalization, candidate motifs, contrast/rank operations, fitting, requests and process resources. Account for the larger length-13 search domain; do not silently retain an impossible 4,200-signature cap or hide precomputation. Freeze the protocol, sources, query seeds, split, allocation rule, outcomes, caps and stopping rules in a committed checkpoint BEFORE any fresh allocation or target examination.
+2. Then allocate eight tables from the undeclared pool using operator randomness, without target-based screening. Exclude previously exposed/issued tables and embedded controls by the frozen rule, sample without replacement, and keep the allocation and salt private from the investigator code until all submissions are frozen. Record every attempted or abandoned allocation. Fresh tables may still have equivalent population behavior; do not reject them for that reason.
+3. Retain all eight selected worlds, including worlds with no possible witness. Run all matched conditions once. Commit transcripts, terminal submissions and hash commitments BEFORE opening reserved evaluation. No re-selection after seeing failures.
+4. Use a common new development domain of lengths 1-13 (16,382 states) and reserved domain of lengths 14-16 (114,688 states) for BOTH query lengths. The original 003A split remains untouched. Independent evaluation must check all 131,070 states for each valid submitted predictor.
+
+OUTCOMES AND VERIFIER
+
+Primary outcome: an investigator-observed equal-full-R2/unequal-target witness, separation by the submitted g, and zero prediction errors in both splits. Keep every fresh draw in its original denominator. Report exact prediction alone, witness acquisition, finite old-only sufficiency, failed fits, invalid submissions, request caps, resource exhaustion and actual work separately.
+
+After freeze, independently census witness availability at the permitted query length and through the evaluated domain. Report (a) reachable but missed, (b) unavailable at the query length but present elsewhere, and (c) no obstruction found through length 16. These are explanatory strata, not a replacement primary denominator. Do not label finite absence as universal sufficiency. Report each seed and matched world; do not make an unsupported statistical superiority or speed claim.
+
+Keep the verifier numerically independent of generator/simulator/synthesis modules. It must reconstruct allocations after unsealing, query choices, rotation exclusions, public-feature contrasts, budgets, frozen decisions, true observed certificates and predictions. Test false labels, unequal/full-R2 omissions, renamed old features, witness-only fits that fail elsewhere, forged success, altered commitments, forbidden operations, repeated-orbit selection and unreachable-witness cases. A selected profile difference or failed old-only linear fit must not be accepted as an obstruction proof.
+
+Charge discovery and certification separately, including cached orbit/signature/motif work, priority hashes, contrast/rank operations, failed fits, simulator reference work and every retry/rejection. Do not sum incompatible work units into a fake speed metric. Retain raw logs, failure evidence and deterministic hashes.
+
+EXECUTION AND DELIVERY
+
+No live model trial, API spending, new agent, weakened preflight or blinding claim. The original Docker host lacked the required cgroup limits. The current operator context knows the rules. Preserve that limitation even if offline CI is available. If the host blocks transport or process limits, record exactly what ran and what remains unverified; an in-process mathematical check cannot establish transport or isolation.
+
+Add reproducible commands and appropriate CI for the new offline experiment. Preserve all earlier archive bytes; add new documentation outside frozen archives if existing root documentation is manifest-protected. Do not force-push shared history or merge failed checks.
+
+Deliver the protocol/freeze/evaluation commit chronology, per-policy/per-length/per-seed results, witness-availability strata, independent replay and byte-comparison results, cost records, original archive preservation checks, limitations and the next recommendation. Create a PR, verify its exact submitted head and merge after checks pass under the standing authorization. Confirm resulting main and main CI. If any required check is blocked, state the exact boundary and leave the affected claim unverified.
+
+Scope boundary: this tests finite observation-only witness diagnosis and synthesis inside the supplied language. Autonomous grammar invention, global minimality, compression against direct simulation, speed advantage, cross-family transfer and blinded model discovery remain unestablished unless separately supported by an explicitly authorized later study.
