@@ -1,0 +1,21 @@
+{
+  "false_disclosure": "corrupted population",
+  "truncated_schedule": "incomplete schedule or false candidate record",
+  "false_rank": "false prefix rank",
+  "dependent_columns": "singular public design",
+  "omitted_f2": "unequal or truncated full key",
+  "wrong_sign": "incorrect canonical vector",
+  "forbidden_feature": "invalid grammar",
+  "separating_feature_wrong_predictor": "incorrect executable polynomial",
+  "witness_only_fit_counterexample": {
+    "state": "0",
+    "submitted": -3,
+    "true": 0
+  },
+  "omitted_reserved_length": "incomplete finite domain",
+  "nonintegral_fit": {
+    "status": "out_of_contract",
+    "reason": "non-integral grouped coefficient"
+  },
+  "changed_submission_hash": "changed joint freeze"
+}
