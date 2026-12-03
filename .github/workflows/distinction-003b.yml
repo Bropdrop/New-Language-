@@ -1,0 +1,27 @@
+name: Verify DISTINCTION-003B
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  witness-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Reproduce and independently certify all 160 matched submissions
+        run: bash experiments/distinction_003b/reproduce.sh
+      - name: Check the published per-condition table against the verified evidence
+        run: |
+          python -m experiments.distinction_003b.report > "$RUNNER_TEMP/conditions.csv"
+          cmp experiments/distinction_003b/evidence/conditions.csv "$RUNNER_TEMP/conditions.csv"

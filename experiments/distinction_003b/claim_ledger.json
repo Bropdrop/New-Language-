@@ -1,0 +1,32 @@
+[
+  {
+    "claim": "Every policy fitted an exact predictor on every fresh world and both controls under both seeds and query lengths.",
+    "status": "VERIFIED_FINITE",
+    "basis": "Each of 160 frozen submissions passed all 16,382 development and 114,688 reserved states. There were eight fresh instance units."
+  },
+  {
+    "claim": "The investigator observed, separated and repaired a full-R2 obstruction on all query-length-reachable draws under public-contrast selection.",
+    "status": "VERIFIED_FINITE",
+    "basis": "For each seed the primary score was 5/8 at length 12 and 7/8 at length 13. Independent replay checks the observed pair, true labels, feature and predictor. All eight draws remain in the denominator."
+  },
+  {
+    "claim": "Global rotation exclusion alone achieved the same primary count as contrast selection at length 12, and a lower count at length 13.",
+    "status": "OBSERVED_MATCHED_COMPARISON",
+    "basis": "Global scored 5/8 and 0/8 per seed respectively. Random and legacy each scored 0/8 in all four length-by-seed cells. This is a descriptive result over eight paired worlds."
+  },
+  {
+    "claim": "The permitted query length constrained diagnosis even with informative selections.",
+    "status": "VERIFIED_FINITE",
+    "basis": "Three fresh worlds had no unequal-target R2 pair at 12, one had none at 13. All eight had witnesses by 14. Census witnesses carry no investigator credit."
+  },
+  {
+    "claim": "The two fixed controls admit a predictor using R2 alone over the evaluated domain.",
+    "status": "VERIFIED_FINITE",
+    "basis": "All 32 control decisions fitted old-only predictors. The independent census found zero ambiguous full-R2 classes at each length through 16."
+  },
+  {
+    "claim": "The pilot establishes a general selection or execution speed advantage, global minimality, new grammar, cross-family transfer or blinded model discovery.",
+    "status": "NOT_ESTABLISHED",
+    "basis": "One deliberately matched language and world family, eight fresh draws and two fixed seeds. Costs have separate units. The model trial remains unrun."
+  }
+]
