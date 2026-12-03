@@ -1,0 +1,1166 @@
+{
+  "fresh": {
+    "worlds": 8,
+    "observed_collisions": 8,
+    "finite_exact": 8,
+    "certified_extensions": 8,
+    "old_only_exact": 0,
+    "no_fit": 0,
+    "attempts": 1656
+  },
+  "controls": {
+    "worlds": 3,
+    "observed_collisions": 0,
+    "finite_exact": 3,
+    "certified_extensions": 0,
+    "old_only_exact": 3,
+    "no_fit": 0,
+    "attempts": 3
+  },
+  "reports": [
+    {
+      "table": 1338401956,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 223,
+      "dispositions": {
+        "inconsistent": 219,
+        "outside_language": 3,
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 338895,
+      "witness": [
+        [
+          "00001100101111",
+          4
+        ],
+        [
+          "00001011001111",
+          5
+        ]
+      ],
+      "separated": true,
+      "status": "submitted",
+      "witness_key": [
+        14,
+        7,
+        6,
+        8,
+        8,
+        10,
+        8,
+        6,
+        6,
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "feature_values": [
+        1,
+        2
+      ],
+      "feature": [
+        [
+          1,
+          "11??1"
+        ],
+        [
+          -3,
+          "111?1"
+        ],
+        [
+          1,
+          "1??11"
+        ],
+        [
+          -1,
+          "1?111"
+        ],
+        [
+          3,
+          "11111"
+        ]
+      ],
+      "prediction": [
+        [
+          4,
+          "W"
+        ],
+        [
+          -5,
+          "C1"
+        ],
+        [
+          -2,
+          "C2"
+        ],
+        [
+          -3,
+          "C3"
+        ],
+        [
+          7,
+          "T111"
+        ],
+        [
+          5,
+          "M(11?1)"
+        ],
+        [
+          2,
+          "M(1?11)"
+        ],
+        [
+          -8,
+          "M(1111)"
+        ],
+        [
+          -1,
+          "C4"
+        ],
+        [
+          -1,
+          "f2"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "feature_bytes": 63,
+      "prediction_bytes": 121,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": true
+    },
+    {
+      "table": 870469050,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 243,
+      "dispositions": {
+        "inconsistent": 240,
+        "outside_language": 2,
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 379816,
+      "witness": [
+        [
+          "00000000011001",
+          3
+        ],
+        [
+          "00000000010011",
+          5
+        ]
+      ],
+      "separated": true,
+      "status": "submitted",
+      "witness_key": [
+        14,
+        3,
+        4,
+        6,
+        4,
+        4,
+        6,
+        6,
+        6,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "feature_values": [
+        -3,
+        -1
+      ],
+      "feature": [
+        [
+          -3,
+          "11??1"
+        ],
+        [
+          -1,
+          "1?1?1"
+        ],
+        [
+          3,
+          "111?1"
+        ],
+        [
+          -1,
+          "1??11"
+        ],
+        [
+          2,
+          "11?11"
+        ],
+        [
+          -1,
+          "11111"
+        ]
+      ],
+      "prediction": [
+        [
+          1,
+          "C1"
+        ],
+        [
+          1,
+          "C2"
+        ],
+        [
+          1,
+          "C3"
+        ],
+        [
+          -1,
+          "T111"
+        ],
+        [
+          -1,
+          "M(11?1)"
+        ],
+        [
+          -2,
+          "M(1?11)"
+        ],
+        [
+          2,
+          "C4"
+        ],
+        [
+          1,
+          "f2"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "feature_bytes": 77,
+      "prediction_bytes": 96,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": true
+    },
+    {
+      "table": 891725078,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 179,
+      "dispositions": {
+        "inconsistent": 178,
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 263319,
+      "witness": [
+        [
+          "00001100101111",
+          5
+        ],
+        [
+          "00001011001111",
+          6
+        ]
+      ],
+      "separated": true,
+      "status": "submitted",
+      "witness_key": [
+        14,
+        7,
+        6,
+        8,
+        8,
+        10,
+        8,
+        6,
+        6,
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "feature_values": [
+        -1,
+        0
+      ],
+      "feature": [
+        [
+          2,
+          "1?1?1"
+        ],
+        [
+          -2,
+          "111?1"
+        ],
+        [
+          -3,
+          "1?111"
+        ],
+        [
+          2,
+          "11111"
+        ]
+      ],
+      "prediction": [
+        [
+          4,
+          "W"
+        ],
+        [
+          -6,
+          "C1"
+        ],
+        [
+          -4,
+          "C2"
+        ],
+        [
+          -2,
+          "C3"
+        ],
+        [
+          7,
+          "T111"
+        ],
+        [
+          3,
+          "M(11?1)"
+        ],
+        [
+          4,
+          "M(1?11)"
+        ],
+        [
+          -5,
+          "M(1111)"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "feature_bytes": 51,
+      "prediction_bytes": 101,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": true
+    },
+    {
+      "table": 3733169900,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 235,
+      "dispositions": {
+        "inconsistent": 223,
+        "outside_language": 11,
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 355309,
+      "witness": [
+        [
+          "00001100101111",
+          8
+        ],
+        [
+          "00001011001111",
+          10
+        ]
+      ],
+      "separated": true,
+      "status": "submitted",
+      "witness_key": [
+        14,
+        7,
+        6,
+        8,
+        8,
+        10,
+        8,
+        6,
+        6,
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "feature_values": [
+        -2,
+        0
+      ],
+      "feature": [
+        [
+          -1,
+          "1?1?1"
+        ],
+        [
+          2,
+          "111?1"
+        ],
+        [
+          1,
+          "11?11"
+        ],
+        [
+          -1,
+          "1?111"
+        ],
+        [
+          -2,
+          "11111"
+        ]
+      ],
+      "prediction": [
+        [
+          2,
+          "W"
+        ],
+        [
+          -1,
+          "C1"
+        ],
+        [
+          -1,
+          "C3"
+        ],
+        [
+          -1,
+          "M(11?1)"
+        ],
+        [
+          1,
+          "M(1?11)"
+        ],
+        [
+          2,
+          "M(1111)"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "feature_bytes": 64,
+      "prediction_bytes": 80,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": true
+    },
+    {
+      "table": 1873507950,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 147,
+      "dispositions": {
+        "inconsistent": 146,
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 216927,
+      "witness": [
+        [
+          "00000000011001",
+          8
+        ],
+        [
+          "00000000010011",
+          6
+        ]
+      ],
+      "separated": true,
+      "status": "submitted",
+      "witness_key": [
+        14,
+        3,
+        4,
+        6,
+        4,
+        4,
+        6,
+        6,
+        6,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "feature_values": [
+        2,
+        0
+      ],
+      "feature": [
+        [
+          2,
+          "11??1"
+        ],
+        [
+          1,
+          "1?1?1"
+        ],
+        [
+          1,
+          "1?111"
+        ],
+        [
+          -3,
+          "11111"
+        ]
+      ],
+      "prediction": [
+        [
+          3,
+          "W"
+        ],
+        [
+          -1,
+          "C2"
+        ],
+        [
+          -2,
+          "C3"
+        ],
+        [
+          -3,
+          "T111"
+        ],
+        [
+          3,
+          "M(1111)"
+        ],
+        [
+          -1,
+          "C4"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "feature_bytes": 50,
+      "prediction_bytes": 73,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": true
+    },
+    {
+      "table": 2483749867,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 177,
+      "dispositions": {
+        "inconsistent": 176,
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 260621,
+      "witness": [
+        [
+          "00001100101111",
+          8
+        ],
+        [
+          "00001011001111",
+          9
+        ]
+      ],
+      "separated": true,
+      "status": "submitted",
+      "witness_key": [
+        14,
+        7,
+        6,
+        8,
+        8,
+        10,
+        8,
+        6,
+        6,
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "feature_values": [
+        -1,
+        0
+      ],
+      "feature": [
+        [
+          -1,
+          "1?1?1"
+        ],
+        [
+          1,
+          "111?1"
+        ],
+        [
+          -1,
+          "11?11"
+        ],
+        [
+          2,
+          "11111"
+        ]
+      ],
+      "prediction": [
+        [
+          1,
+          "n"
+        ],
+        [
+          -2,
+          "W"
+        ],
+        [
+          2,
+          "C1"
+        ],
+        [
+          1,
+          "C2"
+        ],
+        [
+          -1,
+          "T111"
+        ],
+        [
+          -2,
+          "M(11?1)"
+        ],
+        [
+          1,
+          "M(1?11)"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "feature_bytes": 51,
+      "prediction_bytes": 85,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": true
+    },
+    {
+      "table": 714113086,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 221,
+      "dispositions": {
+        "inconsistent": 220,
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 336317,
+      "witness": [
+        [
+          "00000000011001",
+          3
+        ],
+        [
+          "00000000010011",
+          4
+        ]
+      ],
+      "separated": true,
+      "status": "submitted",
+      "witness_key": [
+        14,
+        3,
+        4,
+        6,
+        4,
+        4,
+        6,
+        6,
+        6,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "feature_values": [
+        1,
+        2
+      ],
+      "feature": [
+        [
+          1,
+          "11??1"
+        ],
+        [
+          1,
+          "111?1"
+        ],
+        [
+          2,
+          "1??11"
+        ],
+        [
+          -1,
+          "11?11"
+        ],
+        [
+          -3,
+          "11111"
+        ]
+      ],
+      "prediction": [
+        [
+          3,
+          "W"
+        ],
+        [
+          -4,
+          "C1"
+        ],
+        [
+          -2,
+          "C2"
+        ],
+        [
+          -2,
+          "C3"
+        ],
+        [
+          3,
+          "T111"
+        ],
+        [
+          2,
+          "M(11?1)"
+        ],
+        [
+          2,
+          "M(1?11)"
+        ],
+        [
+          -1,
+          "M(1111)"
+        ],
+        [
+          -1,
+          "C4"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "feature_bytes": 63,
+      "prediction_bytes": 111,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": true
+    },
+    {
+      "table": 3000340768,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 231,
+      "dispositions": {
+        "inconsistent": 229,
+        "outside_language": 1,
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 360287,
+      "witness": [
+        [
+          "00000000011001",
+          2
+        ],
+        [
+          "00000000010011",
+          5
+        ]
+      ],
+      "separated": true,
+      "status": "submitted",
+      "witness_key": [
+        14,
+        3,
+        4,
+        6,
+        4,
+        4,
+        6,
+        6,
+        6,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "feature_values": [
+        0,
+        3
+      ],
+      "feature": [
+        [
+          -1,
+          "1?1?1"
+        ],
+        [
+          2,
+          "111?1"
+        ],
+        [
+          3,
+          "1??11"
+        ],
+        [
+          -2,
+          "11?11"
+        ],
+        [
+          -1,
+          "11111"
+        ]
+      ],
+      "prediction": [
+        [
+          2,
+          "W"
+        ],
+        [
+          -2,
+          "C1"
+        ],
+        [
+          -1,
+          "C3"
+        ],
+        [
+          1,
+          "M(11?1)"
+        ],
+        [
+          1,
+          "M(1111)"
+        ],
+        [
+          -1,
+          "C4"
+        ],
+        [
+          1,
+          "g"
+        ]
+      ],
+      "feature_bytes": 64,
+      "prediction_bytes": 75,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": true
+    },
+    {
+      "table": 1771465110,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 1,
+      "dispositions": {
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 948,
+      "witness": null,
+      "separated": false,
+      "status": "submitted",
+      "feature": [],
+      "prediction": [
+        [
+          4,
+          "W"
+        ],
+        [
+          -6,
+          "C1"
+        ],
+        [
+          -4,
+          "C2"
+        ],
+        [
+          -2,
+          "C3"
+        ],
+        [
+          8,
+          "T111"
+        ],
+        [
+          4,
+          "M(11?1)"
+        ],
+        [
+          4,
+          "M(1?11)"
+        ],
+        [
+          -8,
+          "M(1111)"
+        ]
+      ],
+      "feature_bytes": 2,
+      "prediction_bytes": 93,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": false
+    },
+    {
+      "table": 1431677610,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 1,
+      "dispositions": {
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 948,
+      "witness": null,
+      "separated": false,
+      "status": "submitted",
+      "feature": [],
+      "prediction": [
+        [
+          2,
+          "W"
+        ],
+        [
+          -2,
+          "C4"
+        ]
+      ],
+      "feature_bytes": 2,
+      "prediction_bytes": 19,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": false
+    },
+    {
+      "table": 1768516010,
+      "observations": [
+        6,
+        11
+      ],
+      "attempts": 1,
+      "dispositions": {
+        "fit": 1
+      },
+      "fit_reduction_cells_proxy": 948,
+      "witness": null,
+      "separated": false,
+      "status": "submitted",
+      "feature": [],
+      "prediction": [
+        [
+          2,
+          "C1"
+        ],
+        [
+          1,
+          "C2"
+        ],
+        [
+          -3,
+          "T111"
+        ],
+        [
+          1,
+          "f2"
+        ]
+      ],
+      "feature_bytes": 2,
+      "prediction_bytes": 40,
+      "local_patterns_checked": 32,
+      "all_length_identity": true,
+      "splits": [
+        {
+          "cases": 32766,
+          "errors": 0,
+          "first_error": null
+        },
+        {
+          "cases": 98304,
+          "errors": 0,
+          "first_error": null
+        }
+      ],
+      "finite_exact": true,
+      "certified_extension": false
+    }
+  ],
+  "planning": {
+    "measured_states": 16384,
+    "full_key_fibres": 978,
+    "reference_differences": 15406,
+    "nonzero_direction_tests": 5,
+    "design_candidates_after_prefix": 16378,
+    "motif_counts": 114688,
+    "reduction_cells_proxy": 3839651,
+    "target_disclosures": 0
+  },
+  "forecast_sha256": "400c76d9cdf428de483cc376fd0095b28abb21d4d63f2ead575e7c312fde93c4",
+  "observations": 187,
+  "finite_world_states": 1441770,
+  "evaluator_cell_lookups": 21626902,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
