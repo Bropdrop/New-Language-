@@ -1,0 +1,18 @@
+{
+  "version": "DISTINCTION-002B/1",
+  "base_commit": "f5cd061f7318743c48054ebb9bd6f1dc807d94f5",
+  "world": "Synchronous cyclic rule l XOR (c OR r), population at the selected horizon.",
+  "representation": "At fixed n: W, all D through floor(n/2), and T111.",
+  "horizons_in_order": [2, 3],
+  "development_lengths": [1,2,3,4,5,6,7,8,9,10,11,12],
+  "reserved_lengths": [13,14,15,16],
+  "search_order": "Increasing length, then increasing unsigned word, bit zero displayed at left. Store the first word for each R1. Stop at the first different target in that class. Try horizon 3 only if horizon 2 exhausts all development states. At most 8190 queries per horizon.",
+  "derivation": "On the 2h+1 initial bits, evaluate the local target table. For each polarity mask in increasing unsigned order use variables x_j XOR polarity_j and integer multilinear expansion. Translate each monomial to a cyclic motif count. Reduce constants, singles, pairs and consecutive triples to R1. Collect all remaining signed weighted motifs into one explicit scalar f2. Unit coefficient for f2 in the predictor.",
+  "selection": "Enumerate every polarity, at most 128 tables of at most 128 entries. Rank by nonzero residual motif count, total constrained literals in these motifs, nonzero old predictor terms, then polarity mask. Archive all candidates including those ranked behind the winner. No empirical feature fitting.",
+  "limits": "Fixed horizons and domains. Maximum 127 residual motifs of width 7, 16 predictor terms, coefficients of magnitude at most 4096, 250000000 constrained feature-literal visits per exhaustive pass. Stop and record an exhausted result if the selected submission exceeds an admission limit.",
+  "freeze": "Check the selected proposal on development first. Commit its complete definition, witness, sha256 and development records before the first two-step evaluation on lengths 13..16. Reserved failure is recorded without tuning or replacing the proposal.",
+  "baseline": "Two-pass direct simulation at horizon two, plus a fully expanded local expression for description comparison.",
+  "outcomes": "No collision through both horizons, budget exhaustion, development refutation, reserved refutation, or successful finite certification. No minimality or speed claim.",
+  "model_calls": 0,
+  "paid_inference_calls": 0
+}
