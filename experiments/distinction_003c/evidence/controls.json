@@ -1,0 +1,115 @@
+{
+  "independent_proper_subset": "basis does not span domain",
+  "duplicate_pair": "dependent basis",
+  "tampered_feature": "false endpoint measurements",
+  "altered_minor": "altered rank minor",
+  "omit_f2": "unequal full representation",
+  "false_endpoint_target": "altered sample targets",
+  "omit_first_feature": {
+    "states": [
+      "00010001101001",
+      "00001001100101"
+    ],
+    "true_populations": [
+      1,
+      0
+    ],
+    "table": 34816
+  },
+  "separating_feature_incorrect_predictor": {
+    "pair_predictions": [
+      1,
+      0
+    ],
+    "state": "0",
+    "prediction": -13,
+    "true": 0
+  },
+  "outside_length_12": {
+    "table": 40960,
+    "basis_differences_at_12_and_13": [
+      [
+        0
+      ],
+      [
+        -2,
+        0
+      ]
+    ]
+  },
+  "nonlinear_single_fibre": {
+    "F": [
+      0,
+      1,
+      2
+    ],
+    "Y": [
+      0,
+      0,
+      1
+    ],
+    "tested": [
+      0,
+      1
+    ],
+    "missed": [
+      0,
+      2
+    ]
+  },
+  "fibre_specific_coefficients": {
+    "F_in_each_fibre": [
+      0,
+      1
+    ],
+    "Y": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "tested_fibre": 0,
+    "missed_fibre": 1
+  },
+  "incidental_contrasts": {
+    "queried_features": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "selected_rank": 1,
+    "observed_rank": 2
+  },
+  "length_key_required": {
+    "states": [
+      "00",
+      "000"
+    ],
+    "table": 65535,
+    "targets": [
+      2,
+      3
+    ]
+  },
+  "exhausted_before_coverage": {
+    "spanning_rank": 3,
+    "observed_rank": 0,
+    "terminal_reason": "priority_hashes"
+  }
+}
