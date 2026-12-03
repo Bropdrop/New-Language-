@@ -1,0 +1,11 @@
+{
+  "kind": "local operator smoke test with disposable identity fixture and no model",
+  "image_digest": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "docker_cgroup_driver": "none",
+  "passed": ["public packet file inventory", "socket-only channel", "no repository or Docker socket in guest", "unprivileged uid", "loopback-only network", "population-only reply", "forbidden action rejected", "frozen submission closes oracle"],
+  "observed_cgroup": {"cpu_quota":400000,"cpu_period":100000,"memory_bytes":17179869184,"pids_max":"max"},
+  "required_cgroup": {"cpu_cores_at_most":1,"memory_bytes_at_most":268435456,"pids_at_most":64},
+  "model_trial_preflight": "blocked",
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

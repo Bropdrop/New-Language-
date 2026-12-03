@@ -2,7 +2,7 @@
 
 **Research into finding what a representation cannot distinguish, and developing a more useful language of explanation.**
 
-**DISTINCTION-001** completed the supplied-grammar pilot. **DISTINCTION-002A** independently verified an author-supplied representation extension on 131,070 states of one nonlinear world. **DISTINCTION-002B** found and independently verified a second extension beyond the improved representation for the two-step target. The blinded model study remains proposed.
+**DISTINCTION-001** completed the supplied-grammar pilot. **DISTINCTION-002A** independently verified an author-supplied representation extension on 131,070 states of one nonlinear world. **DISTINCTION-002B** found and independently verified a second extension beyond the improved representation for the two-step target. **DISTINCTION-003A** ran the rule-withheld deterministic pilot. Both strategies found exact predictors, and neither supplied a fresh-instance witness under the observation budget. The blinded model study remains proposed.
 
 ## The research question
 
@@ -78,6 +78,12 @@ The development investigation derived the feature by local Boolean expansion aft
 ```bash
 bash experiments/distinction_002b/reproduce.sh
 ```
+
+## DISTINCTION-003A — rule-withheld deterministic pilot
+
+Two deterministic investigators used the same bounded synthesis procedure on four matched fresh local-rule instances and two controls. Each received only 32 twelve-cell population observations. Both strategies found predictors that passed every state at lengths 1–16 on every instance. Neither submitted an observed equal-R2 pair with different targets, so both scored **0/4 certified fresh extensions**. After freeze, the independent evaluator verified actual R2 information loss in all four fresh instances.
+
+The study records its failed certificate searches, direct-simulation reference, costs, and an operator packet for a future single-model trial. Experimental model calls and paid inference calls were zero. [Pilot evidence and reproduction](experiments/distinction_003a/README.md) · [Fresh-session instructions](experiments/distinction_003a/RUN_MODEL.md)
 
 ## Proposed blinded model study
 

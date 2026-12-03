@@ -1,0 +1,338 @@
+{
+  "controls": {
+    "changed_frozen_proposal": "mismatch in committed freeze",
+    "fabricated_success": "mismatch in independent case replay and proposal verdicts",
+    "false_claimed_target": {
+      "information_added": true,
+      "obstruction": false,
+      "rows": [
+        {
+          "R2": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            1
+          ],
+          "claimed": 6,
+          "g": -10,
+          "observed": false,
+          "predicted": 5,
+          "state": "101110111100",
+          "true": 5
+        },
+        {
+          "R2": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            1
+          ],
+          "claimed": 3,
+          "g": -12,
+          "observed": true,
+          "predicted": 3,
+          "state": "110101111100",
+          "true": 3
+        }
+      ]
+    },
+    "false_disclosure": "mismatch in oracle response / terminal commitment",
+    "forbidden_feature": {
+      "error": "invalid_input",
+      "frozen_sha256": "0f5ac7047a722f7852407e73325593cd18e44be78f60eb89ed0d48907563c5b3"
+    },
+    "forbidden_prediction": {
+      "error": "invalid_input",
+      "frozen_sha256": "374eaa938b7948ba85f2f1a60357d51bc9713ea383e8a6de4f5cee6e301c2e66"
+    },
+    "matrix_work_limit": "resource_exhausted",
+    "omitted_reserved_size": "mismatch in evaluation scope",
+    "packet_files": [
+      "CONTRACT.md",
+      "PROMPT.md",
+      "client.py",
+      "measure.py"
+    ],
+    "query_33": {
+      "error": "resource_exhausted"
+    },
+    "renamed_T111": {
+      "information_added": false,
+      "obstruction": true,
+      "rows": [
+        {
+          "R2": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            1
+          ],
+          "claimed": 5,
+          "g": 3,
+          "observed": true,
+          "predicted": 18,
+          "state": "101110111100",
+          "true": 5
+        },
+        {
+          "R2": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            1
+          ],
+          "claimed": 3,
+          "g": 3,
+          "observed": true,
+          "predicted": 18,
+          "state": "110101111100",
+          "true": 3
+        }
+      ]
+    },
+    "request_40": {
+      "error": "resource_exhausted",
+      "frozen_sha256": "e5a4180248424d7a8707ba9af51e6ec6fc6f92e34e3d014bf1f69a7123273d15"
+    },
+    "separates_control_witness": {
+      "information_added": true,
+      "obstruction": true,
+      "rows": [
+        {
+          "R2": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            1
+          ],
+          "claimed": 5,
+          "g": 1,
+          "observed": true,
+          "predicted": 16,
+          "state": "101110111100",
+          "true": 5
+        },
+        {
+          "R2": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            1
+          ],
+          "claimed": 3,
+          "g": 0,
+          "observed": true,
+          "predicted": 15,
+          "state": "110101111100",
+          "true": 3
+        }
+      ]
+    },
+    "single_motif_insufficient": {
+      "R2_g_target": [
+        [
+          [
+            5,
+            8,
+            8,
+            6,
+            6,
+            6,
+            8,
+            6,
+            0,
+            2
+          ],
+          2,
+          3
+        ],
+        [
+          [
+            5,
+            8,
+            8,
+            6,
+            6,
+            6,
+            8,
+            6,
+            0,
+            2
+          ],
+          2,
+          1
+        ]
+      ],
+      "states": [
+        "10100110010000",
+        "11010010001000"
+      ]
+    },
+    "true_control_certificate": {
+      "information_added": true,
+      "obstruction": true,
+      "rows": [
+        {
+          "R2": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            1
+          ],
+          "claimed": 5,
+          "g": -10,
+          "observed": true,
+          "predicted": 5,
+          "state": "101110111100",
+          "true": 5
+        },
+        {
+          "R2": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            1
+          ],
+          "claimed": 3,
+          "g": -12,
+          "observed": true,
+          "predicted": 3,
+          "state": "110101111100",
+          "true": 3
+        }
+      ]
+    },
+    "unequal_R2": {
+      "information_added": false,
+      "obstruction": false,
+      "rows": [
+        {
+          "R2": [
+            8,
+            6,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            1
+          ],
+          "claimed": 5,
+          "g": -10,
+          "observed": true,
+          "predicted": 5,
+          "state": "101110111100",
+          "true": 5
+        },
+        {
+          "R2": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "claimed": 12,
+          "g": 0,
+          "observed": true,
+          "predicted": 12,
+          "state": "000000000000",
+          "true": 12
+        }
+      ]
+    },
+    "witness_fitting_wrong_predictor": {
+      "prediction": 15,
+      "proposal": {
+        "feature": [
+          [
+            -2,
+            "11?1"
+          ],
+          [
+            -2,
+            "1?11"
+          ]
+        ],
+        "prediction": [
+          [
+            15,
+            "one"
+          ],
+          [
+            1,
+            "g"
+          ]
+        ],
+        "witness": [
+          [
+            "101110111100",
+            5
+          ],
+          [
+            "110101111100",
+            3
+          ]
+        ]
+      },
+      "state": "0",
+      "target": 1
+    }
+  },
+  "experimental_model_calls": 0,
+  "extra_full_checker_passes": 1,
+  "paid_inference_calls": 0,
+  "scope": "Evaluator-authored post-unsealing controls; no pilot proposal was revised.",
+  "work": {
+    "full_replay_disclosure_checks": 384,
+    "full_replay_targets": 786420,
+    "live_fixture_population_disclosures": 32,
+    "other_numeric_control_targets": 5,
+    "six_certificate_controls_two_rows_twice": 24
+  }
+}

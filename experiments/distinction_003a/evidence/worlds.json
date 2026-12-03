@@ -1,0 +1,24 @@
+{
+  "control-identity": {
+    "kind": "identity"
+  },
+  "control-two-step": {
+    "kind": "two_step"
+  },
+  "draw-0": {
+    "kind": "table4",
+    "table": 54406
+  },
+  "draw-1": {
+    "kind": "table4",
+    "table": 17025
+  },
+  "draw-2": {
+    "kind": "table4",
+    "table": 12311
+  },
+  "draw-3": {
+    "kind": "table4",
+    "table": 61720
+  }
+}
