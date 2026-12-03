@@ -1,0 +1,32 @@
+[
+  {
+    "claim": "The six published 004A observations detect every full-K failure at length 14 for any fixed five-input table.",
+    "status": "PROVED_AT_LENGTH_14",
+    "basis": "The census gives rank three. A table's outcome differences are one shared linear functional on the seven motif contrasts."
+  },
+  {
+    "claim": "No failure at length 14 guarantees all-length sufficiency.",
+    "status": "REFUTED",
+    "basis": "Five-input AND matches the zero table's six labels and is constant on every length-14 fibre. A length-15 equal-key pair gives 1 and 0."
+  },
+  {
+    "claim": "The global rational contrast space has dimension six and the length-15 space is already the full global space.",
+    "status": "WRITTEN_PROOF_AND_FINITE_CERTIFICATES",
+    "basis": "The inherited f2 enforces one nonzero linear constraint at all lengths. Both the mixed and length-15-only certificates contain a nonsingular six-column minor."
+  },
+  {
+    "claim": "At most twelve exact population queries diagnose all-positive-length sufficiency or expose a witness.",
+    "status": "CONSTRUCTIVE_BOUND",
+    "basis": "Six actual pairs span every equal-K contrast. A null result is equivalent to the seven grouped coefficients being proportional to the f2 normal. Six more queries suffice after the original six for that same world."
+  },
+  {
+    "claim": "Exactly 95365620 of the 4294967296 five-input tables have a length-14 null diagnostic and an obstruction elsewhere.",
+    "status": "EXACT_FAMILY_CLASSIFICATION",
+    "basis": "Independent counts using local-word multiplicities and Boolean interpolation agree. Of the 99205120 tables passing at 14, 3839500 factor through K at every length."
+  },
+  {
+    "claim": "Twelve is globally necessary, or a null transcript identifies the complete predictor.",
+    "status": "NOT_ESTABLISHED",
+    "basis": "The theorem gives a same-world diagnostic upper bound. Coefficients in inherited directions can remain unmeasured."
+  }
+]

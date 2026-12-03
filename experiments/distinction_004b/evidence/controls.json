@@ -1,0 +1,20 @@
+{
+  "only_length_14": "incomplete basis",
+  "repeated_direction": "dependent basis",
+  "false_contrast": "incorrect contrast",
+  "omitted_f2": "unequal or truncated full key",
+  "five_way_AND": {
+    "status": "witness",
+    "endpoints": [
+      "000111001011111",
+      "000101111001111"
+    ],
+    "populations": [
+      1,
+      0
+    ]
+  },
+  "zero_table": "completed null diagnostic",
+  "impossible_population": "invalid population transcript",
+  "fabricated_table_count": "incorrect table partition"
+}
