@@ -1,0 +1,30 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "phases": {
+    "collect": {
+      "wall_seconds": 2.5479216189996805,
+      "user_cpu_seconds": 2.372757,
+      "system_cpu_seconds": 0.193135,
+      "linux_maxrss_kib": 11648
+    },
+    "execute": {
+      "wall_seconds": 8.538503201998537,
+      "user_cpu_seconds": 8.429406,
+      "system_cpu_seconds": 0.107555,
+      "linux_maxrss_kib": 10892
+    },
+    "verify": {
+      "wall_seconds": 5.204670177998196,
+      "user_cpu_seconds": 5.130731,
+      "system_cpu_seconds": 0.07123,
+      "linux_maxrss_kib": 34060
+    },
+    "controls": {
+      "wall_seconds": 0.28224804699857486,
+      "user_cpu_seconds": 0.23624699999999998,
+      "system_cpu_seconds": 0.044740999999999996,
+      "linux_maxrss_kib": 13844
+    }
+  }
+}

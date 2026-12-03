@@ -1,0 +1,65 @@
+{
+  "operator_in_base": "base operator declaration",
+  "omitting_declaration_bits_from_price": "expression exceeds cap",
+  "forged_operator_definition": "encoding and expression disagree",
+  "noninteger_alias": "encoding and expression disagree",
+  "truncated": "truncated encoding",
+  "trailing": "trailing bits or too many terms",
+  "forbidden_opcode": "invalid opcode",
+  "metadata_only": "invalid ticket",
+  "false_population": "false observation",
+  "missing_observed_collision": "observation order or witness provenance",
+  "separating_wrong_repair": {
+    "witness_predictions": [
+      0,
+      1
+    ],
+    "counterexample": "0",
+    "prediction": -9,
+    "actual": 0
+  },
+  "inherited_only": {
+    "status": "inconclusive",
+    "reason": "all within-key differences zero"
+  },
+  "one_base_direction": {
+    "status": "inconclusive",
+    "reason": "one relaxed direction spans target",
+    "path": "SSSXSX"
+  },
+  "xor_rename": {
+    "binary_table": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "binary_witness": null,
+    "registered_new": false,
+    "effective_witnesses": {
+      "SA": null
+    },
+    "effective_nonbase": false
+  },
+  "and_self": {
+    "binary_table": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "binary_witness": {
+      "a": 1,
+      "b": 2,
+      "f_a": 0,
+      "f_b": 0,
+      "f_xor": 1
+    },
+    "registered_new": true,
+    "effective_witnesses": {
+      "A": null
+    },
+    "effective_nonbase": false
+  },
+  "mixed_interpreter_cases": 480
+}
