@@ -1,0 +1,279 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "length": 15,
+  "states": 1024,
+  "rounds": 5,
+  "results": [
+    {
+      "table": 2147483648,
+      "checksum": 454,
+      "entries": [
+        {
+          "arm": "base",
+          "role": "reference",
+          "elapsed_ns": [
+            3827288,
+            3870512,
+            3820966,
+            3814825,
+            4706399
+          ],
+          "median_ns": 3827288
+        },
+        {
+          "arm": "extended",
+          "role": "reference",
+          "elapsed_ns": [
+            3858867,
+            4259768,
+            3829036,
+            5881090,
+            4474031
+          ],
+          "median_ns": 4259768
+        },
+        {
+          "arm": "extended",
+          "role": "bounded",
+          "elapsed_ns": [
+            2832073,
+            2807529,
+            3046063,
+            3308200,
+            4494747
+          ],
+          "median_ns": 3046063
+        }
+      ]
+    },
+    {
+      "table": 2863311530,
+      "checksum": 7543,
+      "entries": [
+        {
+          "arm": "base",
+          "role": "reference",
+          "elapsed_ns": [
+            814332,
+            536352,
+            482143,
+            483987,
+            462205
+          ],
+          "median_ns": 483987
+        },
+        {
+          "arm": "base",
+          "role": "bounded",
+          "elapsed_ns": [
+            683653,
+            903710,
+            517355,
+            499809,
+            650692
+          ],
+          "median_ns": 650692
+        },
+        {
+          "arm": "extended",
+          "role": "reference",
+          "elapsed_ns": [
+            528610,
+            464594,
+            610125,
+            571494,
+            1964849
+          ],
+          "median_ns": 571494
+        },
+        {
+          "arm": "extended",
+          "role": "bounded",
+          "elapsed_ns": [
+            517502,
+            1025268,
+            601686,
+            491707,
+            546791
+          ],
+          "median_ns": 546791
+        }
+      ]
+    },
+    {
+      "table": 2576967270,
+      "checksum": 7683,
+      "entries": [
+        {
+          "arm": "base",
+          "role": "reference",
+          "elapsed_ns": [
+            1102217,
+            1098289,
+            981683,
+            984182,
+            997022
+          ],
+          "median_ns": 997022
+        },
+        {
+          "arm": "base",
+          "role": "bounded",
+          "elapsed_ns": [
+            1009464,
+            1136540,
+            1085733,
+            992478,
+            982797
+          ],
+          "median_ns": 1009464
+        },
+        {
+          "arm": "extended",
+          "role": "reference",
+          "elapsed_ns": [
+            997365,
+            1002812,
+            1184151,
+            980630,
+            979996
+          ],
+          "median_ns": 997365
+        },
+        {
+          "arm": "extended",
+          "role": "bounded",
+          "elapsed_ns": [
+            987154,
+            993863,
+            984491,
+            1029553,
+            985595
+          ],
+          "median_ns": 987154
+        }
+      ]
+    },
+    {
+      "table": 1141781924,
+      "checksum": 5767,
+      "entries": [
+        {
+          "arm": "base",
+          "role": "reference",
+          "elapsed_ns": [
+            3576335,
+            3649115,
+            4341616,
+            3226513,
+            3185415
+          ],
+          "median_ns": 3576335
+        },
+        {
+          "arm": "extended",
+          "role": "reference",
+          "elapsed_ns": [
+            3266180,
+            3332707,
+            4498501,
+            3689480,
+            3117950
+          ],
+          "median_ns": 3332707
+        }
+      ]
+    },
+    {
+      "table": 298849959,
+      "checksum": 6339,
+      "entries": [
+        {
+          "arm": "base",
+          "role": "reference",
+          "elapsed_ns": [
+            5229749,
+            4842385,
+            4917481,
+            4878730,
+            4618920
+          ],
+          "median_ns": 4878730
+        },
+        {
+          "arm": "extended",
+          "role": "reference",
+          "elapsed_ns": [
+            4582820,
+            6905382,
+            5153416,
+            5119840,
+            5927692
+          ],
+          "median_ns": 5153416
+        }
+      ]
+    },
+    {
+      "table": 2598954072,
+      "checksum": 7060,
+      "entries": [
+        {
+          "arm": "base",
+          "role": "reference",
+          "elapsed_ns": [
+            4698633,
+            4380383,
+            4445948,
+            4740055,
+            4369751
+          ],
+          "median_ns": 4445948
+        },
+        {
+          "arm": "extended",
+          "role": "reference",
+          "elapsed_ns": [
+            4537110,
+            4592843,
+            4334015,
+            4445253,
+            4860862
+          ],
+          "median_ns": 4537110
+        }
+      ]
+    },
+    {
+      "table": 1818698502,
+      "checksum": 6713,
+      "entries": [
+        {
+          "arm": "base",
+          "role": "reference",
+          "elapsed_ns": [
+            3315777,
+            3276265,
+            3876611,
+            3343576,
+            3921656
+          ],
+          "median_ns": 3343576
+        },
+        {
+          "arm": "extended",
+          "role": "reference",
+          "elapsed_ns": [
+            3256773,
+            3251661,
+            4468246,
+            3306361,
+            3392171
+          ],
+          "median_ns": 3306361
+        }
+      ]
+    }
+  ]
+}

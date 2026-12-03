@@ -1,0 +1,41 @@
+{
+  "milestone": "DISTINCTION-005B",
+  "starting_main": "7386108f1b9778244ef62e9f63b51a840516b66b",
+  "preserved_files": 266,
+  "scope": "One update of a fixed five-input Boolean rule on a positive-length cyclic binary state. The 40-bit charged language and additional field-path limits are specified in PROTOCOL.md.",
+  "primary": {
+    "allocation": "deliberately chosen five-input AND fixture",
+    "observed_equal_K_pair": ["000101111001111", "000111001011111"],
+    "observed_populations": [0, 1],
+    "base_wire_lower_bound_bits": 45,
+    "base_constructive_upper_bound_bits": 243,
+    "extended_constructive_upper_bound_bits": 35,
+    "extended_measurement": "count(SASASASA), A(current,initial) has truth bits 0001 in ascending index order",
+    "proof": "Finite integer contrast obstruction for the full base grammar under budget. All-length cyclic polynomial equality for each submitted predictor. Independent local additivity counterexamples for the declared operator and effective program.",
+    "artifacts": ["THEOREM.md", "evidence/verification.json", "evidence/transcripts.jsonl"]
+  },
+  "matched_evaluation": {
+    "worlds": 7,
+    "query_disclosures_per_arm_per_world": 897,
+    "fixed_controls_solved_by_both_arms": 2,
+    "fresh_worlds": 4,
+    "fresh_base_impossibility_certificates": 4,
+    "fresh_extended_bounded_solutions_found": 0,
+    "fresh_extended_impossibility": "unresolved",
+    "fresh_all_length_base_references": 4,
+    "total_secured_separations_chosen_challenge": 1,
+    "total_secured_separations_unscreened_worlds": 0,
+    "transition_budget_exhaustions": 0,
+    "certified_entries_including_repeat_references": 19,
+    "direct_finite_predictions": 2490330,
+    "experimental_model_calls": 0,
+    "paid_inference_calls": 0
+  },
+  "limits": [
+    "A bounded resource need in this encoding permits larger original-grammar repairs.",
+    "Neither the 243-bit reference nor the 35-bit extended expression is proved globally minimum.",
+    "The declaration mechanism and both investigators were supplied. Dynamic registration was selected by deterministic search.",
+    "Execution counters have different unit costs. The raw timing sample is specific to this host and interpreter.",
+    "Four fresh draws do not establish a population success rate. Autonomous grammar invention, general speed advantage, blinded discovery and cross-family transfer remain unestablished."
+  ]
+}
