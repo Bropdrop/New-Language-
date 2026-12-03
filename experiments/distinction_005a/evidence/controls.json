@@ -1,0 +1,63 @@
+{
+  "operator_interface": {
+    "all_binary_definitions": 16,
+    "base_equivalent": 4,
+    "additional_at_field_type": 12,
+    "alias_XOR": {
+      "category": "declared_base_equivalent",
+      "new_field_operators": 0,
+      "outside_base_programs": 0
+    },
+    "new_AND": {
+      "category": "added_local_operator",
+      "new_field_operators": 1,
+      "outside_base_programs": 1
+    },
+    "AND_applied_to_same_signal": {
+      "category": "added_local_operator",
+      "new_field_operators": 1,
+      "outside_base_programs": 0
+    }
+  },
+  "unimplemented_opcode": "unsupported field expression",
+  "unused_declaration": "unused operator declaration",
+  "self_asserted_novelty": "invalid submission schema",
+  "injected_basis_import": "undeclared investigator import",
+  "withheld_literal": "withheld motif literal",
+  "partial_key_collision": "false full-K collision",
+  "falsified_observation": "false observation",
+  "missing_size": "incomplete reserved coverage",
+  "separating_wrong_predictor": {
+    "witness": {
+      "states": [
+        "000000000010011",
+        "000000000011001"
+      ],
+      "populations": [
+        3,
+        7
+      ],
+      "key": [
+        15,
+        3,
+        4,
+        6,
+        4,
+        4,
+        6,
+        6,
+        6,
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    "counterexample": [
+      "0",
+      -3,
+      0
+    ]
+  }
+}
