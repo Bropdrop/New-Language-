@@ -1,0 +1,13 @@
+{
+  "name": "T111",
+  "origin": "Author-supplied development fixture for DISTINCTION-002A",
+  "feature": ["count", ["and", ["and", ["cell", -1], ["cell", 0]], ["cell", 1]]],
+  "prediction": ["add",
+    ["sub", ["scale", 3, ["W"]], ["scale", 3, ["C", 1]]],
+    ["sub", ["scale", 2, ["feature"]], ["scale", 2, ["C", 2]]]
+  ],
+  "witness": [
+    {"initial": "11100100", "target": 6},
+    {"initial": "11011000", "target": 4}
+  ]
+}

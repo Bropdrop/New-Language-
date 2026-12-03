@@ -29,3 +29,5 @@ jobs:
         run: python run_experiment.py
       - name: Independently replay the new results
         run: python verify.py
+      - name: Check committed and regenerated DISTINCTION-002A evidence and controls
+        run: bash experiments/distinction_002a/reproduce.sh
