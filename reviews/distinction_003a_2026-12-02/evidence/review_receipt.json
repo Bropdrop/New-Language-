@@ -1,0 +1,110 @@
+{
+  "archive_preservation": {
+    "changed_files": [],
+    "inventory": "original_files_sha256.json",
+    "inventory_sha256": "697b807cd4af5c377b86bba29f8ae6fe230a5d5d2fdfaa0d0181d8316465ee00",
+    "original_tracked_files": 97
+  },
+  "diagnostic": {
+    "domains": "All states at lengths 1-13; pair census at lengths 12 and 13; all twelve archived transcripts.",
+    "evidence": "pair_audit.json",
+    "script": "../audit_pairs.py",
+    "sha256": "750e79f108bc4c6948b27a822f36604d098e166f78f93322b0f10f348e1d9fca"
+  },
+  "distinction_003b": "PROMPT_PREPARED_NOT_RUN",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+  },
+  "experimental_model_calls": 0,
+  "live_model_trial": "NOT_RUN",
+  "open_pull_requests_at_start": 0,
+  "paid_inference_calls": 0,
+  "preserved_scores_per_arm": {
+    "fresh_exact_predictors": 4,
+    "fresh_instances": 4,
+    "investigator_certified_extensions": 0,
+    "old_only_controls_exact": 2
+  },
+  "review_bundle_validation": {
+    "command": "bash reviews/distinction_003a_2026-12-02/reproduce_review.sh",
+    "exit_code": 0,
+    "log": "review_validation.log"
+  },
+  "review_date": "2026-12-02",
+  "review_timezone": "America/Halifax",
+  "reviewed_revision": "44a603c4ca10214038271704a8141d354377e686",
+  "reviewer_inprocess_regeneration": {
+    "byte_matches": [
+      {
+        "path": "frozen.jsonl",
+        "sha256": "26a64900d380c9f22b6fc494b72ba170c28212825f120615230c562503431e72"
+      },
+      {
+        "path": "freeze.json",
+        "sha256": "e369596417ea482a388724179b9b1cbc74f47419814603e7002d908514b8b3e1"
+      },
+      {
+        "path": "worlds.json",
+        "sha256": "f260a19db7bcd2f838e979531dc0f63bd981189510f5fcb0a87a9795763db593"
+      },
+      {
+        "path": "evaluation.json",
+        "sha256": "1b7b0fd563fecf21e1efc4edec8fe6ec12e86d56f6cebaa3aa7a269f3e5bcdc6"
+      },
+      {
+        "path": "verification.json",
+        "sha256": "501e85e538e10f2cedb5f7a9f0e6019b2408b1590a8d23a9869f666812d0af49"
+      },
+      {
+        "path": "controls.json",
+        "sha256": "3dc827c3ccce96ec282e1d9bc2f13f6d6685712a5225aec2dc9b3f85cae8daec"
+      }
+    ],
+    "scope": "Exposed archived deterministic pilot through an explicit population callback; no sockets, process caps or model isolation replayed.",
+    "stages": [
+      {
+        "elapsed_seconds": 7.802430683001148,
+        "exit_code": 0,
+        "stage": "independent_committed_replay"
+      },
+      {
+        "elapsed_seconds": 1.4409809280004993,
+        "exit_code": 0,
+        "stage": "inprocess_discovery"
+      },
+      {
+        "elapsed_seconds": 6.076063783999416,
+        "exit_code": 0,
+        "stage": "numerical_evaluation"
+      },
+      {
+        "elapsed_seconds": 7.764993148997746,
+        "exit_code": 0,
+        "stage": "independent_regenerated_replay"
+      },
+      {
+        "elapsed_seconds": 7.874701250999351,
+        "exit_code": 0,
+        "stage": "negative_controls"
+      }
+    ],
+    "status": "PASS_NUMERICAL_AND_DETERMINISTIC_BYTES"
+  },
+  "source_main_ci_observed": {
+    "conclusion": "success",
+    "head_sha": "44a603c4ca10214038271704a8141d354377e686",
+    "id": 47015912923
+  },
+  "unmodified_local_reproduction": {
+    "command": "bash experiments/distinction_003a/reproduce.sh",
+    "committed_independent_verifier_byte_match": true,
+    "error": "PermissionError: [Errno 1] Operation not permitted at socket.socket(AF_UNIX, SOCK_STREAM)",
+    "exit_code": 1,
+    "finished_utc": "2026-12-03T02:19:09.333508+00:00",
+    "manifests_passed": true,
+    "started_utc": "2026-12-03T02:19:01.029625+00:00",
+    "status": "BLOCKED_AT_UNIX_SOCKET_CREATION",
+    "wall_seconds": 8.303732750002382
+  }
+}
