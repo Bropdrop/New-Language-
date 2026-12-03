@@ -1,0 +1,35 @@
+{
+  "false_label": "false population disclosure",
+  "omitted_f2": "false full-key collision",
+  "partial_key_fixture": [
+    [
+      "00000000111011",
+      7
+    ],
+    [
+      "00000000110111",
+      9
+    ]
+  ],
+  "renamed_inherited_feature": "forbidden expression",
+  "oracle_feature": "forbidden expression",
+  "separating_feature_witness_only_fit": {
+    "witness": [
+      [
+        "00000000011001",
+        1
+      ],
+      [
+        "00000000010011",
+        0
+      ]
+    ],
+    "counterexample": [
+      "0",
+      -3,
+      0
+    ]
+  },
+  "missing_reserved_size": "missing evaluation cases",
+  "altered_submission": "changed freeze"
+}
