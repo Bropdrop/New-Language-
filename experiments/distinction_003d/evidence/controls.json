@@ -1,0 +1,26 @@
+{
+  "distinct_state_same_design_row": "singular public design",
+  "unequal_R2_pair": "diagnostic endpoints differ under full R2",
+  "missing_observation": "expected nine integer population observations in [0,14]",
+  "fabricated_witness": "false diagnosis",
+  "false_disclosure": "false population disclosure",
+  "shift_equivalence": {
+    "tables": [
+      43690,
+      52428
+    ],
+    "observed_grouped_weights": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "right_witness_wrong_predictor": "incorrect old coefficients",
+  "held_out_wrong_predictor": "incorrect held-out prediction for table 34816, state 0"
+}

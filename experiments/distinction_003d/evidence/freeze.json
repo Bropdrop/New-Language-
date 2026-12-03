@@ -1,0 +1,11 @@
+{
+  "format": "per table in ascending order: 9 unsigned population bytes, 1 unsigned first differing pair (0=none), 9 signed grouped coefficients",
+  "tables": 65536,
+  "observations_per_table": 9,
+  "population_disclosures": 589824,
+  "observed_cell_updates_equivalent": 8257536,
+  "plan_sha256": "a96bdf77561d4c83047a09aa67130c4f0c250f484adf097b53372dbdad606e7e",
+  "learner_sha256": "8758a197348dd64a8cef960122bfb208936bcac699b90408806b4520f93782d7",
+  "records_sha256": "394c431e1a4e764e1afea266d0c06948f63d165f52ae8a01568579c0a2a89d07",
+  "record_bytes": 19
+}

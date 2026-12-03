@@ -1,0 +1,7 @@
+{
+  "scope": "single Linux reproduction of the public plan, including child startup and inherited certificate read",
+  "python": "3.12.14",
+  "wall_seconds": 0.04723655300040264,
+  "child_cpu_seconds": 0.046922,
+  "child_peak_rss_kib": 9856
+}

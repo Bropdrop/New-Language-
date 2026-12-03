@@ -1,0 +1,83 @@
+{
+  "diagnosis": {
+    "witnessed": 63726,
+    "old_sufficient": 1810,
+    "first_witness_by_pair": [
+      47616,
+      12384,
+      3726
+    ]
+  },
+  "identification": {
+    "tables": 65536,
+    "exact_theta": 65536,
+    "exact_full_vectors": 65536,
+    "distinct_population_predictors": 20080,
+    "wrong_grouped_coefficients": 0,
+    "eight_labels_insufficient_example": {
+      "tables": [
+        12,
+        48
+      ],
+      "equal_first_eight": [
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "state": "00000000000011",
+      "different_labels": [
+        1,
+        0
+      ]
+    }
+  },
+  "certification": {
+    "disclosures_recomputed": 589824,
+    "independent_table_expansions": 65536,
+    "all_length_basis": "003C cyclic identity and exact equality of all nine coefficients",
+    "ring_sizes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      15,
+      16
+    ],
+    "states_per_table": 128,
+    "direct_held_out_predictions": 8388608,
+    "prediction_errors": 0,
+    "held_out_cell_updates_equivalent": 44105728,
+    "held_out_predictions_sha256": "f1324f40356a26bd99bbcd8bf3f4b7fdaf0d2fd884bf83f1aa6fe6f187963bec"
+  },
+  "planning": {
+    "new_rank_test_states": 10,
+    "retained_seed_states": 6,
+    "augmentation_states_scanned": 4,
+    "accepted_augmentations": 3,
+    "planning_disclosures": 0,
+    "public_factorizations_in_planner": [
+      3,
+      6,
+      9
+    ],
+    "inherited_003c_length14_states": 16384
+  },
+  "investigator": {
+    "population_observations_per_table": 9,
+    "diagnosis_prefix": 6,
+    "additional_observations": 3,
+    "worlds": 65536,
+    "disclosures": 589824,
+    "old_residual_products_per_world": 18,
+    "inverse_matrix_products_per_world": 45
+  },
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
