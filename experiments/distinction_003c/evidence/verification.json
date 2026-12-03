@@ -1,0 +1,41 @@
+{
+  "verified_lengths": [
+    12,
+    13,
+    14
+  ],
+  "full_states": 28672,
+  "policy_coverage": [
+    {
+      "n": 12,
+      "seed": "cedar",
+      "prefix_rank": 0,
+      "full_span_by_query": 18
+    },
+    {
+      "n": 12,
+      "seed": "quartz",
+      "prefix_rank": 0,
+      "full_span_by_query": 17
+    },
+    {
+      "n": 13,
+      "seed": "cedar",
+      "prefix_rank": 0,
+      "full_span_by_query": 20
+    },
+    {
+      "n": 13,
+      "seed": "quartz",
+      "prefix_rank": 0,
+      "full_span_by_query": 20
+    }
+  ],
+  "distinct_nonidentical_histogram_differences": [
+    1,
+    2,
+    3
+  ],
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

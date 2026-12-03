@@ -1,0 +1,20 @@
+[
+  {
+    "n": 12,
+    "wall_seconds": 0.034584863999953086,
+    "process_cpu_seconds": 0.03456896,
+    "cumulative_peak_rss_kib": 9984
+  },
+  {
+    "n": 13,
+    "wall_seconds": 0.06452855499992438,
+    "process_cpu_seconds": 0.06453248299999999,
+    "cumulative_peak_rss_kib": 10112
+  },
+  {
+    "n": 14,
+    "wall_seconds": 0.13146061899988126,
+    "process_cpu_seconds": 0.131459673,
+    "cumulative_peak_rss_kib": 10368
+  }
+]

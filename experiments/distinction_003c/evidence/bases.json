@@ -1,0 +1,464 @@
+{
+  "definitions": {
+    "fibre_key": [
+      "n",
+      "W",
+      "D1..Dfloor(n/2)",
+      "M(111)",
+      "f2"
+    ],
+    "D": "cyclic mismatch count",
+    "f2": [
+      [
+        2,
+        "1000"
+      ],
+      [
+        -4,
+        "11000"
+      ],
+      [
+        2,
+        "11?00"
+      ],
+      [
+        -1,
+        "1?00"
+      ],
+      [
+        2,
+        "1?000"
+      ]
+    ],
+    "F": [
+      "11?1",
+      "1?11",
+      "1111"
+    ],
+    "orientation": "position zero left; forward cyclic offsets; overlapping matches",
+    "domain": "all binary strings at the stated length, lexicographic order",
+    "contrast": "F(current) minus F(first state in fibre)"
+  },
+  "domains": [
+    {
+      "n": 12,
+      "basis": [
+        {
+          "a": {
+            "state": "001101011111",
+            "R2": [
+              8,
+              6,
+              6,
+              6,
+              6,
+              6,
+              4,
+              3,
+              1
+            ],
+            "F": [
+              3,
+              3,
+              2
+            ]
+          },
+          "b": {
+            "state": "001011101111",
+            "R2": [
+              8,
+              6,
+              6,
+              6,
+              6,
+              6,
+              4,
+              3,
+              1
+            ],
+            "F": [
+              2,
+              3,
+              1
+            ]
+          },
+          "delta": [
+            1,
+            0,
+            1
+          ]
+        }
+      ],
+      "rank": 1,
+      "minor_columns": [
+        0
+      ],
+      "signed_minor": 1,
+      "endpoints": 2,
+      "reference_contrasts": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          3785
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          12
+        ]
+      ],
+      "work": {
+        "states": 4096,
+        "fibres": 299,
+        "target_queries": 0,
+        "reference_differences": 3797,
+        "distinct_nonzero_rank_tests": 1,
+        "bit_rotations": 24576,
+        "mismatch_popcounts": 24576,
+        "motif_popcounts": 36864
+      }
+    },
+    {
+      "n": 13,
+      "basis": [
+        {
+          "a": {
+            "state": "0011010011101",
+            "R2": [
+              7,
+              8,
+              8,
+              6,
+              8,
+              8,
+              4,
+              1,
+              0
+            ],
+            "F": [
+              2,
+              0,
+              0
+            ]
+          },
+          "b": {
+            "state": "0010110010111",
+            "R2": [
+              7,
+              8,
+              8,
+              6,
+              8,
+              8,
+              4,
+              1,
+              0
+            ],
+            "F": [
+              0,
+              2,
+              0
+            ]
+          },
+          "delta": [
+            2,
+            -2,
+            0
+          ]
+        },
+        {
+          "a": {
+            "state": "0011010111111",
+            "R2": [
+              9,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              4,
+              1
+            ],
+            "F": [
+              4,
+              4,
+              3
+            ]
+          },
+          "b": {
+            "state": "0010111110111",
+            "R2": [
+              9,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              4,
+              1
+            ],
+            "F": [
+              3,
+              4,
+              2
+            ]
+          },
+          "delta": [
+            1,
+            0,
+            1
+          ]
+        }
+      ],
+      "rank": 2,
+      "minor_columns": [
+        0,
+        1
+      ],
+      "signed_minor": 2,
+      "endpoints": 4,
+      "reference_contrasts": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          7633
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          13
+        ],
+        [
+          [
+            2,
+            -2,
+            0
+          ],
+          13
+        ]
+      ],
+      "work": {
+        "states": 8192,
+        "fibres": 533,
+        "target_queries": 0,
+        "reference_differences": 7659,
+        "distinct_nonzero_rank_tests": 2,
+        "bit_rotations": 49152,
+        "mismatch_popcounts": 49152,
+        "motif_popcounts": 73728
+      }
+    },
+    {
+      "n": 14,
+      "basis": [
+        {
+          "a": {
+            "state": "00010001101001",
+            "R2": [
+              5,
+              8,
+              8,
+              6,
+              6,
+              6,
+              8,
+              6,
+              0,
+              2
+            ],
+            "F": [
+              1,
+              0,
+              0
+            ]
+          },
+          "b": {
+            "state": "00001001100101",
+            "R2": [
+              5,
+              8,
+              8,
+              6,
+              6,
+              6,
+              8,
+              6,
+              0,
+              2
+            ],
+            "F": [
+              0,
+              0,
+              0
+            ]
+          },
+          "delta": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "a": {
+            "state": "00011010011101",
+            "R2": [
+              7,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              2,
+              1,
+              1
+            ],
+            "F": [
+              2,
+              0,
+              0
+            ]
+          },
+          "b": {
+            "state": "00010111001011",
+            "R2": [
+              7,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              2,
+              1,
+              1
+            ],
+            "F": [
+              0,
+              2,
+              0
+            ]
+          },
+          "delta": [
+            2,
+            -2,
+            0
+          ]
+        },
+        {
+          "a": {
+            "state": "00011010111111",
+            "R2": [
+              9,
+              6,
+              6,
+              8,
+              8,
+              6,
+              8,
+              6,
+              4,
+              2
+            ],
+            "F": [
+              4,
+              4,
+              3
+            ]
+          },
+          "b": {
+            "state": "00010111101111",
+            "R2": [
+              9,
+              6,
+              6,
+              8,
+              8,
+              6,
+              8,
+              6,
+              4,
+              2
+            ],
+            "F": [
+              3,
+              4,
+              2
+            ]
+          },
+          "delta": [
+            1,
+            0,
+            1
+          ]
+        }
+      ],
+      "rank": 3,
+      "minor_columns": [
+        0,
+        1,
+        2
+      ],
+      "signed_minor": -2,
+      "endpoints": 6,
+      "reference_contrasts": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          15328
+        ],
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          14
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          28
+        ],
+        [
+          [
+            2,
+            -2,
+            0
+          ],
+          42
+        ]
+      ],
+      "work": {
+        "states": 16384,
+        "fibres": 972,
+        "target_queries": 0,
+        "reference_differences": 15412,
+        "distinct_nonzero_rank_tests": 3,
+        "bit_rotations": 114688,
+        "mismatch_popcounts": 114688,
+        "motif_popcounts": 147456
+      }
+    }
+  ]
+}
