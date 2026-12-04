@@ -1,0 +1,321 @@
+[
+ {
+  "table": 2147483648,
+  "origins": [
+   "005B AND",
+   "fold 7 4"
+  ]
+ },
+ {
+  "table": 2576967270,
+  "origins": [
+   "005B sparse parity"
+  ]
+ },
+ {
+  "table": 2594806426,
+  "origins": [
+   "005C evidence 1"
+  ]
+ },
+ {
+  "table": 1145127236,
+  "origins": [
+   "005C evidence 2"
+  ]
+ },
+ {
+  "table": 1768527465,
+  "origins": [
+   "005C evidence 3"
+  ]
+ },
+ {
+  "table": 3615325565,
+  "origins": [
+   "005C evidence 4"
+  ]
+ },
+ {
+  "table": 4145833583,
+  "origins": [
+   "005C evidence 5"
+  ]
+ },
+ {
+  "table": 3601038565,
+  "origins": [
+   "005C evidence 6"
+  ]
+ },
+ {
+  "table": 4131576933,
+  "origins": [
+   "005C evidence 7"
+  ]
+ },
+ {
+  "table": 4084892326,
+  "origins": [
+   "005C evidence 8"
+  ]
+ },
+ {
+  "table": 1448432982,
+  "origins": [
+   "005C confirmation 1"
+  ]
+ },
+ {
+  "table": 2859100842,
+  "origins": [
+   "005C confirmation 2"
+  ]
+ },
+ {
+  "table": 4008438766,
+  "origins": [
+   "005C confirmation 3"
+  ]
+ },
+ {
+  "table": 2523502230,
+  "origins": [
+   "005C confirmation 4"
+  ]
+ },
+ {
+  "table": 346476759,
+  "origins": [
+   "005C confirmation 5"
+  ]
+ },
+ {
+  "table": 1576383708,
+  "origins": [
+   "005C confirmation 6"
+  ]
+ },
+ {
+  "table": 975467687,
+  "origins": [
+   "005C confirmation 7"
+  ]
+ },
+ {
+  "table": 3385426635,
+  "origins": [
+   "005C confirmation 8"
+  ]
+ },
+ {
+  "table": 286331152,
+  "origins": [
+   "fold 1 2",
+   "fold 14 1"
+  ]
+ },
+ {
+  "table": 2829625480,
+  "origins": [
+   "fold 1 4",
+   "fold 14 8"
+  ]
+ },
+ {
+  "table": 4294967263,
+  "origins": [
+   "fold 1 7",
+   "fold 14 11"
+  ]
+ },
+ {
+  "table": 572662274,
+  "origins": [
+   "fold 1 8",
+   "fold 14 4"
+  ]
+ },
+ {
+  "table": 1970632021,
+  "origins": [
+   "fold 1 11",
+   "fold 14 7"
+  ]
+ },
+ {
+  "table": 4294967294,
+  "origins": [
+   "fold 1 13"
+  ]
+ },
+ {
+  "table": 2880154538,
+  "origins": [
+   "fold 1 14",
+   "fold 14 13"
+  ]
+ },
+ {
+  "table": 1414878292,
+  "origins": [
+   "fold 2 1",
+   "fold 13 2"
+  ]
+ },
+ {
+  "table": 2326432394,
+  "origins": [
+   "fold 2 4",
+   "fold 13 8"
+  ]
+ },
+ {
+  "table": 3724402141,
+  "origins": [
+   "fold 2 7",
+   "fold 13 11"
+  ]
+ },
+ {
+  "table": 2097152,
+  "origins": [
+   "fold 2 8",
+   "fold 13 4"
+  ]
+ },
+ {
+  "table": 1467438935,
+  "origins": [
+   "fold 2 11",
+   "fold 13 7"
+  ]
+ },
+ {
+  "table": 4008701678,
+  "origins": [
+   "fold 2 13",
+   "fold 13 14"
+  ]
+ },
+ {
+  "table": 3132865210,
+  "origins": [
+   "fold 2 14"
+  ]
+ },
+ {
+  "table": 353702165,
+  "origins": [
+   "fold 4 1",
+   "fold 11 2"
+  ]
+ },
+ {
+  "table": 1145323588,
+  "origins": [
+   "fold 4 2",
+   "fold 11 1"
+  ]
+ },
+ {
+  "table": 4294934527,
+  "origins": [
+   "fold 4 7"
+  ]
+ },
+ {
+  "table": 2290616456,
+  "origins": [
+   "fold 4 8",
+   "fold 11 4"
+  ]
+ },
+ {
+  "table": 3587528149,
+  "origins": [
+   "fold 4 11",
+   "fold 11 7"
+  ]
+ },
+ {
+  "table": 4294966271,
+  "origins": [
+   "fold 4 13",
+   "fold 11 14"
+  ]
+ },
+ {
+  "table": 2930682542,
+  "origins": [
+   "fold 4 14",
+   "fold 11 13"
+  ]
+ },
+ {
+  "table": 67108864,
+  "origins": [
+   "fold 7 1",
+   "fold 8 2"
+  ]
+ },
+ {
+  "table": 1431392593,
+  "origins": [
+   "fold 7 2",
+   "fold 8 1"
+  ]
+ },
+ {
+  "table": 2854890026,
+  "origins": [
+   "fold 7 8",
+   "fold 8 4"
+  ]
+ },
+ {
+  "table": 4151801719,
+  "origins": [
+   "fold 7 11",
+   "fold 8 7"
+  ]
+ },
+ {
+  "table": 4008372970,
+  "origins": [
+   "fold 7 13",
+   "fold 8 14"
+  ]
+ },
+ {
+  "table": 3216751547,
+  "origins": [
+   "fold 7 14",
+   "fold 8 13"
+  ]
+ },
+ {
+  "table": 3713883485,
+  "origins": [
+   "fold 8 11"
+  ]
+ },
+ {
+  "table": 2728534690,
+  "origins": [
+   "fold 11 8"
+  ]
+ },
+ {
+  "table": 65536,
+  "origins": [
+   "fold 13 1"
+  ]
+ },
+ {
+  "table": 1162167620,
+  "origins": [
+   "fold 14 2"
+  ]
+ }
+]
