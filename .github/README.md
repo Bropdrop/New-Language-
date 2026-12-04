@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 26 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 27 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · How cheaply can the fleet enforce revocation at both decisions?
+## Latest result · Can two authorities independently govern the same deployment?
+
+DISTINCTION-008E ran the same 256 workers behind the VCE gate and a deployment profile built on WolfAlibi’s admission and atomic journal code. Each reproduced all **24,576 certified results**. Both withheld 96 privately completed results when revocation committed before publication. The unchanged WolfAlibi action gate signed a counter increment; the new profile supplied job and publication semantics. [Protected effects and trust boundary](../experiments/distinction_008e/ASSURANCE.md)
+
+The dedicated VCE fleet cost **110,092,117 ticks** and finished in 18.32–18.85 seconds on the local host. The WolfAlibi profile cost **2,716,333,001 ticks** and finished in 25.14–25.83 seconds. Rehashing the runtime and serializing the cumulative signed journal accounted for most of the profile's tariff. Independent-family transfer and autonomous concept invention remain separate, untested endpoints. [Costs and reproduction](../experiments/distinction_008e/README.md) · [CEI research handoff](../experiments/distinction_008e/CEI_HANDOFF.md)
+
+## How cheaply can the fleet enforce revocation at both decisions?
 
 DISTINCTION-008D tested 16 architectures on the same 256 deployments. Combining event-driven runtime checks, reusable grant attestations, compact signed receipts and an occupied shared journal produced the lowest security charge of **41,734,720 ticks**, down 60.3% from 008C. The winning fleet reproduced all 24,576 task results. Revocation between dispatch and publication blocked release even after a worker finished. [Architecture comparison and controls](../experiments/distinction_008d/README.md)
 

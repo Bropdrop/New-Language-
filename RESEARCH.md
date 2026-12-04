@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment compares sixteen ways to preserve authorization at both dispatch and publication. It measures the cheapest tested architecture and proves a cost floor for the specified fleet and tariff. [008D results](experiments/distinction_008d/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment reproduces protected dispatch and publication with two different authority implementations and measures both tariff costs and actual storage operations. [008E results](experiments/distinction_008e/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -68,6 +68,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [008D · Reduce the cost of protected decisions](experiments/distinction_008d/README.md) tested runtime read leases, reusable attestations, compact signed receipts and a shared journal. All sixteen configurations passed the same eligibility tests. Combining the four changes saved 63,444,069 ticks against 008C. The 512 required commits alone exceeded the original 008B savings by 1,379,962 ticks. The winning architecture reproduced 24,576 task results. [Proof and assumptions](experiments/distinction_008d/THEOREM.md) · [Paired invoices](experiments/distinction_008d/evidence/matrix.json)
 
+[008E · Govern the same fleet with two authority implementations](experiments/distinction_008e/README.md) replicated the 256 deployments under VCE’s dedicated 008D gate and a new profile using WolfAlibi’s native admission and signed two-store transaction. Both preserved effective revocation and recovered at the tested commit boundaries, with independently verified signed results. The unmodified WolfAlibi counter gate has narrower scope. On this machine the two fleets made 3,116 and 8,573 sync calls respectively. [Machine measurements](experiments/distinction_008e/evidence/platform.json) · [Separate CEI requirements](experiments/distinction_008e/CEI_HANDOFF.md)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -116,6 +118,7 @@ python -m experiments.distinction_008b.replay
 python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
 python -m experiments.distinction_008c.replay
 python -m experiments.distinction_008d.replay
+bash experiments/distinction_008e/reproduce.sh
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)

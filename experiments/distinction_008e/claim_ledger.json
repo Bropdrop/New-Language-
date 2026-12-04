@@ -1,0 +1,52 @@
+{
+  "milestone": "DISTINCTION-008E",
+  "baseline": "c0b8cfd5848572aee5e6368096e4da2c87c1086c",
+  "unchanged_preexisting_files": 724,
+  "authority_assurance_pin": "a951e1dc248111c73f83149759c3960d6ac9521f",
+  "sector_pin": "5b0319e141dfc83b32a232399578096165b302af",
+  "claims": [
+    {
+      "status": "NATIVE_SCOPE_LIMIT",
+      "claim": "The unmodified authority gate independently authorized and signed a laboratory counter effect. Its action grammar rejected both VCE effects.",
+      "evidence": "evidence/native.json"
+    },
+    {
+      "status": "VERIFIED_FINITE_WITH_NEW_PROFILE",
+      "claim": "Independent VCE and WolfAlibi-based authorities each admitted 256 physical workers and committed 256 verified publications with disjoint keys; disabling VCE decision entry points preserved the Wolf result.",
+      "evidence": "evidence/report.json"
+    },
+    {
+      "status": "VERIFIED_FINITE",
+      "claim": "Per implementation, all 36 invalidation histories, two duplicate races, two revocation/publication orderings and six real process-death cuts matched the specified durable effects. Effective revocation withheld 96 privately completed results.",
+      "evidence": "evidence/controls.json"
+    },
+    {
+      "status": "NEGATIVE_NATIVE_AVAILABILITY_RESULT",
+      "claim": "The upstream finance implementation can retain an intent but block reopening after commit before its separately published anchor. The deployment profile uses the atomic history primitive.",
+      "evidence": "evidence/native.json"
+    },
+    {
+      "status": "TARIFF_RESULT",
+      "protected_fleet_ticks": {
+        "vce": 110092117,
+        "wolf": 2716333001
+      },
+      "evidence": "evidence/report.json"
+    },
+    {
+      "status": "MACHINE_OBSERVATION",
+      "claim": "Two matched untraced runs per arm, one separately traced run per arm. Syscalls and process accounting on a warm shared Linux host. Preliminary shell-inherited child CPU excluded.",
+      "evidence": "evidence/platform.json"
+    }
+  ],
+  "limitations": [
+    "New VCE-specific Wolf profile; no turnkey native VCE action.",
+    "One operator, local trusted broker and loader, logical clock, managed runtime and no coordinated rollback.",
+    "Synthetic native counter attestation; no hardware or deployment-service qualification.",
+    "No general speed or cost ordering.",
+    "No independent-family transfer or autonomous concept invention."
+  ],
+  "model_calls": 0,
+  "paid_inference_calls": 0,
+  "independently_held_out_families": 0
+}
