@@ -29,4 +29,3 @@ def phase(folder):
 
 if __name__=="__main__":
     phase(Path(sys.argv[1]))
-

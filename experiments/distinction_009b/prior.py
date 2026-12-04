@@ -16,4 +16,3 @@ def choose(graph, observations):
         weights[identity] += 20
     best = min(weights,key=lambda p:(-weights[p],p),default=None)
     return dict(matrix=best,work=dict(descriptions=61,compatible_matrices=len(weights)))
-

@@ -44,7 +44,9 @@ python -m experiments.distinction_009b.replay
 python -m experiments.distinction_009b.replay --runtime /tmp/009b-runtime.json
 ```
 
-One local replay took 8.71 s for layout selection, 1.02 s for clause learning and 0.46 s for graph fitting. Parent and largest-child peak resident sizes were 28,228 and 22,132 KiB. The timings are host-specific and vary between runs. [Timing sample](evidence/runtime.json)
+One local replay took 8.60 s for layout selection, 1.12 s for clause learning and 0.52 s for graph fitting. Parent and largest-child peak resident sizes were 28,228 and 23,948 KiB. The timings are host-specific and vary between runs. [Timing sample](evidence/runtime.json)
+
+All design files are archived with their exact pre-allocation bytes. The replay extracts the original broker and learners and runs them in a temporary directory. It checks the readable Python copies against those files after normalizing only blank lines at the end of each file. [Frozen design package](frozen-design.zip)
 
 The replay checks 788 immutable baseline paths, the two design freezes, seed commitments, sources, submissions, dependent records and controls. A staged worker sees only its own code and permitted observations or graph packet. This is a trusted-code process boundary on one host. The independent checker uses substring implications for clauses, bit-parallel configuration reachability for layouts, and separate graph allocation, set semantics and numerical scoring. It checks both archived and regenerated evidence. [Freeze history and scope](claim_ledger.json)
 

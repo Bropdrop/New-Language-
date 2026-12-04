@@ -3,6 +3,7 @@ from collections import Counter
 from fractions import Fraction
 from hashlib import sha256
 import json
+from zipfile import ZipFile
 from pathlib import Path
 from .check_source import require, sources
 from .check_graph import NAMES, score_all
@@ -87,7 +88,9 @@ def counts(folder,graph_rows,layout_rows):
         data["installed_definition_bits"]=0 if a in ("empty","prior") else work["layout_twelve_sources"]["definition_bits"]
         data["target_observations"]=0
         other_arms[a]=dict(data)
-    return dict(source=work,graph_arms=primary_arms,layout_graph_arms=other_arms,
+    with ZipFile(HERE/"frozen-design.zip") as z:
+        acquisition_bytes={p.filename:p.file_size for p in z.infolist() if p.filename.endswith(".py")}
+    return dict(frozen_source_bytes=acquisition_bytes,source=work,graph_arms=primary_arms,layout_graph_arms=other_arms,
                 retrospective_layout_replies_are_replayed=True,
                 source_bytes={str(p.relative_to(HERE)):p.stat().st_size for p in sorted(HERE.rglob("*.py"))})
 
@@ -108,4 +111,3 @@ def audit(folder):
                  independent_families=0,experimental_model_calls=0,paid_inference_calls=0)
     return {"source-verification.json":src,"graph-verification.json":graphs,"layout-census.json":layouts,
             "layout-graphs.json":fresh,"summary.json":summary,"costs.json":counts(folder,graphs,fresh)}
-

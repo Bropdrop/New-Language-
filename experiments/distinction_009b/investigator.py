@@ -204,4 +204,3 @@ if __name__ == "__main__":
             emit(graph_fit(**packet))
     else:
         raise SystemExit("choose source or graph")
-

@@ -124,4 +124,3 @@ def check_layouts(entries):
         result.append(dict(consistent_by_arity=counts,total_universe=total,first_fit_rank=rank if body else None,
                            program=body,status=sub["status"]))
     return result
-

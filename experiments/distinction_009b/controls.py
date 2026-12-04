@@ -75,4 +75,3 @@ def run(folder):
         require(json.loads(result.stdout)["matrix"]==[5,2,4],"standalone layout deployment")
     return dict(standalone_matrix=[5,2,4],frozen_investigator_imports=imports,rejected=rejected,clause_cutoff=small,layout_cutoff=capped,
                 witness_only_refuted=dict(program=decoy,word="0022",truth=1,prediction=0))
-

@@ -92,4 +92,3 @@ def search(labels,limit=120000):
 
 if __name__=="__main__":
     print(json.dumps(search(json.load(sys.stdin)),sort_keys=True,separators=(",",":")))
-

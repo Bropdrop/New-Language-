@@ -216,4 +216,3 @@ def score_one(record,case,memory):
 def score_all(seed, folder, read, memory):
     records=read(folder,"graphs.json")
     return [score_one(r,c,memory) for r,c in zip(records,cases(seed),strict=True)]
-

@@ -112,4 +112,3 @@ if __name__=="__main__":
         source_phase(args.folder)
     else:
         target_phase(args.folder,args.seed.read_text().strip())
-

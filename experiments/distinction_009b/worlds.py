@@ -116,4 +116,3 @@ def render(graph, matching, name, relation=None):
         left,right = {"twice":(r,r),"common_end":(r,t),"common_start":(t,r)}[name]
         out = {(i,j) for i,k in left for u,j in right if u==k}
     return tuple(sum(1<<j for x,j in out if x==i) for i in range(n))
-

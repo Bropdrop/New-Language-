@@ -44,4 +44,3 @@ def matrix(graph, program):
                         seen.add(dst)
                         queue.append(dst)
     return tuple(rows),work
-

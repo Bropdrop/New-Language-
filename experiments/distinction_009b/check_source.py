@@ -173,4 +173,3 @@ def sources(folder, read):
     memory=read(folder,"memory.json")
     require(memory==[r.get("all_word_equations") for r in scored[:12]],"unfrozen memory")
     return scored,memory
-

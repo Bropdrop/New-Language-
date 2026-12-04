@@ -52,4 +52,3 @@ def evaluate(seed,programs):
         results.append(dict(block=i+1,family=family,kind=kind,graph=g,matching=m,truth=list(target),arms=actual))
     require(len(results)==48 and len({(t["block"],t["family"],t["kind"]) for t in results})==48,"layout transfer scope")
     return results
-
