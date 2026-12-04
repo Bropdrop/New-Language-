@@ -1,0 +1,51 @@
+{
+  "milestone": "DISTINCTION-007D",
+  "primary": {
+    "streams": 32,
+    "horizon": 512,
+    "threshold_learning": "verified",
+    "threshold_changes": 214,
+    "learned_holds_on_positive_gaps": 70,
+    "threshold_range": [
+      1,
+      9
+    ],
+    "economic_endpoint": "failed",
+    "adaptive_minus_eager_operating_ticks": -30017,
+    "incremental_learning_ticks": 432186,
+    "adaptive_minus_eager_total_ticks": 402169,
+    "volatile_install_endpoint": "failed",
+    "volatile_unprofitable_installs": {
+      "adaptive": 24,
+      "eager": 24
+    },
+    "volatile_deficit_ticks": {
+      "adaptive": 30014,
+      "eager": 29865
+    }
+  },
+  "secondary": {
+    "streams": 16,
+    "economic_endpoint": "failed",
+    "adaptive_minus_eager_total_ticks": 254815,
+    "unprofitable_installs": {
+      "adaptive": 91,
+      "eager": 150
+    }
+  },
+  "bound": {
+    "status": "written_proof_and_independent_finite_checks",
+    "comparator": "unchanged 007C eager on same stream",
+    "operating_prefix": "1654 + 141 * ceil(sqrt(t))",
+    "fully_charged": "operating bound plus metered incremental code, state, preparation and work",
+    "primary_ex_ante_full_excess_limit": 654375
+  },
+  "reliability": {
+    "scored_arm_releases": 147456,
+    "incorrect_releases": 0,
+    "contract": "canonical positive programs; exact monotone certificates"
+  },
+  "independently_held_out_families": 0,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest verified experiment tracks the cost of those decisions on changing workloads. [007C findings and limitations](experiments/distinction_007c/README.md) · [Verified 007C checkpoint](https://github.com/Bropdrop/VCE/commit/a9182f72d02f113d23767109212d874bd60e811c)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks whether a learner can fit its own threshold for replacing stale memory and earn back the cost of fitting it. [007D results and limitations](experiments/distinction_007d/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -56,6 +56,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [007C · Govern the cost of query memory](experiments/distinction_007c/README.md) tests decisions to keep or replace a policy on changing workloads. At the predeclared 512-task horizon, the governor cost 1,336,626 fewer ticks than the label-free mixture and 2,170,732 fewer than launch learning. It switched to a cheaper policy after all 97 eligible changes. Eager updating beat it by 6,628 ticks overall. All eight arms retained correct releases within the monotone development family. [Cost protocol](experiments/distinction_007c/PROTOCOL.md) · [Evidence](experiments/distinction_007c/evidence/report.json)
 
+[007D · Learn when to update](experiments/distinction_007d/README.md) compares thresholds learned from completed certificates with eager updating. Adaptive thresholds changed 214 times and saved 30,017 operating ticks on the primary cohort, but raised the fully charged cost by 402,169 ticks. The primary volatile test also failed. All releases passed; a written eager-relative excess-cost bound holds under the common-stream and tariff assumptions. [Proof](experiments/distinction_007d/THEOREM.md) · [Costs and controls](experiments/distinction_007d/evidence/report.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -87,6 +89,9 @@ python -m experiments.distinction_007b.replay
 
 # Verify memory governance, drift response and paired cumulative costs
 python -m experiments.distinction_007c.replay
+
+# Refit thresholds and independently verify costs, bounded excess and releases
+python -m experiments.distinction_007d.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)

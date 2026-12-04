@@ -2,9 +2,19 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 20 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 21 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · When should a learner switch away from stale memory?
+## Latest result · Can the learner learn when an update is worth buying?
+
+DISTINCTION-007D fitted a switching threshold from completed certificates. Across 32 fresh development streams the learner made 88 fewer installations than eager updating and saved 30,017 operating ticks. The learning machinery cost an additional 432,186 ticks. Its fully charged invoice was **402,169 ticks higher than eager's**, and both made 24 unprofitable installs on the primary volatile profile. All 147,456 releases across the primary and stress panels passed independent certification. [Results and reproduction](../experiments/distinction_007d/README.md)
+
+A safeguard bounds excess operating cost against eager at every prefix. The full-cost bound also charges for learning and storage. [Assumptions and proof](../experiments/distinction_007d/THEOREM.md)
+
+```sh
+python -m experiments.distinction_007d.replay
+```
+
+## When should a learner switch away from stale memory?
 
 DISTINCTION-007C followed 32 development streams for 512 targets each. Using feedback from completed, certified tasks, the learner switched to a policy with lower expected query cost in **97 of 97** changes where its previous specialist had become stale. The median delay was 15 tasks. All 131,072 target releases across eight comparison arms passed independent certification. [Workload and certificates](../experiments/distinction_007c/README.md)
 
