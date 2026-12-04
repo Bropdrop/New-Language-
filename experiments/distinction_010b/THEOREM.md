@@ -1,0 +1,33 @@
+# Which machinery is required?
+
+## What the search excludes
+
+There are five one-cell deletions and 25 two-cell patterns with six choices of replacement each. The rule book has 155 entries. Among two-entry subsets, exclude the 25 times 15 choices of two different replacements for the same pair. Including empty and one-entry sets leaves 1 + 155 + C(155,2) − 375 = 11,716 rule sets. Each has eight readouts, giving 93,728 complete programs. The leftmost, shorter-first semantics resolves overlap. Every step strictly decreases length, so every program terminates. The descriptive minimum refers to the declared wire, including the readout. The independent census computes the complete 341-bit source truth signature of each candidate and checks the minimum among all compatible descriptions. The source worker instead eliminates incompatible readouts online. Arbitrary truth tables outside this program class are unrestricted by this census.
+
+The spare-symbol ablation is a supplementary analysis of the same complete signatures. Restrict to four one-cell deletions, sixteen pair patterns with five replacements each, and seven readouts. This gives 7[1 + 84 + C(84,2) − 16 C(5,2)] = 23,877 descriptions. Absence of a fitting description excludes this restricted grammar only. The two-state DFA census covers 2^8 transition tables times four readouts. Larger automata remain admissible outside that comparator.
+
+## Ordered pair cancellation and a memory lower bound
+
+Write the two types as a,b and c,d with the opener first in each pair. On an accepted string, adjacent ab or cd can be removed without changing the stack which the recognizer presents to the remaining suffix. A mismatched closer or unfinished opener cannot be repaired by inserting one of these neutral pairs. Hence deletion preserves acceptance in both directions in every context. Every nonempty balanced word has an adjacent matched pair (choose an innermost one). An irreducible word accepts exactly if empty. Termination proves the submitted two deletions and empty readout recognize the language at all lengths.
+
+For every one of the 2^m strings of m openers, attach the corresponding closing string in reverse order. Only its own prefix accepts that suffix. A deterministic one-pass recognizer must distinguish all 2^m prefixes at that point, or it must give the same answer to one distinguishing suffix. At m=6 this is 64 states. No single fixed finite state count suffices at all lengths. This lower bound concerns unassisted single-pass recognition. The learner's mutable buffer and repeated scans are resources. It did not create a native stack instruction.
+
+## Symmetric cancellation
+
+For the equal-count task, deleting ab or ba preserves the signed count of a minus b. Any foreign letter survives and prevents the empty readout. Over a,b, a nonempty irreducible word consists entirely of one letter. It cannot have signed count zero. The learned program therefore accepts exactly the intended words at every length. The original count vector is already sufficient here. A synthesized mechanism can be correct without diagnosing missing information. Even though a general one-pass finite state count cannot recognize unbounded equality, a signed counter would suffice.
+
+## Regular tasks, reachable buffers and the packet certificate
+
+The primary checker builds a complete target DFA with a dead state where necessary and searches for a transformation of its states for the auxiliary symbol. For every rule and every possible incoming state the left and right sides must induce the same outgoing state. This proves contextual invariance under arbitrary rewrite sequences. Check all irreducible strings by reachability in a product recording DFA state, last cell and length capped at two. These suffice to detect a forbidden left side and evaluate any declared readout. A strict terminal mismatch makes this primary test inconclusive for actual inputs.
+
+For the submitted packet program write m for the auxiliary cell. Its rules are ab → m and ma → a; its readout is the singleton m. Contextual invariance fixes m to act exactly like ab. Even an irreducible mm represents two valid packets to that DFA, yet it fails the singleton readout. The primary certificate therefore fails. The controls retain this counterexample.
+
+The **supplementary** proof checks reachability from the four-letter input alphabet. Normalizing an input prefix and then appending one cell gives the same final normal form as normalizing their concatenation. To see this, a redex crossing the boundary cannot start before a redex wholly within the prefix. The only tie at the last prefix cell is a singleton, which wins by the scheduling rule. Induct on the number of prefix reductions, then append successive cells.
+
+The independent primary product also verifies that every accepting irreducible is accepted by the extended DFA. Thus no original rejected input can become a positive. For completeness, prefixes still capable of finishing a packet language word have three reachable combinations of DFA state and normalized buffer. Initially the buffer is empty, after the first half of a packet it is a, and after a complete positive number of packets it is m. Appending a to m yields a, and appending b to a yields m. Induction on live-prefix transitions closes these cases; a dead prefix cannot finish a valid word. The checker explicitly explores these pairs, enforces a bound and rejects an unclosed proof. This extra argument was developed after viewing the frozen submission; every submission, test and primary certificate outcome was preserved. For submitted two-state automata on regular controls, DFA-product reachability checks agreement independently.
+
+## Reuse and provenance
+
+Acyclic concatenation expands to a unique word, by induction in topological order. An all-length language certificate thus also applies to the expanded roots. The 96 decisions test the frozen operational implementation on length 16. The investigator does not discover the meaning of concatenation. The source-free reference maximizes prior expected accuracy on the entire profile because each of the 72 equally weighted descriptions yields exactly one vector and choosing a mode maximizes matching mass. This statement assumes a random fresh packet with no task index, other labels or seed. It makes no claim about optimal economic implementation.
+
+These are written mathematical arguments backed by finite numerical certificates. The experimental families, symbolic substrate and search policy have development provenance. Independent custody of unfamiliar families and autonomous construction of that substrate remain untested.
