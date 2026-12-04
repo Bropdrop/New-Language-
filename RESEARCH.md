@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks what executable machinery can emerge when a learner receives word labels and generic local editing operations. [010B results](experiments/distinction_010b/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment separates missing observations, insufficient measurements and inadequate computational resources, then tests the constructed predicates on global counting and network tasks. [010C results](experiments/distinction_010c/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -81,6 +81,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 [010A · Choose what information to retain](experiments/distinction_010a/README.md) certified twelve learned partitions with two to five classes. Reuse was exact on 48/48 batches preserving the relation, 4/24 on independent redraws, and 24/24 on a nontransitive alternative with probes. Raw observations performed identically at lower cost. The learner constructed encoders in a supplied grammar. These development families do not satisfy the external custody requirement.
 
 [010B · Construct an unnamed recognition mechanism](experiments/distinction_010b/README.md) synthesized cancellation and packet-marking programs. All twelve frozen programs passed finite evaluation and all-length proofs. Four packet proofs needed a supplemental reachable-prefix invariant. A parity control exhausted the rewrite budget while a two-state automaton solved it. The learners use a supplied symbolic substrate. [Proof](experiments/distinction_010b/THEOREM.md) · [Cost comparison](experiments/distinction_010b/evidence/report.json)
+
+[010C · Diagnose and justify computational resources](experiments/distinction_010c/README.md) certified the cheapest resource classes in the specified ordering on 16 fresh assignments. Observational witnesses and affine dependencies separately justified eight measurement additions and eight nonlinear calls. Two out-of-class proposals were refuted. Complete raw memory tied the learner on transfer at lower cost. [Proof and exhaustive stopping audit](experiments/distinction_010c/THEOREM.md) · [Frozen records](experiments/distinction_010c/evidence/submissions.json)
 
 ## Replays and proposed work
 

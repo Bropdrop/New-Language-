@@ -1,0 +1,76 @@
+{
+  "milestone": "DISTINCTION-010C",
+  "fresh_assignments": 16,
+  "distinct_tables": 15,
+  "resource_choices": {
+    "inherited": 4,
+    "measurement_only": 4,
+    "operation_only": 4,
+    "combined": 4
+  },
+  "observed_measurement_witnesses": 8,
+  "observed_affine_exclusions": 8,
+  "fresh_conditional_identifications": 16,
+  "fresh_source_gate_releases": 16,
+  "investigator_queries": 140,
+  "independent_fresh_source_rows": 256,
+  "out_of_class_controls": {
+    "conditionally_identified": 2,
+    "gate_refuted": 2,
+    "early_whole_grammar_exclusions": 0
+  },
+  "supplementary_unrestricted_audit": {
+    "conditional proposal": 65536,
+    "passes complete gate": 352,
+    "refuted by complete gate": 65184,
+    "terminal transcripts": 352
+  },
+  "provisional_panels": {
+    "catalogue": {
+      "constraints/redrawn": 1,
+      "constraints/shared": 16,
+      "dynamics/redrawn": 0,
+      "dynamics/shared": 16
+    },
+    "learner": {
+      "constraints/redrawn": 1,
+      "constraints/shared": 16,
+      "dynamics/redrawn": 0,
+      "dynamics/shared": 16
+    },
+    "permuted": {
+      "constraints/redrawn": 0,
+      "constraints/shared": 0,
+      "dynamics/redrawn": 0,
+      "dynamics/shared": 0
+    },
+    "raw_full": {
+      "constraints/redrawn": 1,
+      "constraints/shared": 16,
+      "dynamics/redrawn": 0,
+      "dynamics/shared": 16
+    },
+    "raw_matched": {
+      "constraints/redrawn": 0,
+      "constraints/shared": 1,
+      "dynamics/redrawn": 0,
+      "dynamics/shared": 1
+    },
+    "source_free": {
+      "constraints/redrawn": 2,
+      "constraints/shared": 3,
+      "dynamics/redrawn": 1,
+      "dynamics/shared": 1
+    }
+  },
+  "economic_result": "Complete raw memory matched learned forecasts at lower total cost.",
+  "scope": "finite affine sensor and binary-call language; development task families and supplied bridges",
+  "unestablished": [
+    "arbitrary-table identification before all observations",
+    "economic superiority",
+    "independently withheld-family transfer",
+    "invention of the substrate"
+  ],
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

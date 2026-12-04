@@ -1,0 +1,9 @@
+{
+  "seconds": {
+    "acquire_and_freeze": 2.0013229210017016,
+    "open": 0.2141711089934688,
+    "independent_verify": 0.4255291549998219
+  },
+  "peak_parent_kib": 28292,
+  "max_child_kib": 14028
+}

@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 32 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 33 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can the learner discover what machinery a task needs?
+## Latest result · Can the learner explain which resource is missing?
+
+DISTINCTION-010C tested sensing and computation separately. On 16 assignments the investigator kept the inherited language four times, added only a measurement four times, added only an operation four times and added both four times. Every extension carried an observed exclusion certificate. All 16 passed full-domain checking. Two out-of-class controls also looked uniquely identified after nine observations; the independent gate caught both mistakes. [Example and release limits](../experiments/distinction_010c/README.md)
+
+The learned predicates solved 32/32 constraint-counting and network panels that preserved their local meaning, falling to 1/32 under independent redraws. A complete raw cache obtained the same scores at lower cost. The semantic bridges have development provenance. [Paired reuse and costs](../experiments/distinction_010c/README.md#reuse-across-different-decision-problems)
+
+## Can the learner discover what machinery a task needs?
 
 DISTINCTION-010B gave the investigator local editing instructions and word labels. It wrote different programs for nested pairs, equal counts and repeated packets. In the packet task it assigned a spare symbol the meaning of a completed pair. All 23,877 descriptions without that symbol failed under the same two-rule budget. The programs earned all-length certificates on **12/12** fresh assignments, including four that needed a supplementary reachability proof. [Programs, proof and failed primary condition](../experiments/distinction_010b/README.md)
 
