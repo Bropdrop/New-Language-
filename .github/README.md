@@ -2,9 +2,19 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 21 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 22 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can the learner learn when an update is worth buying?
+## Latest result · Should a learner pay to learn more?
+
+DISTINCTION-007E offered six sites a choice between the unchanged eager governor and the more expensive 007D learner. The controller used only audited historical costs, the posted installation price and the size of the upcoming deployment. At the original tariff **all six sites correctly declined**. Verifying and using the history still cost **970,818 ticks more than eager alone**. [Results and cost accounts](../experiments/distinction_007e/README.md)
+
+When installations were expensive, four sites activated extra learning. The gate saved **1,353,990 ticks against eager**, but missed a profitable purchase and lost to always activating by 1,211,917. All 196,608 gated releases across the two price panels matched independently verified predictions. [Site decisions and invoices](../experiments/distinction_007e/evidence/report.json)
+
+```sh
+python -m experiments.distinction_007e.replay
+```
+
+## Can the learner learn when an update is worth buying?
 
 DISTINCTION-007D fitted a switching threshold from completed certificates. Across 32 fresh development streams the learner made 88 fewer installations than eager updating and saved 30,017 operating ticks. The learning machinery cost an additional 432,186 ticks. Its fully charged invoice was **402,169 ticks higher than eager's**, and both made 24 unprofitable installs on the primary volatile profile. All 147,456 releases across the primary and stress panels passed independent certification. [Results and reproduction](../experiments/distinction_007d/README.md)
 
