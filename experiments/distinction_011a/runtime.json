@@ -1,0 +1,10 @@
+{
+  "python": "3.12.14",
+  "system": "Linux",
+  "machine": "x86_64",
+  "wall_seconds": 6.672,
+  "user_seconds": 5.735283,
+  "system_seconds": 0.6710619999999999,
+  "max_rss_KiB": 17680,
+  "scope": "Single complete replay including staged sessions and research audit. Linux child usage, peak RSS is not a sum of simultaneous process memory. Host timing is volatile and excluded from tariff and evidence replay."
+}

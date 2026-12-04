@@ -1,0 +1,40 @@
+{
+  "scope": "Offline development, finite six-bit interface",
+  "fresh_tasks": 16,
+  "distinct_fresh_functions": 14,
+  "full": {
+    "observed_count_loss": 14,
+    "certified_new_representation": 10,
+    "certified_executable_repair": 10,
+    "certified_inherited_program": 2,
+    "all_programs_excluded": 4,
+    "resource_exhaustion": 0
+  },
+  "cap32": {
+    "exact_heldback_profiles": 11,
+    "incorrect_provisional_program": 1,
+    "no_forecast": 4,
+    "raw_zero": 1,
+    "source_free_mode": 1,
+    "unconditional_releases": 0
+  },
+  "controls": {
+    "inherited_exact": 2,
+    "sufficient_representation_without_readout": 1,
+    "no_sufficient_measurement_or_program": 1
+  },
+  "equal_service": {
+    "correct_calls_per_arm": 4096,
+    "portfolio_fallback_ticks": 31452690,
+    "raw_ticks": 86800
+  },
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0,
+  "independent_family_cei": "NOT_RUN",
+  "independent_families": 0,
+  "unestablished": [
+    "substrate invention",
+    "independent transfer",
+    "economic superiority"
+  ]
+}

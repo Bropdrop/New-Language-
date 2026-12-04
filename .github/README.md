@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 34 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 35 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can a learner repair a language that has failed?
+## Latest result · Can a learner tell which computational resource applies?
+
+DISTINCTION-011A gave one worker the same six-bit interface for event sequences, graph connectivity, scheduling and check codes. On 16 fresh development tasks it certified 10 representation extensions and executable repairs, kept count alone twice, and proved its entire portfolio insufficient four times. A separate control produced a sufficient measurement with no executable readout in the portfolio. [Task results and exclusions](../experiments/distinction_011a/README.md)
+
+At equal service the portfolio with raw fallback used 428 installed task bits against 1,024 for raw memory. Its total cost was 31,452,690 ticks against 86,800 for raw. Independent-family CEI evaluation remains **NOT_RUN** pending external custody. [Invoices and custody requirements](../experiments/distinction_011a/README.md#what-did-prediction-cost)
+
+## Can a learner repair a language that has failed?
 
 DISTINCTION-010D repaired both 010C failures. Three collisions proved that one hidden measurement lost necessary information on one task. An odd eight-row face proved that one nonlinear call lacked the expressiveness needed on the other. The investigator constructed repairs on all twelve fresh tasks outside its inherited language and kept that language on four fresh tasks already within it. All 44 independently capped sessions withheld unconditional release. [Repairs, receipts and limits](../experiments/distinction_010d/README.md)
 
