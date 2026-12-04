@@ -54,6 +54,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [007B · Certify restricted rules and isolate the value of experience](experiments/distinction_007b/README.md) proves a sharp ten-observation worst-case bound for four-input monotone rules under a program-backed contract. Every unrestricted table still needs sixteen observations. Relevant source experience saved 499 target observations against the optimal label-free workload mixture across 512 paired tasks. It cost 972 source observations. Independent-family transfer remains unmeasured. [Certificates](experiments/distinction_007b/THEOREM.md) · [Causal comparison](experiments/distinction_007b/evidence/report.json)
 
+[007C · Govern the cost of query memory](experiments/distinction_007c/README.md) tests decisions to keep or replace a policy on changing workloads. At the predeclared 512-task horizon, the governor cost 1,336,626 fewer ticks than the label-free mixture and 2,170,732 fewer than launch learning. It switched to a cheaper policy after all 97 eligible changes. Eager updating beat it by 6,628 ticks overall. All eight arms retained correct releases within the monotone development family. [Cost protocol](experiments/distinction_007c/PROTOCOL.md) · [Evidence](experiments/distinction_007c/evidence/report.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -82,6 +84,9 @@ python -m experiments.distinction_007a.replay
 
 # Rebuild and certify conditional releases and the paired source-cost comparison
 python -m experiments.distinction_007b.replay
+
+# Verify memory governance, drift response and paired cumulative costs
+python -m experiments.distinction_007c.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)

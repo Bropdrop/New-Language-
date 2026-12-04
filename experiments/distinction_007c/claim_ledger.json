@@ -1,0 +1,31 @@
+{
+  "milestone": "DISTINCTION-007C",
+  "unit": "32 controlled development workload streams",
+  "predeclared_primary_horizon": 512,
+  "reliability": {
+    "status": "verified_for_program_backed_monotone_contract",
+    "target_releases": 131072,
+    "source_releases_physically_realized": 2048,
+    "incorrect_verified_releases": 0,
+    "unrestricted_required_inputs": 16
+  },
+  "staleness": {
+    "actual_changes": 104,
+    "previous_specialist_stale": 97,
+    "left_for_lower_expected_cost": 97,
+    "median_delay": 15,
+    "max_delay": 26
+  },
+  "cumulative_cost": {
+    "tariff": "128 per query, 128 per install, 1 per stored bit and counted operation",
+    "governed_minus_never": -1336626,
+    "governed_minus_launch_learning": -2170732,
+    "governed_minus_eager": 6628,
+    "volatile_governed_minus_never_equal_setup_share": 42412
+  },
+  "new_operators": 0,
+  "independently_withheld_families": 0,
+  "independent_transfer": "unmeasured",
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
