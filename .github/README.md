@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 25 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 26 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · When does a reused certificate stop authorizing work?
+## Latest result · How cheaply can the fleet enforce revocation at both decisions?
+
+DISTINCTION-008D tested 16 architectures on the same 256 deployments. Combining event-driven runtime checks, reusable grant attestations, compact signed receipts and an occupied shared journal produced the lowest security charge of **41,734,720 ticks**, down 60.3% from 008C. The winning fleet reproduced all 24,576 task results. Revocation between dispatch and publication blocked release even after a worker finished. [Architecture comparison and controls](../experiments/distinction_008d/README.md)
+
+The combined system still cost **38,789,306 ticks more than price-only**. At the posted price, the 512 required synchronous commits alone cost 4,325,376 ticks, exceeding the original 2,945,414-tick allowance. That bound depends on the fleet, the commit contract and the tariff. [Cost floor and assumptions](../experiments/distinction_008d/THEOREM.md) · [Full invoices](../experiments/distinction_008d/evidence/matrix.json)
+
+## When does a reused certificate stop authorizing work?
 
 DISTINCTION-008C checked a signed economic certificate before dispatch and again before publishing a result. All 256 authorized deployments reproduced their 24,576 task results. Across 36 event orderings, effective revocation, expiry or a tracked runtime change prevented the next protected decision. A real worker completed 96 private tasks just as its grant was revoked; none was published. [Fault and recovery results](../experiments/distinction_008c/README.md) · [Conditional proof](../experiments/distinction_008c/THEOREM.md)
 

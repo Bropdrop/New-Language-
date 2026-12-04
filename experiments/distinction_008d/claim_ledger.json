@@ -1,0 +1,72 @@
+{
+  "milestone": "DISTINCTION-008D",
+  "starting_main": "5373f203f5b6881fb7afb4e8c92f15df6211c8c1",
+  "prior_scientific_files_preserved": true,
+  "unchanged_prior_files": 699,
+  "modified_navigation_files": [
+    ".github/README.md",
+    "RESEARCH.md"
+  ],
+  "question": "Cheapest eligible architecture among sixteen combinations, under the original two-commit contract and posted operation tariff.",
+  "evidence": {
+    "protocol_commit": "5b7d9a673d0460f69649da2ef7be08e7a800df1b",
+    "design_commit": "e950a5502ed44cc710260a82de93bd86654dabf6",
+    "fleet": "256 sequential 008B deployment contracts, two generations",
+    "eligible": 16,
+    "ineligible": 0,
+    "worker_releases": 24576,
+    "worker_observations": 146910,
+    "invalidations": 576,
+    "process_death_boundaries": 64,
+    "two_writer_races": 32,
+    "winner": "1111",
+    "mode_order": [
+      "event_driven_measurement",
+      "reusable_attestation",
+      "compact_receipt",
+      "shared_journal"
+    ]
+  },
+  "economics": {
+    "units": "008C operation, retention, transport and code tariffs in ticks, installed base platform",
+    "original_security": 105178789,
+    "lowest_security": 41734720,
+    "protected_total": 109043541,
+    "security_savings_over_008c": 63444069,
+    "excess_over_price_only": 38789306,
+    "security_ceiling_to_tie": 2945414,
+    "cold_owner_security": 42783296,
+    "matched_savings": {
+      "attestation": 1720488,
+      "journal": 1048576,
+      "measurement": 105168176,
+      "receipt": 4291840
+    }
+  },
+  "lower_bound": {
+    "kind": "written conditional proof",
+    "separate_synchronous_commits": 512,
+    "charge_per_commit": 8448,
+    "journal_floor": 4325376,
+    "receipt_sign_and_verify_floor": 4194304,
+    "combined_floor": 8519680
+  },
+  "security_assumptions": [
+    "Trusted authority, logical clock, Linux kernel, loader and key custody",
+    "Durable journal without rollback; effective administrative changes serialize with both effects",
+    "Live runtime changes affecting in-flight work are fenced; qualified acceleration uses local tmpfs read leases",
+    "Independent non-overlapping tenant keys; all marginal operations charged. Shared reservation assumes a second occupied fleet."
+  ],
+  "negative_results": [
+    "No eligible architecture beat price-only.",
+    "The joint floor is conditional on the tariff and sequential protected interface. Global optimality outside the tested menu is open."
+  ],
+  "independent_method": "Independent reconstruction of public messages, archive signatures and all invoices, OpenSSL check of physical primary fleet, regenerated releases and fresh-key replay. Written semantics proof, no proof assistant.",
+  "outside_scope": [
+    "Production latency or general speed advantage",
+    "WolfAlibi integration, independent interoperability or savings",
+    "Independent-family CEI transfer"
+  ],
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
