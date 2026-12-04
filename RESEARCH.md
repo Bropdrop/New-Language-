@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment uses observed counterexamples to justify repairs to a failed language and independently checks the resource claims without compiling an exhaustive grammar index. [010D results](experiments/distinction_010d/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks which computational resource can solve an anonymous task and whether retaining its answers directly is cheaper. [011A results](experiments/distinction_011a/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -85,6 +85,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 [010C · Diagnose and justify computational resources](experiments/distinction_010c/README.md) certified the cheapest resource classes in the specified ordering on 16 fresh assignments. Observational witnesses and affine dependencies separately justified eight measurement additions and eight nonlinear calls. Two out-of-class proposals were refuted. Complete raw memory tied the learner on transfer at lower cost. [Proof and exhaustive stopping audit](experiments/distinction_010c/THEOREM.md) · [Frozen records](experiments/distinction_010c/evidence/submissions.json)
 
 [010D · Repair a failed language with checkable evidence](experiments/distinction_010d/README.md) repaired both 010C controls and all twelve fresh out-of-language assignments. All 44 short sessions declined release. The full-table audit covered the 32,768 admissible tables and 32,768 refusals. Proof carrying reduced the cold cost of explanatory release against enumeration, while raw prediction and catalogue synthesis remained cheaper. [Proof](experiments/distinction_010d/THEOREM.md) · [Invoices](experiments/distinction_010d/evidence/costs.json)
+
+[011A · Select among heterogeneous mechanisms](experiments/distinction_011a/README.md) tested chronological state, graph connectivity, scheduling and inherited counts on the same input interface. The worker repaired 10/16 fresh tasks, kept count alone on two, and proved all available executable programs failed on four. Raw memory served all tasks at lower total cost. Independent-family evaluation remains **NOT_RUN**. [Reproduction](experiments/distinction_011a/README.md#reproduction) · [Custody](experiments/distinction_011a/CUSTODY.md)
 
 ## Replays and proposed work
 
