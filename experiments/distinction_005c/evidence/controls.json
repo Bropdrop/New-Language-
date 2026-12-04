@@ -1,0 +1,15 @@
+{
+  "withheld_identity_solution": "unresolved_search",
+  "zero_work_budget": "coverage_exhausted",
+  "omitted_operator": "omitted operator",
+  "forged_coverage_set": "false direction certificate",
+  "forged_base_impossibility": "false direction certificate",
+  "wrong_contrast_projection": "wrong projection",
+  "impossibility_with_exact_fit": "success contradicts impossibility",
+  "fabricated_observation": "false observation",
+  "free_operator_declaration": "expression exceeds cap",
+  "operator_in_raised_base": "base operator declaration",
+  "alias_and_ineffective_call": "both withheld",
+  "unproved_advantage": "registration withheld",
+  "wrong_world_repair": "refuted by polynomial"
+}

@@ -1,0 +1,2797 @@
+{
+  "reports": [
+    {
+      "table": 2594806426,
+      "stratum": "structured",
+      "witness": {
+        "states": [
+          "000001001010111",
+          "000001011100101"
+        ],
+        "populations": [
+          7,
+          5
+        ],
+        "key": [
+          15,
+          6,
+          8,
+          6,
+          8,
+          8,
+          8,
+          8,
+          8,
+          1,
+          4,
+          0,
+          1,
+          0
+        ]
+      },
+      "base_excluded": false,
+      "extended_excluded": false,
+      "selected": "base256",
+      "roles": {
+        "base40": null,
+        "extended40": "10100101010100010010010000100100001",
+        "base256": "0001000001110010010000010000010100010000010000110000010000100000100101010001100100100001001010010001000101101000110011000000001000011011010011100000100000111100111000100000001101000100000010001000001",
+        "reference": "0001000001110010010000010000010100010000010000110000010000100000100101010001100100100001001010010001000101101000110011000000001000011011010011100000100000111100111000100000001101000100000010001000001"
+      },
+      "expressions": {
+        "10100101010100010010010000100100001": {
+          "status": "submitted",
+          "bits": 35,
+          "execution_at_15": {
+            "shifts": 4,
+            "xors": 2,
+            "lut_calls": 2,
+            "cell_shift_reads": 60,
+            "cell_xors": 30,
+            "cell_table_lookups": 30,
+            "folded_cells": 15,
+            "inherited_reads": 0,
+            "scalar_products": 1,
+            "scalar_accumulations": 1,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000001001010111",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              -2
+            ],
+            [
+              5,
+              -4
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              9,
+              -1
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              15,
+              -2
+            ],
+            [
+              17,
+              -2
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              21,
+              4
+            ],
+            [
+              23,
+              -4
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              27,
+              -2
+            ],
+            [
+              29,
+              -4
+            ],
+            [
+              31,
+              4
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              -2
+            ],
+            [
+              5,
+              -4
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              9,
+              -1
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              15,
+              -2
+            ],
+            [
+              17,
+              -2
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              21,
+              4
+            ],
+            [
+              23,
+              -4
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              27,
+              -2
+            ],
+            [
+              29,
+              -4
+            ],
+            [
+              31,
+              4
+            ]
+          ],
+          "feature_values": [
+            7,
+            5
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "binary_witness": {
+              "a": 1,
+              "b": 2,
+              "f_a": 1,
+              "f_b": 0,
+              "f_xor": 0
+            },
+            "registered_new": true,
+            "effective_witnesses": {
+              "SASXSASX": {
+                "a": 2,
+                "b": 4,
+                "f_a": 0,
+                "f_b": 1,
+                "f_xor": 0
+              }
+            },
+            "effective_nonbase": true
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        },
+        "0001000001110010010000010000010100010000010000110000010000100000100101010001100100100001001010010001000101101000110011000000001000011011010011100000100000111100111000100000001101000100000010001000001": {
+          "status": "submitted",
+          "bits": 199,
+          "execution_at_15": {
+            "shifts": 12,
+            "xors": 7,
+            "lut_calls": 0,
+            "cell_shift_reads": 180,
+            "cell_xors": 105,
+            "cell_table_lookups": 0,
+            "folded_cells": 45,
+            "inherited_reads": 10,
+            "scalar_products": 13,
+            "scalar_accumulations": 13,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000001001010111",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              1,
+              12
+            ],
+            [
+              3,
+              -8
+            ],
+            [
+              5,
+              -16
+            ],
+            [
+              7,
+              16
+            ],
+            [
+              9,
+              -4
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              15,
+              -8
+            ],
+            [
+              17,
+              -8
+            ],
+            [
+              19,
+              8
+            ],
+            [
+              21,
+              16
+            ],
+            [
+              23,
+              -16
+            ],
+            [
+              25,
+              8
+            ],
+            [
+              27,
+              -8
+            ],
+            [
+              29,
+              -16
+            ],
+            [
+              31,
+              16
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              1,
+              12
+            ],
+            [
+              3,
+              -8
+            ],
+            [
+              5,
+              -16
+            ],
+            [
+              7,
+              16
+            ],
+            [
+              9,
+              -4
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              15,
+              -8
+            ],
+            [
+              17,
+              -8
+            ],
+            [
+              19,
+              8
+            ],
+            [
+              21,
+              16
+            ],
+            [
+              23,
+              -16
+            ],
+            [
+              25,
+              8
+            ],
+            [
+              27,
+              -8
+            ],
+            [
+              29,
+              -16
+            ],
+            [
+              31,
+              16
+            ]
+          ],
+          "feature_values": [
+            8,
+            0
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": null,
+            "binary_witness": null,
+            "registered_new": false,
+            "effective_witnesses": {
+              "SSXSSX": null,
+              "SXSSSX": null,
+              "SXSXSSX": null
+            },
+            "effective_nonbase": false
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        }
+      },
+      "outcomes": {
+        "base40": "unresolved_search",
+        "extended40": "certified_repair",
+        "base256": "certified_repair",
+        "reference": "certified_repair"
+      }
+    },
+    {
+      "table": 1145127236,
+      "stratum": "structured",
+      "witness": {
+        "states": [
+          "000001001010111",
+          "000001011100101"
+        ],
+        "populations": [
+          4,
+          5
+        ],
+        "key": [
+          15,
+          6,
+          8,
+          6,
+          8,
+          8,
+          8,
+          8,
+          8,
+          1,
+          4,
+          0,
+          1,
+          0
+        ]
+      },
+      "base_excluded": false,
+      "extended_excluded": false,
+      "selected": "base256",
+      "roles": {
+        "base40": null,
+        "extended40": "10100101010100010010001001000010010",
+        "base256": "000100000101100011000101010001001010001100010010101001001001000010010100000100110011100010000000010001000111100111000100000001101000100000010000010001",
+        "reference": "000100000101100011000101010001001010001100010010101001001001000010010100000100110011100010000000010001000111100111000100000001101000100000010000010001"
+      },
+      "expressions": {
+        "10100101010100010010001001000010010": {
+          "status": "submitted",
+          "bits": 35,
+          "execution_at_15": {
+            "shifts": 4,
+            "xors": 2,
+            "lut_calls": 2,
+            "cell_shift_reads": 60,
+            "cell_xors": 30,
+            "cell_table_lookups": 30,
+            "folded_cells": 15,
+            "inherited_reads": 0,
+            "scalar_products": 1,
+            "scalar_accumulations": 1,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000001001010111",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              -4
+            ],
+            [
+              5,
+              -3
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              9,
+              -3
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              15,
+              -6
+            ],
+            [
+              17,
+              -1
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              -2
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              27,
+              -4
+            ],
+            [
+              29,
+              -2
+            ],
+            [
+              31,
+              4
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              -4
+            ],
+            [
+              5,
+              -3
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              9,
+              -3
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              15,
+              -6
+            ],
+            [
+              17,
+              -1
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              -2
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              27,
+              -4
+            ],
+            [
+              29,
+              -2
+            ],
+            [
+              31,
+              4
+            ]
+          ],
+          "feature_values": [
+            4,
+            5
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "binary_witness": {
+              "a": 1,
+              "b": 2,
+              "f_a": 1,
+              "f_b": 0,
+              "f_xor": 0
+            },
+            "registered_new": true,
+            "effective_witnesses": {
+              "SXSASXSA": {
+                "a": 1,
+                "b": 2,
+                "f_a": 0,
+                "f_b": 1,
+                "f_xor": 0
+              }
+            },
+            "effective_nonbase": true
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        },
+        "000100000101100011000101010001001010001100010010101001001001000010010100000100110011100010000000010001000111100111000100000001101000100000010000010001": {
+          "status": "submitted",
+          "bits": 150,
+          "execution_at_15": {
+            "shifts": 12,
+            "xors": 8,
+            "lut_calls": 0,
+            "cell_shift_reads": 180,
+            "cell_xors": 120,
+            "cell_table_lookups": 0,
+            "folded_cells": 45,
+            "inherited_reads": 7,
+            "scalar_products": 10,
+            "scalar_accumulations": 10,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000001001010111",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              1,
+              12
+            ],
+            [
+              3,
+              -16
+            ],
+            [
+              5,
+              -12
+            ],
+            [
+              7,
+              16
+            ],
+            [
+              9,
+              -12
+            ],
+            [
+              11,
+              16
+            ],
+            [
+              13,
+              20
+            ],
+            [
+              15,
+              -24
+            ],
+            [
+              17,
+              -4
+            ],
+            [
+              19,
+              8
+            ],
+            [
+              21,
+              4
+            ],
+            [
+              23,
+              -8
+            ],
+            [
+              25,
+              8
+            ],
+            [
+              27,
+              -16
+            ],
+            [
+              29,
+              -8
+            ],
+            [
+              31,
+              16
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              1,
+              12
+            ],
+            [
+              3,
+              -16
+            ],
+            [
+              5,
+              -12
+            ],
+            [
+              7,
+              16
+            ],
+            [
+              9,
+              -12
+            ],
+            [
+              11,
+              16
+            ],
+            [
+              13,
+              20
+            ],
+            [
+              15,
+              -24
+            ],
+            [
+              17,
+              -4
+            ],
+            [
+              19,
+              8
+            ],
+            [
+              21,
+              4
+            ],
+            [
+              23,
+              -8
+            ],
+            [
+              25,
+              8
+            ],
+            [
+              27,
+              -16
+            ],
+            [
+              29,
+              -8
+            ],
+            [
+              31,
+              16
+            ]
+          ],
+          "feature_values": [
+            -12,
+            -8
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": null,
+            "binary_witness": null,
+            "registered_new": false,
+            "effective_witnesses": {
+              "SSXSXSX": null,
+              "SXSSSX": null,
+              "SXSSXSX": null
+            },
+            "effective_nonbase": false
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        }
+      },
+      "outcomes": {
+        "base40": "unresolved_search",
+        "extended40": "certified_repair",
+        "base256": "certified_repair",
+        "reference": "certified_repair"
+      }
+    },
+    {
+      "table": 1768527465,
+      "stratum": "structured",
+      "witness": {
+        "states": [
+          "000000000010011",
+          "000000000011001"
+        ],
+        "populations": [
+          10,
+          12
+        ],
+        "key": [
+          15,
+          3,
+          4,
+          6,
+          4,
+          4,
+          6,
+          6,
+          6,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "base_excluded": false,
+      "extended_excluded": false,
+      "selected": "base256",
+      "roles": {
+        "base40": null,
+        "extended40": "11101101010100010010010000100010001",
+        "base256": "001000010110001000000100111000100000100000100000100001101010010001010010101001001001010010010101001000010000000010001000110100111000100000001",
+        "reference": "001000010110001000000100111000100000100000100000100001101010010001010010101001001001010010010101001000010000000010001000110100111000100000001"
+      },
+      "expressions": {
+        "11101101010100010010010000100010001": {
+          "status": "submitted",
+          "bits": 35,
+          "execution_at_15": {
+            "shifts": 4,
+            "xors": 3,
+            "lut_calls": 1,
+            "cell_shift_reads": 60,
+            "cell_xors": 45,
+            "cell_table_lookups": 15,
+            "folded_cells": 15,
+            "inherited_reads": 0,
+            "scalar_products": 1,
+            "scalar_accumulations": 1,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000000000010011",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -4
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              7,
+              -10
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              11,
+              -4
+            ],
+            [
+              13,
+              -6
+            ],
+            [
+              15,
+              12
+            ],
+            [
+              25,
+              -2
+            ],
+            [
+              27,
+              4
+            ],
+            [
+              29,
+              4
+            ],
+            [
+              31,
+              -8
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -4
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              7,
+              -10
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              11,
+              -4
+            ],
+            [
+              13,
+              -6
+            ],
+            [
+              15,
+              12
+            ],
+            [
+              25,
+              -2
+            ],
+            [
+              27,
+              4
+            ],
+            [
+              29,
+              4
+            ],
+            [
+              31,
+              -8
+            ]
+          ],
+          "feature_values": [
+            10,
+            12
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "binary_witness": {
+              "zero_input_output": 1
+            },
+            "registered_new": true,
+            "effective_witnesses": {
+              "SASXSXSX": {
+                "zero_input_output": 1
+              }
+            },
+            "effective_nonbase": true
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        },
+        "001000010110001000000100111000100000100000100000100001101010010001010010101001001001010010010101001000010000000010001000110100111000100000001": {
+          "status": "submitted",
+          "bits": 141,
+          "execution_at_15": {
+            "shifts": 8,
+            "xors": 5,
+            "lut_calls": 0,
+            "cell_shift_reads": 120,
+            "cell_xors": 75,
+            "cell_table_lookups": 0,
+            "folded_cells": 30,
+            "inherited_reads": 8,
+            "scalar_products": 10,
+            "scalar_accumulations": 10,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000000000010011",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              -8
+            ],
+            [
+              3,
+              14
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              7,
+              -20
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              11,
+              -8
+            ],
+            [
+              13,
+              -12
+            ],
+            [
+              15,
+              24
+            ],
+            [
+              25,
+              -4
+            ],
+            [
+              27,
+              8
+            ],
+            [
+              29,
+              8
+            ],
+            [
+              31,
+              -16
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              -8
+            ],
+            [
+              3,
+              14
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              7,
+              -20
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              11,
+              -8
+            ],
+            [
+              13,
+              -12
+            ],
+            [
+              15,
+              24
+            ],
+            [
+              25,
+              -4
+            ],
+            [
+              27,
+              8
+            ],
+            [
+              29,
+              8
+            ],
+            [
+              31,
+              -16
+            ]
+          ],
+          "feature_values": [
+            15,
+            19
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": null,
+            "binary_witness": null,
+            "registered_new": false,
+            "effective_witnesses": {
+              "SSXSXSX": null,
+              "SXSSSX": null
+            },
+            "effective_nonbase": false
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        }
+      },
+      "outcomes": {
+        "base40": "unresolved_search",
+        "extended40": "certified_repair",
+        "base256": "certified_repair",
+        "reference": "certified_repair"
+      }
+    },
+    {
+      "table": 3615325565,
+      "stratum": "structured",
+      "witness": {
+        "states": [
+          "000000000010011",
+          "000000000011001"
+        ],
+        "populations": [
+          14,
+          13
+        ],
+        "key": [
+          15,
+          3,
+          4,
+          6,
+          4,
+          4,
+          6,
+          6,
+          6,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "base_excluded": false,
+      "extended_excluded": false,
+      "selected": "base256",
+      "roles": {
+        "base40": null,
+        "extended40": "11110101010100010010010000100010010",
+        "base256": "00010000011100000100000001001010001000001010001000000100000110000110010000010010101000011000100100001001010010001000101101000110011000000001100011011101000010000000010001000111100111000100000001",
+        "reference": "00010000011100000100000001001010001000001010001000000100000110000110010000010010101000011000100100001001010010001000101101000110011000000001100011011101000010000000010001000111100111000100000001"
+      },
+      "expressions": {
+        "11110101010100010010010000100010010": {
+          "status": "submitted",
+          "bits": 35,
+          "execution_at_15": {
+            "shifts": 4,
+            "xors": 2,
+            "lut_calls": 2,
+            "cell_shift_reads": 60,
+            "cell_xors": 30,
+            "cell_table_lookups": 30,
+            "folded_cells": 15,
+            "inherited_reads": 0,
+            "scalar_products": 1,
+            "scalar_accumulations": 1,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000000000010011",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              7,
+              -2
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              27,
+              -2
+            ],
+            [
+              29,
+              -2
+            ],
+            [
+              31,
+              4
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              7,
+              -2
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              27,
+              -2
+            ],
+            [
+              29,
+              -2
+            ],
+            [
+              31,
+              4
+            ]
+          ],
+          "feature_values": [
+            14,
+            13
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "binary_witness": {
+              "zero_input_output": 1
+            },
+            "registered_new": true,
+            "effective_witnesses": {
+              "SASXSXSA": {
+                "zero_input_output": 1
+              }
+            },
+            "effective_nonbase": true
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        },
+        "00010000011100000100000001001010001000001010001000000100000110000110010000010010101000011000100100001001010010001000101101000110011000000001100011011101000010000000010001000111100111000100000001": {
+          "status": "submitted",
+          "bits": 194,
+          "execution_at_15": {
+            "shifts": 8,
+            "xors": 5,
+            "lut_calls": 0,
+            "cell_shift_reads": 120,
+            "cell_xors": 75,
+            "cell_table_lookups": 0,
+            "folded_cells": 30,
+            "inherited_reads": 11,
+            "scalar_products": 13,
+            "scalar_accumulations": 13,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000000000010011",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              -4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              7,
+              -8
+            ],
+            [
+              25,
+              4
+            ],
+            [
+              27,
+              -8
+            ],
+            [
+              29,
+              -8
+            ],
+            [
+              31,
+              16
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              -4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              7,
+              -8
+            ],
+            [
+              25,
+              4
+            ],
+            [
+              27,
+              -8
+            ],
+            [
+              29,
+              -8
+            ],
+            [
+              31,
+              16
+            ]
+          ],
+          "feature_values": [
+            -15,
+            -19
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": null,
+            "binary_witness": null,
+            "registered_new": false,
+            "effective_witnesses": {
+              "SSXSXSX": null,
+              "SXSSSX": null
+            },
+            "effective_nonbase": false
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        }
+      },
+      "outcomes": {
+        "base40": "unresolved_search",
+        "extended40": "certified_repair",
+        "base256": "certified_repair",
+        "reference": "certified_repair"
+      }
+    },
+    {
+      "table": 4145833583,
+      "stratum": "uniform",
+      "witness": {
+        "states": [
+          "000000000010011",
+          "000000000011001"
+        ],
+        "populations": [
+          11,
+          12
+        ],
+        "key": [
+          15,
+          3,
+          4,
+          6,
+          4,
+          4,
+          6,
+          6,
+          6,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "base_excluded": false,
+      "extended_excluded": false,
+      "selected": "base256",
+      "roles": {
+        "base40": null,
+        "extended40": null,
+        "base256": "00001000000010000000001000000001000010000000100000010000001000000110000110000010000100010010001010100010001001010010010100100001010010110100010001100000000100001101100110011100000001000111100010000000010001000110100111000100000001111000100000010001000001",
+        "reference": "00001000000010000000001000000001000010000000100000010000001000000110000110000010000100010010001010100010001001010010010100100001010010110100010001100000000100001101100110011100000001000111100010000000010001000110100111000100000001111000100000010001000001"
+      },
+      "expressions": {
+        "00001000000010000000001000000001000010000000100000010000001000000110000110000010000100010010001010100010001001010010010100100001010010110100010001100000000100001101100110011100000001000111100010000000010001000110100111000100000001111000100000010001000001": {
+          "status": "submitted",
+          "bits": 254,
+          "execution_at_15": {
+            "shifts": 16,
+            "xors": 10,
+            "lut_calls": 0,
+            "cell_shift_reads": 240,
+            "cell_xors": 150,
+            "cell_table_lookups": 0,
+            "folded_cells": 60,
+            "inherited_reads": 11,
+            "scalar_products": 15,
+            "scalar_accumulations": 15,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000000000010011",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              -24
+            ],
+            [
+              3,
+              32
+            ],
+            [
+              5,
+              32
+            ],
+            [
+              7,
+              -40
+            ],
+            [
+              9,
+              16
+            ],
+            [
+              11,
+              -40
+            ],
+            [
+              13,
+              -24
+            ],
+            [
+              15,
+              40
+            ],
+            [
+              21,
+              -16
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              25,
+              -8
+            ],
+            [
+              27,
+              8
+            ],
+            [
+              29,
+              16
+            ],
+            [
+              31,
+              -16
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              -24
+            ],
+            [
+              3,
+              32
+            ],
+            [
+              5,
+              32
+            ],
+            [
+              7,
+              -40
+            ],
+            [
+              9,
+              16
+            ],
+            [
+              11,
+              -40
+            ],
+            [
+              13,
+              -24
+            ],
+            [
+              15,
+              40
+            ],
+            [
+              21,
+              -16
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              25,
+              -8
+            ],
+            [
+              27,
+              8
+            ],
+            [
+              29,
+              16
+            ],
+            [
+              31,
+              -16
+            ]
+          ],
+          "feature_values": [
+            4,
+            12
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": null,
+            "binary_witness": null,
+            "registered_new": false,
+            "effective_witnesses": {
+              "SSSXSX": null,
+              "SSXSXSX": null,
+              "SXSSSX": null,
+              "SXSXSSX": null
+            },
+            "effective_nonbase": false
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        }
+      },
+      "outcomes": {
+        "base40": "unresolved_search",
+        "extended40": "unresolved_search",
+        "base256": "certified_repair",
+        "reference": "certified_repair"
+      }
+    },
+    {
+      "table": 3601038565,
+      "stratum": "uniform",
+      "witness": {
+        "states": [
+          "000001001010111",
+          "000001011100101"
+        ],
+        "populations": [
+          7,
+          8
+        ],
+        "key": [
+          15,
+          6,
+          8,
+          6,
+          8,
+          8,
+          8,
+          8,
+          8,
+          1,
+          4,
+          0,
+          1,
+          0
+        ]
+      },
+      "base_excluded": false,
+      "extended_excluded": false,
+      "selected": "unresolved",
+      "roles": {
+        "base40": null,
+        "extended40": null,
+        "base256": null,
+        "reference": "000001000000001001000000010000000001000001000100001000000011011000100000000101110001100000110001000000011000101010000001010100100100000110010100100001010010110100000110100110000000000100100011011010011100000001000111100111000001000001110001000000100000000100010001110011000111000100000001101000100000010000010001111000100000010001000001"
+      },
+      "expressions": {
+        "000001000000001001000000010000000001000001000100001000000011011000100000000101110001100000110001000000011000101010000001010100100100000110010100100001010010110100000110100110000000000100100011011010011100000001000111100111000001000001110001000000100000000100010001110011000111000100000001101000100000010000010001111000100000010001000001": {
+          "status": "submitted",
+          "bits": 336,
+          "execution_at_15": {
+            "shifts": 24,
+            "xors": 15,
+            "lut_calls": 0,
+            "cell_shift_reads": 360,
+            "cell_xors": 225,
+            "cell_table_lookups": 0,
+            "folded_cells": 90,
+            "inherited_reads": 11,
+            "scalar_products": 17,
+            "scalar_accumulations": 17,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000001001010111",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              0,
+              16
+            ],
+            [
+              1,
+              -48
+            ],
+            [
+              3,
+              48
+            ],
+            [
+              5,
+              48
+            ],
+            [
+              7,
+              -48
+            ],
+            [
+              13,
+              -16
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              21,
+              -16
+            ],
+            [
+              23,
+              16
+            ],
+            [
+              27,
+              -32
+            ],
+            [
+              29,
+              -16
+            ],
+            [
+              31,
+              48
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              0,
+              16
+            ],
+            [
+              1,
+              -48
+            ],
+            [
+              3,
+              48
+            ],
+            [
+              5,
+              48
+            ],
+            [
+              7,
+              -48
+            ],
+            [
+              13,
+              -16
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              21,
+              -16
+            ],
+            [
+              23,
+              16
+            ],
+            [
+              27,
+              -32
+            ],
+            [
+              29,
+              -16
+            ],
+            [
+              31,
+              48
+            ]
+          ],
+          "feature_values": [
+            -130,
+            -114
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": null,
+            "binary_witness": null,
+            "registered_new": false,
+            "effective_witnesses": {
+              "SSSXSX": null,
+              "SSXSSX": null,
+              "SSXSXSX": null,
+              "SXSSSX": null,
+              "SXSSXSX": null,
+              "SXSXSSX": null
+            },
+            "effective_nonbase": false
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        }
+      },
+      "outcomes": {
+        "base40": "unresolved_search",
+        "extended40": "unresolved_search",
+        "base256": "unresolved_search",
+        "reference": "certified_repair"
+      }
+    },
+    {
+      "table": 4131576933,
+      "stratum": "uniform",
+      "witness": {
+        "states": [
+          "000001001010111",
+          "000001011100101"
+        ],
+        "populations": [
+          5,
+          7
+        ],
+        "key": [
+          15,
+          6,
+          8,
+          6,
+          8,
+          8,
+          8,
+          8,
+          8,
+          1,
+          4,
+          0,
+          1,
+          0
+        ]
+      },
+      "base_excluded": false,
+      "extended_excluded": false,
+      "selected": "unresolved",
+      "roles": {
+        "base40": null,
+        "extended40": null,
+        "base256": null,
+        "reference": "000001000000001000100000010000000001000010010000100000011010001000000010010001101001000100000010001010100001110010010100100101000000110010110100001110011000000001100011011101100111000000010001110110011100000100000111010000100000000100010001100110001000000100000100011100101000100000010001000001"
+      },
+      "expressions": {
+        "000001000000001000100000010000000001000010010000100000011010001000000010010001101001000100000010001010100001110010010100100101000000110010110100001110011000000001100011011101100111000000010001110110011100000100000111010000100000000100010001100110001000000100000100011100101000100000010001000001": {
+          "status": "submitted",
+          "bits": 294,
+          "execution_at_15": {
+            "shifts": 20,
+            "xors": 13,
+            "lut_calls": 0,
+            "cell_shift_reads": 300,
+            "cell_xors": 195,
+            "cell_table_lookups": 0,
+            "folded_cells": 75,
+            "inherited_reads": 11,
+            "scalar_products": 16,
+            "scalar_accumulations": 16,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000001001010111",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              0,
+              16
+            ],
+            [
+              1,
+              -64
+            ],
+            [
+              3,
+              64
+            ],
+            [
+              5,
+              64
+            ],
+            [
+              7,
+              -80
+            ],
+            [
+              9,
+              16
+            ],
+            [
+              13,
+              -48
+            ],
+            [
+              15,
+              48
+            ],
+            [
+              17,
+              32
+            ],
+            [
+              19,
+              -16
+            ],
+            [
+              21,
+              -48
+            ],
+            [
+              23,
+              32
+            ],
+            [
+              25,
+              -16
+            ],
+            [
+              27,
+              -16
+            ],
+            [
+              29,
+              48
+            ],
+            [
+              31,
+              -16
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              0,
+              16
+            ],
+            [
+              1,
+              -64
+            ],
+            [
+              3,
+              64
+            ],
+            [
+              5,
+              64
+            ],
+            [
+              7,
+              -80
+            ],
+            [
+              9,
+              16
+            ],
+            [
+              13,
+              -48
+            ],
+            [
+              15,
+              48
+            ],
+            [
+              17,
+              32
+            ],
+            [
+              19,
+              -16
+            ],
+            [
+              21,
+              -48
+            ],
+            [
+              23,
+              32
+            ],
+            [
+              25,
+              -16
+            ],
+            [
+              27,
+              -16
+            ],
+            [
+              29,
+              48
+            ],
+            [
+              31,
+              -16
+            ]
+          ],
+          "feature_values": [
+            -86,
+            -54
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": null,
+            "binary_witness": null,
+            "registered_new": false,
+            "effective_witnesses": {
+              "SSSXSX": null,
+              "SSXSSX": null,
+              "SSXSXSX": null,
+              "SXSSXSX": null,
+              "SXSXSSX": null
+            },
+            "effective_nonbase": false
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        }
+      },
+      "outcomes": {
+        "base40": "unresolved_search",
+        "extended40": "unresolved_search",
+        "base256": "unresolved_search",
+        "reference": "certified_repair"
+      }
+    },
+    {
+      "table": 4084892326,
+      "stratum": "uniform",
+      "witness": {
+        "states": [
+          "000000000010011",
+          "000000000011001"
+        ],
+        "populations": [
+          2,
+          5
+        ],
+        "key": [
+          15,
+          3,
+          4,
+          6,
+          4,
+          4,
+          6,
+          6,
+          6,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "base_excluded": true,
+      "extended_excluded": true,
+      "selected": "unresolved",
+      "roles": {
+        "base40": null,
+        "extended40": null,
+        "base256": null,
+        "reference": "0000010000000010001000000010011000010100001001000100100010100011010010001000100100010100000110010010000100101001001001011010001100110000000011000110110100111000000010001110010100111000001000001100010000010000000010001000111010001110001000000011010001000000100000100011100101000100000010001000001"
+      },
+      "expressions": {
+        "0000010000000010001000000010011000010100001001000100100010100011010010001000100100010100000110010010000100101001001001011010001100110000000011000110110100111000000010001110010100111000001000001100010000010000000010001000111010001110001000000011010001000000100000100011100101000100000010001000001": {
+          "status": "submitted",
+          "bits": 295,
+          "execution_at_15": {
+            "shifts": 24,
+            "xors": 15,
+            "lut_calls": 0,
+            "cell_shift_reads": 360,
+            "cell_xors": 225,
+            "cell_table_lookups": 0,
+            "folded_cells": 90,
+            "inherited_reads": 10,
+            "scalar_products": 16,
+            "scalar_accumulations": 16,
+            "final_exact_divisions": 1
+          },
+          "meter_state": "000000000010011",
+          "all_length_exact": true,
+          "numerator_polynomial": [
+            [
+              1,
+              32
+            ],
+            [
+              3,
+              -32
+            ],
+            [
+              7,
+              32
+            ],
+            [
+              9,
+              -16
+            ],
+            [
+              11,
+              32
+            ],
+            [
+              13,
+              -16
+            ],
+            [
+              19,
+              32
+            ],
+            [
+              21,
+              -16
+            ],
+            [
+              23,
+              -48
+            ],
+            [
+              25,
+              -16
+            ],
+            [
+              27,
+              -16
+            ],
+            [
+              29,
+              32
+            ],
+            [
+              31,
+              16
+            ]
+          ],
+          "true_scaled_polynomial": [
+            [
+              1,
+              32
+            ],
+            [
+              3,
+              -32
+            ],
+            [
+              7,
+              32
+            ],
+            [
+              9,
+              -16
+            ],
+            [
+              11,
+              32
+            ],
+            [
+              13,
+              -16
+            ],
+            [
+              19,
+              32
+            ],
+            [
+              21,
+              -16
+            ],
+            [
+              23,
+              -48
+            ],
+            [
+              25,
+              -16
+            ],
+            [
+              27,
+              -16
+            ],
+            [
+              29,
+              32
+            ],
+            [
+              31,
+              16
+            ]
+          ],
+          "feature_values": [
+            -64,
+            -16
+          ],
+          "separates": true,
+          "provenance": {
+            "binary_table": null,
+            "binary_witness": null,
+            "registered_new": false,
+            "effective_witnesses": {
+              "SSSXSX": null,
+              "SSXSSX": null,
+              "SSXSXSX": null,
+              "SXSSSX": null,
+              "SXSSXSX": null,
+              "SXSXSSX": null
+            },
+            "effective_nonbase": false
+          },
+          "cases_by_length": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096,
+            8192,
+            16384,
+            32768,
+            65536
+          ],
+          "errors_by_length": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_error": null,
+          "exact": true
+        }
+      },
+      "outcomes": {
+        "base40": "certified_impossible",
+        "extended40": "certified_impossible",
+        "base256": "unresolved_search",
+        "reference": "certified_repair"
+      }
+    }
+  ],
+  "syntax_coverage": [
+    {
+      "table": null,
+      "paths": 1815,
+      "observable_fields": 121,
+      "directions": 29,
+      "digest": "b90029bc26d826118dd37efef18a540f88d31047cfd0220b0ba04ad5c1ff785c"
+    },
+    {
+      "table": 0,
+      "paths": 87231,
+      "observable_fields": 121,
+      "directions": 29,
+      "digest": "b90029bc26d826118dd37efef18a540f88d31047cfd0220b0ba04ad5c1ff785c"
+    },
+    {
+      "table": 1,
+      "paths": 87231,
+      "observable_fields": 3045,
+      "directions": 304,
+      "digest": "4c255eefcb8e26899d1230117f974318b227e2337ae430cbbb3f7f8a67c87cd3"
+    },
+    {
+      "table": 2,
+      "paths": 87231,
+      "observable_fields": 1765,
+      "directions": 312,
+      "digest": "90ab33eed9c9fb21370f4bfe165aaf9238105083d31fbfe40f7124ed598fc3db"
+    },
+    {
+      "table": 3,
+      "paths": 87231,
+      "observable_fields": 226,
+      "directions": 29,
+      "digest": "b90029bc26d826118dd37efef18a540f88d31047cfd0220b0ba04ad5c1ff785c"
+    },
+    {
+      "table": 4,
+      "paths": 87231,
+      "observable_fields": 1765,
+      "directions": 276,
+      "digest": "d6429ec666229f56b2d7c629753925a526f1f8d4ef535948379172510fc02513"
+    },
+    {
+      "table": 5,
+      "paths": 87231,
+      "observable_fields": 226,
+      "directions": 29,
+      "digest": "b90029bc26d826118dd37efef18a540f88d31047cfd0220b0ba04ad5c1ff785c"
+    },
+    {
+      "table": 6,
+      "paths": 87231,
+      "observable_fields": 121,
+      "directions": 29,
+      "digest": "b90029bc26d826118dd37efef18a540f88d31047cfd0220b0ba04ad5c1ff785c"
+    },
+    {
+      "table": 7,
+      "paths": 87231,
+      "observable_fields": 1870,
+      "directions": 261,
+      "digest": "537c53c72503b62dea6aea1af70ba070ed08fbb0cc597ca4524942f5cc09ab5d"
+    },
+    {
+      "table": 8,
+      "paths": 87231,
+      "observable_fields": 1765,
+      "directions": 257,
+      "digest": "2f4e634275c971962b085bc22e7a0833f408276820573c9344daabe44bc28a00"
+    },
+    {
+      "table": 9,
+      "paths": 87231,
+      "observable_fields": 242,
+      "directions": 29,
+      "digest": "b90029bc26d826118dd37efef18a540f88d31047cfd0220b0ba04ad5c1ff785c"
+    },
+    {
+      "table": 10,
+      "paths": 87231,
+      "observable_fields": 121,
+      "directions": 29,
+      "digest": "b90029bc26d826118dd37efef18a540f88d31047cfd0220b0ba04ad5c1ff785c"
+    },
+    {
+      "table": 11,
+      "paths": 87231,
+      "observable_fields": 1845,
+      "directions": 276,
+      "digest": "b443d4ff564515c7d197ab5853aada2bd2a72334a9d81a654cdb73d3568756d2"
+    },
+    {
+      "table": 12,
+      "paths": 87231,
+      "observable_fields": 121,
+      "directions": 29,
+      "digest": "b90029bc26d826118dd37efef18a540f88d31047cfd0220b0ba04ad5c1ff785c"
+    },
+    {
+      "table": 13,
+      "paths": 87231,
+      "observable_fields": 3020,
+      "directions": 312,
+      "digest": "717885c922826cee9dea5064279895e14e291720bd81c6627fb3333bd8abd0a4"
+    },
+    {
+      "table": 14,
+      "paths": 87231,
+      "observable_fields": 1765,
+      "directions": 305,
+      "digest": "7ae3a3ae0156f7334d5fce693e95e16ed205c34cf14fc74e89cb9973b28c6611"
+    },
+    {
+      "table": 15,
+      "paths": 87231,
+      "observable_fields": 201,
+      "directions": 29,
+      "digest": "b90029bc26d826118dd37efef18a540f88d31047cfd0220b0ba04ad5c1ff785c"
+    }
+  ],
+  "worlds": 8,
+  "queries": 7176,
+  "distinct_expressions_per_world_summed": 12,
+  "executable_cases": 1572840,
+  "reserved_cases": 1130472,
+  "exact": 12,
+  "forecast_sha256": "beea5a5cccd5c39086171bfe6f46f119ee6a12a7b5529938ad38a1c41d043055",
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
