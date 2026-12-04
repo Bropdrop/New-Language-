@@ -2,9 +2,19 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 22 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 23 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Should a learner pay to learn more?
+## Latest result · When can the learner rule out buying more information?
+
+DISTINCTION-008A bounded how much a site could save by choosing between two certified policies before seeing its workload. It ruled out the optional learner on **3,345 of 6,144 public contracts**. On 98 further contracts, even perfect information could save less than the posted monitoring fee. For one 96-task deployment the ceiling was 51,708 ticks against a 161,803-tick fee. [Proof and contract assumptions](../experiments/distinction_008a/THEOREM.md) · [Results](../experiments/distinction_008a/README.md)
+
+On six large development sites the proof agreed with the simple price-only rule and cost **88,560 extra ticks per tariff panel**. On seven of ten prespecified short or restricted sites it saved money at the high installation price. Every deployed release passed verification. Transfer to independently withheld families remains unmeasured. [Site-by-site invoices](../experiments/distinction_008a/evidence/report.json)
+
+```sh
+python -m experiments.distinction_008a.replay
+```
+
+## Should a learner pay to learn more?
 
 DISTINCTION-007E offered six sites a choice between the unchanged eager governor and the more expensive 007D learner. The controller used only audited historical costs, the posted installation price and the size of the upcoming deployment. At the original tariff **all six sites correctly declined**. Verifying and using the history still cost **970,818 ticks more than eager alone**. [Results and cost accounts](../experiments/distinction_007e/README.md)
 

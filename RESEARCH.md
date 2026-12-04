@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks whether verified past costs justify purchasing additional learning at all. [007E decisions and limits](experiments/distinction_007e/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks when the possible savings from better information can be bounded before buying it. [008A decisions and limits](experiments/distinction_008a/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -60,6 +60,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [007E · Decide whether to pay for additional learning](experiments/distinction_007e/README.md) compares a one-time admission decision with unchanged eager and always-active deployments. Six correct abstentions at the original price still cost 970,818 ticks more than eager. At a higher installation price the gate beat eager, but the label-free price rule and always activating were cheaper. [Frozen protocol](experiments/distinction_007e/PROTOCOL.md) · [Acquisition-inclusive invoices](experiments/distinction_007e/evidence/report.json)
 
+[008A · Put a price ceiling on further information](experiments/distinction_008a/README.md) proves when a choice between two existing certified backends cannot repay the cost of more evidence. It rejected a 161,803-tick information quote on 3,443 of 6,144 contracts. On all six primary sites the proof added cost over price-only. On seven of ten secondary sites it reduced fully charged cost at the high tariff. Independent-family transfer remains unmeasured. [Bounds](experiments/distinction_008a/THEOREM.md) · [Paired invoices](experiments/distinction_008a/evidence/report.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -97,6 +99,9 @@ python -m experiments.distinction_007d.replay
 
 # Rebuild verified cost receipts and check priced admissions and abstentions
 python -m experiments.distinction_007e.replay
+
+# Recompute ex ante value bounds and replay paired purchase decisions
+python -m experiments.distinction_008a.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)
