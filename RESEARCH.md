@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks when the possible savings from better information can be bounded before buying it. [008A decisions and limits](experiments/distinction_008a/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment measures when many deployments can profit from one verified, version-bound economic certificate. [008B fleet results and limits](experiments/distinction_008b/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -62,6 +62,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [008A · Put a price ceiling on further information](experiments/distinction_008a/README.md) proves when a choice between two existing certified backends cannot repay the cost of more evidence. It rejected a 161,803-tick information quote on 3,443 of 6,144 contracts. On all six primary sites the proof added cost over price-only. On seven of ten secondary sites it reduced fully charged cost at the high tariff. Independent-family transfer remains unmeasured. [Bounds](experiments/distinction_008a/THEOREM.md) · [Paired invoices](experiments/distinction_008a/evidence/report.json)
 
+[008B · Amortize proof-carrying deployment](experiments/distinction_008b/README.md) deployed eight version-bound certificates across 256 sites. Sharing saved 2,945,414 ticks against price-only. Regenerating the proof per site lost 2,795,763. The advantage depended on the mix of contracts, version lifetime and runtime trust. Both arms retained exact releases on the development family. [Cumulative costs](experiments/distinction_008b/costs.svg) · [Ledger](experiments/distinction_008b/claim_ledger.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -102,6 +104,9 @@ python -m experiments.distinction_007e.replay
 
 # Recompute ex ante value bounds and replay paired purchase decisions
 python -m experiments.distinction_008a.replay
+
+# Regenerate the versioned certificates and paired fleet invoices
+python -m experiments.distinction_008b.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)

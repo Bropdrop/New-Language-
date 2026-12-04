@@ -1,0 +1,49 @@
+{
+  "milestone": "DISTINCTION-008B",
+  "primary_comparator": "007E price-only, identical fresh tasks",
+  "fleet_size": 256,
+  "versions": 2,
+  "contracts_per_version": 4,
+  "physically_paired_releases": 49152,
+  "incorrect_releases": 0,
+  "issued_shared": 8,
+  "issued_uncached": 256,
+  "cache_hits": 248,
+  "client_checks": 256,
+  "retired_shared": 8,
+  "price_only_ticks": 70254235,
+  "shared_ticks": 67308821,
+  "uncached_ticks": 73049998,
+  "shared_minus_price_ticks": -2945414,
+  "uncached_minus_price_ticks": 2795763,
+  "first_cheaper": 26,
+  "cheaper_at_every_remaining_prefix_from": 30,
+  "gross_savings_ticks": 6336000,
+  "shared_lifecycle_ticks": 3390586,
+  "source_queries": 0,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0,
+  "independent_family_trials": 0,
+  "contract": "one terminal backend choice, frozen monotone broker, trusted current registry, immutable image",
+  "failures": [
+    "costlier than price-only at lifetimes 1 and 4",
+    "costlier if every site fully remeasures the image",
+    "zero gross gain at ordinary tariff",
+    "no independent-family evidence"
+  ],
+  "post_freeze_transport_sensitivity": {
+    "additional_sender_source_bytes": 418,
+    "fault_controls": {
+      "bad_reply_length": "price-only fallback, 96 exact releases",
+      "empty": "price-only fallback, 96 exact releases",
+      "foreign_same_width_reply": "price-only fallback, 96 exact releases",
+      "old_larger_version": "price-only fallback, 96 exact releases",
+      "truncated": "price-only fallback, 96 exact releases"
+    },
+    "framed_shared_minus_price": -1635620,
+    "framed_shared_total": 68618615,
+    "registration_and_sender_ticks": 1309794,
+    "scope": "post-freeze paired complete-delivery sensitivity and physical fault controls",
+    "unchanged_primary_deployments": 256
+  }
+}
