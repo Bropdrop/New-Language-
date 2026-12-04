@@ -1,6 +1,6 @@
-# VCE research guide
+# Verified Concept Evolution research guide
 
-The DISTINCTION series asks four questions. Can observations prove that a representation loses information? Can an investigator construct a measurement that repairs prediction? Under a fixed expression budget, can it prove which operators the repair requires? Can definitions learned on earlier tasks help solve later ones?
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest verified experiment tracks the cost of those decisions on changing workloads. [007C findings and limitations](experiments/distinction_007c/README.md) · [Verified 007C checkpoint](https://github.com/Bropdrop/VCE/commit/a9182f72d02f113d23767109212d874bd60e811c)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
