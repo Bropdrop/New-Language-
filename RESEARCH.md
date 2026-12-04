@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment constructs an order-sensitive state update from observed contradictions and tests whether retaining it helps solve unfamiliar word tasks. [009A results](experiments/distinction_009a/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment lets the investigator choose the size, initialization, movements and acceptance test of a memory layout. It checks the resulting programs on word languages and two public graph generators. [009B results](experiments/distinction_009b/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -74,6 +74,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [009A · Learn what to remember about a word](experiments/distinction_009a/README.md) began with symbol counts, a generic register and no catalogue of target operators. Eleven of twelve source tasks yielded an observed contradiction, a minimum-state executable repair and an all-word certificate. Reuse solved 28 of 48 related development tasks versus 5 on average with size-matched controls. A source-free distribution model also solved 28 and surpassed learned memory on newly drawn graphs. Charging source acquisition erased the description saving over empty memory. [Proof and exclusion scope](experiments/distinction_009a/THEOREM.md) · [Claim ledger](experiments/distinction_009a/claim_ledger.json)
 
+[009B · Choose the memory layout](experiments/distinction_009b/README.md) tested one investigator that constructed recursive relations and another that chose how many positions to track. The latter independently recovered two inward-moving coordinates on twelve known source assignments. The checker exhausted 104,085 programs and proved correctness of the accepted layouts on all finite graphs with the assigned walk semantics. Zero-label reuse solved 24/24 related graphs and 2/24 graphs with fresh matchings. The definition substrate was supplied. No independently withheld family was evaluated. [Proof](experiments/distinction_009b/THEOREM.md) · [Frozen custody packet](experiments/distinction_009b/CUSTODY.md)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -126,6 +128,9 @@ bash experiments/distinction_008e/reproduce.sh
 
 # Reconstruct source updates and verify every development reuse outcome
 python -m experiments.distinction_009a.replay
+
+# Check both memory-construction studies and their frozen transfer outcomes
+python -m experiments.distinction_009b.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)

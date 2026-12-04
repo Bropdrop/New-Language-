@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 28 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 29 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can an investigator construct a measurement that remembers order?
+## Latest result · Can an investigator choose how its memory works?
+
+DISTINCTION-009B gave a deterministic investigator word labels and a way to allocate and move between zero and two positions. On twelve assignments it learned to start at opposite ends, match specific letters while moving inward, and accept when the positions meet. Constant and single-letter controls selected zero and one position. An independent census checked all 104,085 layouts. No fixed finite one-pass tracker with symbol counts can recognize the twelve matching languages at all lengths. [Learned programs and exclusion proof](../experiments/distinction_009b/README.md)
+
+Without target labels, the frozen layouts solved **24/24** fresh graph tasks that preserved the matching, versus **2.5/24** on average for size-matched controls and **4/24** for the source-free distribution model. Redrawing the matching reduced the learner to **2/24**, tying the source-free model. Both graph generators were designed in this project. General transfer still needs independent custody and a precommitted trial. [Paired results](../experiments/distinction_009b/evidence/summary.json) · [Custody packet](../experiments/distinction_009b/CUSTODY.md)
+
+## Can an investigator construct a measurement that remembers order?
 
 In DISTINCTION-009A, the investigator received a language that counts letters and a way to define a state update. On 11 of 12 source tasks it observed words with the same counts and different labels, built the update from suffix observations, and produced a predictor independently certified on every finite word. For example, `01` and `10` both contain one of each letter, but their observed labels were 0 and 1. The twelfth source depended only on counts. [Executable example and proof](../experiments/distinction_009a/README.md)
 
