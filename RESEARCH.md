@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment lets the investigator choose the size, initialization, movements and acceptance test of a memory layout. It checks the resulting programs on word languages and two public graph generators. [009B results](experiments/distinction_009b/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest audit establishes when the word observations determine a graph prediction and gives an all-word counterexample when they cannot. [009C results](experiments/distinction_009c/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -76,6 +76,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [009B · Choose the memory layout](experiments/distinction_009b/README.md) tested one investigator that constructed recursive relations and another that chose how many positions to track. The latter independently recovered two inward-moving coordinates on twelve known source assignments. The checker exhausted 104,085 programs and proved correctness of the accepted layouts on all finite graphs with the assigned walk semantics. Zero-label reuse solved 24/24 related graphs and 2/24 graphs with fresh matchings. The definition substrate was supplied. No independently withheld family was evaluated. [Proof](experiments/distinction_009b/THEOREM.md) · [Frozen custody packet](experiments/distinction_009b/CUSTODY.md)
 
+[009C · Determine what word evidence identifies on graphs](experiments/distinction_009c/README.md) exhibited two admissible layouts with identical behaviour on every word and different predictions on a three-vertex graph. All 94 layouts fitting the example’s 341 observations yield four matrices. Three graph bits suffice in the worst case and are necessary on the identity branch. A separate audit recovered all 48 prior conditional matrices, including 22 failures on redrawn matchings. Independent custody remains outstanding. [Proof](experiments/distinction_009c/THEOREM.md) · [External numerical checks](experiments/distinction_009c/SCORING.md)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -131,6 +133,9 @@ python -m experiments.distinction_009a.replay
 
 # Check both memory-construction studies and their frozen transfer outcomes
 python -m experiments.distinction_009b.replay
+
+# Replay the word-to-graph ambiguity certificate and conditional score audit
+python -m experiments.distinction_009c.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)

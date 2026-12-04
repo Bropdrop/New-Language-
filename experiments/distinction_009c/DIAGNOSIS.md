@@ -1,0 +1,9 @@
+# Prospective source receipt · layout packet supplement 1
+
+The frozen 009B layout entry point returns a fit or exclusion. An auditor can recover count collisions in the disclosed words, but an auditor's reconstruction is not an investigator submission. Do not retroactively award that endpoint to any archived layout run.
+
+In this supplementary development replay, stage only diagnosis.py and the byte-verified 009B layout/learner.py. The investigator consumes the source observations, emits a source-hash-bound explicit count witness (or a finite no-witness disposition), then searches and emits the fitted body or its failure. Its installation decision uses only its own fit and observed contradiction. Flush the first record before beginning search. No target, truth program, evaluator feedback, or family metadata is an investigator input.
+
+Freeze these instructions and both files before executing this variant. Replay the 15 public 009B layout packets unchanged and the already exposed 0^k 1^k example. Use all 341 observations once per replay, record both events including the failed fit, and independently check the first pair, counts, labels, frozen first-fit body, and installation decision. These are 16 public software tests with known observations. They supply no new experimental or independent-family units. The graph reuse comparison stays exactly the prior scored comparison.
+
+For a future run, a custodian can bind the supplemental source manifest, original packet, complete comparator and audit sources into a new timestamped design before allocation. Publish the digest of the two actual source records before graphs are released for that block. Numeric replay alone cannot prove that this happened. Follow the original independent-custody, access, resource and release requirements.
