@@ -71,6 +71,12 @@ def prepare(folder):
                 target_observations=0,forward_learned_and_24_matched_work=dict(costs))
 
 
+def public_packets():
+    # Project only the frozen public inputs from previously published development records.
+    objects=[r["observations"] for r in old("layouts.json")[:12]]+[r["graph"] for r in old("layout-graphs.json")]
+    return {digest(encoded(obj)):encoded(obj) for obj in objects}
+
+
 def opened(folder):
     commitments=json.loads((folder/"freeze.json").read_bytes())
     require(all(digest((folder/n).read_bytes())==h for n,h in commitments.items()),"changed replay freeze")
@@ -102,7 +108,14 @@ def opened(folder):
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser()
-    cli.add_argument("phase",choices=["prepare","opened"])
+    cli.add_argument("phase",choices=["prepare","opened","export-public"])
     cli.add_argument("folder",type=Path)
     args=cli.parse_args()
-    print(json.dumps((prepare if args.phase=="prepare" else opened)(args.folder),indent=2))
+    if args.phase=="export-public":
+        args.folder.mkdir(parents=True,exist_ok=True)
+        for h,raw in public_packets().items():
+            target=args.folder/(h+".json")
+            require(not target.exists() or target.read_bytes()==raw,"public packet already exists with different bytes")
+            target.write_bytes(raw)
+    else:
+        print(json.dumps((prepare if args.phase=="prepare" else opened)(args.folder),indent=2))

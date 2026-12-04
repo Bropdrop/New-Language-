@@ -1,0 +1,45 @@
+{
+  "milestone": "DISTINCTION-009C",
+  "base": "8d83fd3f234344c9b6b270944e932eafa441b616",
+  "type": "development audit and identifiability theorem",
+  "supplied_example": {
+    "language": "0^k 1^k, k>=0",
+    "frozen_class_size": 104085,
+    "finite_compatible": 94,
+    "distinct_example_matrices": 4,
+    "word_checks": 21845,
+    "all_word_equivalent_pair": true,
+    "balanced_two_world_accuracy_ceiling": "1/2",
+    "pair_graph_queries_worst_case": 1,
+    "finite_support_graph_queries_worst_case": 3,
+    "graph_queries_bought": 0
+  },
+  "archived_development": {
+    "scored_cases": 48,
+    "new_cases": 0,
+    "conditionally_identified": 48,
+    "related_exact": 24,
+    "related_total": 24,
+    "fresh_exact": 2,
+    "fresh_total": 24,
+    "verified_control_and_learned_origins": 1248,
+    "paired_matrix_verdicts": 1296
+  },
+  "receipt_rehearsal": {
+    "frozen_at": "38250b6",
+    "public_packets": 16,
+    "emitted_witness": 14,
+    "witness_and_fit": 13,
+    "observed_witness_and_exclusion": 1,
+    "no_observed_witness_and_fit": 2
+  },
+  "independent_families": 0,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0,
+  "limitations": [
+    "Conditional agreement within a source class cannot establish its target interpretation.",
+    "Unrestricted invention of the representation mechanism remains unestablished.",
+    "No new family, independent transfer score, blinded investigator result or speed advantage.",
+    "Numerical custody tools cannot certify provenance, isolation, authentic release order or arbitrary evaluator semantics."
+  ]
+}

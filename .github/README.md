@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 29 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 30 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can an investigator choose how its memory works?
+## Latest result · How much can words tell us about graphs?
+
+DISTINCTION-009C found two legal memory layouts that agree on **every finite word** and give opposite answers for one pair of vertices on a three-vertex graph. The 341 source answers admit 94 layouts and four possible matrices. Three graph-bit observations are necessary and sufficient in the worst case for this example. [Proof and executable counterexample](../experiments/distinction_009c/README.md)
+
+Replaying the original 009B graphs gave a unique prediction under the assumption that the same program governed both tasks. That prediction was right on **24/24** graphs preserving the source matching and **2/24** after redrawing it. The audit adds a source-issued diagnosis record and numerical checks for external scoring. Independently withheld-family transfer remains untested. [Scope and custody](../experiments/distinction_009c/SCORING.md)
+
+## Can an investigator choose how its memory works?
 
 DISTINCTION-009B gave a deterministic investigator word labels and a way to allocate and move between zero and two positions. On twelve assignments it learned to start at opposite ends, match specific letters while moving inward, and accept when the positions meet. Constant and single-letter controls selected zero and one position. An independent census checked all 104,085 layouts. No fixed finite one-pass tracker with symbol counts can recognize the twelve matching languages at all lengths. [Learned programs and exclusion proof](../experiments/distinction_009b/README.md)
 

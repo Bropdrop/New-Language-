@@ -14,23 +14,32 @@ def target(w):
 
 
 def word_execution(program, word):
-    # Only the two published two-position bodies enter this all-word induction check.
     n=len(word)
-    seen={(0,n)}
-    pending=[(0,n)]
-    for x,y in pending:
-        if x==y:
+    anchors=(0,n)
+    root=tuple(anchors[i] for i in program["starts"])
+    seen={root}
+    pending=[root]
+    for config in pending:
+        refs=anchors+config
+        goal=program["goal"]
+        if goal=="true" or (type(goal) is list and refs[goal[0]]==refs[goal[1]]):
             return 1
-        if x<n and y>0 and word[x]=="0" and word[y-1]=="1":
-            dest=(x+1,y-1)
-            if dest not in seen:
-                seen.add(dest)
-                pending.append(dest)
-        if [5,2] in program["moves"] and x>0 and y<n and word[x-1]=="0" and word[y]=="1":
-            dest=(x-1,y+1)
-            if dest not in seen:
-                seen.add(dest)
-                pending.append(dest)
+        for move in program["moves"]:
+            dest=[]
+            for x,d in zip(config,move):
+                if d==0:
+                    dest.append(x)
+                elif d<=4 and x<n and int(word[x])==d-1:
+                    dest.append(x+1)
+                elif d>=5 and x>0 and int(word[x-1])==d-5:
+                    dest.append(x-1)
+                else:
+                    break
+            else:
+                q=tuple(dest)
+                if q not in seen:
+                    seen.add(q)
+                    pending.append(q)
     return 0
 
 
@@ -53,7 +62,7 @@ def brute(labels):
                             if learner.run(w,k,starts,gi,ids,work)!=z:
                                 break
                         else:
-                            fits.append(dict(arity=k,starts=list(starts),goal=goal,
+                            fits.append(dict(arity=k,starts=list(starts),goal=list(goal) if isinstance(goal,tuple) else goal,
                                              moves=[list(moves[j]) for j in ids]))
     return fits,dict(work)
 
