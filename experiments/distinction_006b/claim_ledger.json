@@ -1,0 +1,14 @@
+{
+  "milestone": "DISTINCTION-006B",
+  "claims": [
+    {"claim":"The decision before each task uses only previous labels and the dictionary fee.","evidence":"evidence/submissions.json","boundary":"cooperative offline process protocol"},
+    {"claim":"All 256 tree predictors were certified. The online policy cost 4716 bits, versus 4652 never installing, 4682 installing immediately and 4606 in per-stream hindsight.","scope":"8 fresh 32-task streams, 87 distinct local functions","evidence":"evidence/stream_score.json"},
+    {"claim":"Prefix regret is bounded by D+M-1 under nonnegative savings and one-time installation.","scope":"any prefix of any representable stream in the declared finite domain","evidence":"THEOREM.md"},
+    {"claim":"Word-trained macros fitted 3017 of 7680 four-input grid comparisons at three tokens; same-size source-free controls fitted 3101, restart zero.","scope":"eight libraries on one complete public stratum of 960 four-essential functions; developer-selected world family","evidence":"evidence/grid_score.json"},
+    {"claim":"Each accepted grid expression has an observed diagnostic witness and predicts exactly at every positive grid shape after one synchronous update.","evidence":"evidence/grid.json"},
+    {"claim":"Rebinding and calling prior fragments is compositional reuse. Native four-bit primitive encoding was smaller in total than the universal six-bit memory encoding.","evidence":"README.md"}
+  ],
+  "unmet_CEI_criterion":"External families held independently of vocabulary, search and evaluation design; qualified transfer advantage and isolation evidence.",
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

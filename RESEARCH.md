@@ -44,6 +44,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [006A · From word tasks to tree tasks](experiments/distinction_006a/README.md) follows the same investigator through two source-learning checkpoints before freezing its executable dictionary. On 64 hard related target tasks, restarting achieved 0 capped fits, the first checkpoint 19, the final checkpoint 30, and an argument-swapped control 29. Across all 128 target occurrences the final and swapped libraries tied at 78 capped fits. An independent audit tested every reassignment of the same eight libraries. The original matching scored above the counterfactual mean of 24.125 hard fits. This is evidence for reuse across two supplied recursive structures with a common local interface. The cost records distinguish shorter callable programs from increased underlying primitive work. [Primary protocol](experiments/distinction_006a/PROTOCOL.md) · [Counterfactual audit](experiments/distinction_006a/MEMORY_AUDIT.md) · [Claim ledger](experiments/distinction_006a/claim_ledger.json)
 
+[006B · Decide when to install learned memory](experiments/distinction_006b/README.md) froze the next action before disclosing each task's answers. Its cost exceeded both static strategies at 32 tasks per stream. In the accompanying four-input development family, learned macros adapted to 932 of 960 grid rules in at least one library. Source-free controls adapted to 950. All positive repairs have local truth and all-shape certificates. A smaller base-only encoding also beat the six-bit callable encoding in total storage. [Proof and costs](experiments/distinction_006b/THEOREM.md) · [Long-term CEI acceptance standard](experiments/distinction_006b/CEI_ACCEPTANCE.md)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -60,6 +62,9 @@ python -m experiments.distinction_005d.reproduce
 
 # Rebuild both learning checkpoints and certify held-out concept reuse
 python -m experiments.distinction_006a.replay
+
+# Rebuild pre-label decisions and certify four-input adaptations
+python -m experiments.distinction_006b.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)
