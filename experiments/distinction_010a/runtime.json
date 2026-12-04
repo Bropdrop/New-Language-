@@ -1,0 +1,12 @@
+{
+  "seconds": {
+    "committed_certification": 2.8661862469962216,
+    "source": 0.4683723670023028,
+    "schedule": 3.252305146001163,
+    "opening": 0.03965524699742673,
+    "independent_audit": 2.655894688999979,
+    "controls": 0.056731602002400905
+  },
+  "peak_parent_kib": 28288,
+  "max_child_kib": 17100
+}

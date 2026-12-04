@@ -1,0 +1,78 @@
+{
+  "milestone": "DISTINCTION-010A",
+  "baseline": "bac009cc6b178d81a889a8ca6f5a47ae638fb469",
+  "fresh_blocks": 12,
+  "controls": 4,
+  "source_result": "12 contradictions, 12 unique coarsest sufficient partitions; encoder minimal in frozen grammar",
+  "results": {
+    "free_probe_map": {
+      "exact": 54,
+      "probes": 192,
+      "ticks": 11536772
+    },
+    "learned": {
+      "exact": 76,
+      "probes": 95,
+      "ticks": 11567328
+    },
+    "learned_direct": {
+      "exact": 52,
+      "probes": 0,
+      "ticks": 145221
+    },
+    "matched0": {
+      "exact": 29,
+      "probes": 95,
+      "ticks": 11580512
+    },
+    "matched1": {
+      "exact": 28,
+      "probes": 95,
+      "ticks": 11580768
+    },
+    "matched2": {
+      "exact": 25,
+      "probes": 96,
+      "ticks": 11581586
+    },
+    "matched3": {
+      "exact": 26,
+      "probes": 97,
+      "ticks": 11581380
+    },
+    "overlap_direct": {
+      "exact": 25,
+      "probes": 0,
+      "ticks": 124591
+    },
+    "raw": {
+      "exact": 76,
+      "probes": 95,
+      "ticks": 11556530
+    },
+    "raw_direct": {
+      "exact": 52,
+      "probes": 0,
+      "ticks": 134423
+    },
+    "source_free": {
+      "exact": 28,
+      "probes": 13,
+      "ticks": 11533256
+    },
+    "topology_only": {
+      "exact": 0,
+      "probes": 0,
+      "ticks": 125849
+    }
+  },
+  "economic_result": "Raw achieved identical predictions with lower total cost; cheapest implemented source-free deployment cheaper than every learned deployment.",
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0,
+  "independently_held_out_families": 0,
+  "unestablished": [
+    "invention of the representation substrate",
+    "independent family transfer",
+    "general economic advantage"
+  ]
+}
