@@ -1,0 +1,14 @@
+{
+  "staged": [
+    "experiments/distinction_005a/investigator.py",
+    "experiments/distinction_005b/learner.py",
+    "experiments/distinction_005c/investigator.py",
+    "experiments/distinction_005c/strategy.py"
+  ],
+  "files": {
+    "freeze.json": "1c830e3ffb7962b98e778946920cfd84408c9503480c60711fc2bd77c09fb57d",
+    "selections.jsonl": "2677ee48a3470048b16a9163727d5f88fa6d3a411785274c06e1ed8730a2e353",
+    "CONFIRM_SOURCE.sha256": "28463e9c97ab61a780b8f64a83a1e5461a453e27429e2634e876702c8be122cd",
+    "CONFIRMATION.md": "0b2faf951c49e2c234b509ff835e2f864daa4dbdc62f2ab0c14373ec60d9c5b8"
+  }
+}

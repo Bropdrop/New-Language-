@@ -1,0 +1,24 @@
+{
+  "files": {
+    "plan.json": "317fed21b60ab307eb9ea8932af1b54bb3613327005002c7f7cbcb106e574dfb",
+    "PROTOCOL.md": "55bb94ce3c610f790d54f23ef666ea593966548c6d5201b7137c12ea22436e7b",
+    "SOURCE.sha256": "42383725dd0e6bd6f91ec3e257083755ee778b46b37893067c271167672f1422",
+    "commitment.json": "b138d1379b1c7c2ea7e39a9d9a7a5fa94f0cca838cc93138aebdfdaac57ff874",
+    "transcripts.jsonl": "821f4395df93850c3c8d56c5376a5a70252de0928073754dabf7a42fe7c432d5"
+  },
+  "staged": [
+    "experiments/distinction_005a/investigator.py",
+    "experiments/distinction_005b/learner.py",
+    "experiments/distinction_005c/investigator.py"
+  ],
+  "terminals": [
+    "3e5a7e4d04539043ddd4a734e5e9782da008ef49111a1d939a50f99e2eb5c8a3",
+    "71fcb08141a64bf5539db663a9496edef588e1606eae355ee3be4e9564517a2c",
+    "5587e451b9e7da89876f4d16c582e5a50492ab36b82cf99bc684aee54d183917",
+    "9517e34005a7750912967221b4fd1a0ab0e61488accbeb35c9b03d51353bb798",
+    "de87219d64d2626c665290abd7ea03bb07b56eec236c9fccc51d286eaf34750f",
+    "22c993e55995a5dccd50adccfc9ce0b2e5cd886e3709680430e1bb6c069a038b",
+    "b84e88e491ed5640b41f5665fcf90658dcb139e1c37490ad51c94f7ae642895a",
+    "35800f3de2ac4fe79ed4e3cd832540c2e15fb9eed7869d2d39008e20873e097f"
+  ]
+}
