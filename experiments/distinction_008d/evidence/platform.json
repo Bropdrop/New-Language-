@@ -1,0 +1,29 @@
+{
+  "source": "One local fresh-key replay, after verifying the originally signed archive",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "wall_seconds": 124.51,
+  "self_peak_rss_kib": 63664,
+  "largest_child_peak_rss_kib": 63664,
+  "physical_winner_db_bytes": 167936,
+  "allocation_quantum_bytes": 262144,
+  "profile_db_bytes": {
+    "0000": 122880,
+    "0001": 233472,
+    "0010": 98304,
+    "0011": 167936,
+    "0100": 122880,
+    "0101": 233472,
+    "0110": 98304,
+    "0111": 167936,
+    "1000": 122880,
+    "1001": 233472,
+    "1010": 98304,
+    "1011": 167936,
+    "1100": 122880,
+    "1101": 233472,
+    "1110": 98304,
+    "1111": 167936
+  },
+  "limitations": "OS high water marks are per process and not summed. Time, memory and actual SQLite file size may differ across machines. Replay checks the occupied space against its billed reservation."
+}

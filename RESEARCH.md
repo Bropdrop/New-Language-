@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment tests when a signed certificate remains valid at dispatch and publication, and what those checks cost. [008C results and trust assumptions](experiments/distinction_008c/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment compares sixteen ways to preserve authorization at both dispatch and publication. It measures the cheapest tested architecture and proves a cost floor for the specified fleet and tariff. [008D results](experiments/distinction_008d/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -66,6 +66,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [008C · Authorize a signed proof at both deployment boundaries](experiments/distinction_008c/README.md) tested revocation, expiry, measured runtime drift, delivery faults and interrupted commits. The authorized fleet reproduced all 24,576 task results. Signed enforcement cost 102,233,375 ticks more than price-only. A separately commissioned profile also checked four imported broker helpers. Independent-family transfer and WolfAlibi interoperability remain untested. [Written proof](experiments/distinction_008c/THEOREM.md) · [Public signed evidence](experiments/distinction_008c/evidence/authenticated.json)
 
+[008D · Reduce the cost of protected decisions](experiments/distinction_008d/README.md) tested runtime read leases, reusable attestations, compact signed receipts and a shared journal. All sixteen configurations passed the same eligibility tests. Combining the four changes saved 63,444,069 ticks against 008C. The 512 required commits alone exceeded the original 008B savings by 1,379,962 ticks. The winning architecture reproduced 24,576 task results. [Proof and assumptions](experiments/distinction_008d/THEOREM.md) · [Paired invoices](experiments/distinction_008d/evidence/matrix.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -113,6 +115,7 @@ python -m experiments.distinction_008b.replay
 # Install the pinned Linux crypto provider and verify the signed deployments
 python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
 python -m experiments.distinction_008c.replay
+python -m experiments.distinction_008d.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)
