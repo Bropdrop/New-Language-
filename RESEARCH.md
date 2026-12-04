@@ -1,6 +1,6 @@
 # VCE research guide
 
-The DISTINCTION series asks three questions. Can observations prove that a representation loses information? Can an investigator construct a measurement that repairs prediction? Under a fixed expression budget, can it prove which operators the repair requires?
+The DISTINCTION series asks four questions. Can observations prove that a representation loses information? Can an investigator construct a measurement that repairs prediction? Under a fixed expression budget, can it prove which operators the repair requires? Can definitions learned on earlier tasks help solve later ones?
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -40,6 +40,10 @@ A **witness** is a pair of states with identical starting measurements and diffe
 
 In 005D, **certified impossible** means exhaustive coverage excludes every expression allowed by that budget. **Unresolved** is the outcome available when search or verification is incomplete. All 6,713 cases in the completed census were decided; deliberately capped controls exercise the unresolved outcome. The retrospective census leaves the original investigators' scores intact. [Protocol](experiments/distinction_005d/PROTOCOL.md) · [Controls](experiments/distinction_005d/evidence/controls.json) · [Claim ledger](experiments/distinction_005d/claim_ledger.json)
 
+## Retaining and revising concepts across tasks
+
+[006A · From word tasks to tree tasks](experiments/distinction_006a/README.md) follows the same investigator through two source-learning checkpoints before freezing its executable dictionary. On 64 hard related target tasks, restarting achieved 0 capped fits, the first checkpoint 19, the final checkpoint 30, and an argument-swapped control 29. Across all 128 target occurrences the final and swapped libraries tied at 78 capped fits. An independent audit tested every reassignment of the same eight libraries. The original matching scored above the counterfactual mean of 24.125 hard fits. This is evidence for reuse across two supplied recursive structures with a common local interface. The cost records distinguish shorter callable programs from increased underlying primitive work. [Primary protocol](experiments/distinction_006a/PROTOCOL.md) · [Counterfactual audit](experiments/distinction_006a/MEMORY_AUDIT.md) · [Claim ledger](experiments/distinction_006a/claim_ledger.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -53,6 +57,9 @@ python -m experiments.distinction_005c.replay
 
 # Regenerate and independently check the 005D operator census
 python -m experiments.distinction_005d.reproduce
+
+# Rebuild both learning checkpoints and certify held-out concept reuse
+python -m experiments.distinction_006a.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)

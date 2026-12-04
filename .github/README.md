@@ -1,10 +1,16 @@
 # VCE
 
-When two states look identical to a predictor but produce different outcomes, what extra measurement would let it tell them apart? VCE studies this question on rings of binary cells. A deterministic investigator can observe populations, propose a measurement and submit a predictor. A separate checker tests the contradiction, the repair and the cost of expressing it.
+When two states look identical to a predictor but produce different outcomes, what extra measurement would let it tell them apart? VCE began with rings of binary cells and now also studies whether an investigator can retain useful definitions across tasks. A deterministic investigator can observe populations, propose a measurement and submit a predictor. A separate checker tests the contradiction, the repair and the cost of expressing it.
 
-[Research guide · all 14 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 15 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · When are two operators necessary?
+## Latest result · Can a learned concept help on a different task?
+
+A deterministic investigator learned short pieces of code while solving word problems, then reused them to predict the outputs of trees. Across eight fresh episodes, the learned dictionaries brought **30 of 64 hard related tree tasks** within a three-instruction limit. Starting over solved **0 of 64** at that limit. A same-size control that swapped two inputs in each learned definition solved **29 of 64**. Both the useful reuse and the close control result are part of the finding. [DISTINCTION-006A and worked example](../experiments/distinction_006a/README.md)
+
+Every accepted tree predictor was checked for every finite tree under its assigned rule. The tasks shared a three-bit local interface, and the investigator received eight observations on each new task. The learned dictionaries shortened the combined source-and-target descriptions, but cost 12 extra bits on the target panel alone. General conceptual evolving intelligence remains an open research goal. [Certificates](../experiments/distinction_006a/THEOREM.md) · [Costs and controls](../experiments/distinction_006a/evidence/score.json)
+
+## When are two operators necessary?
 
 **Sixteen constructed tasks require two added operators under a 40-bit expression budget.** In DISTINCTION-005D the target is the number of ones after one update by a fixed five-input Boolean rule. The budget charges the whole predictor, including operator definitions and calls. All sixteen tasks have a 39-bit repair certified for every positive initial ring length.
 
@@ -19,16 +25,17 @@ For example, the rings `00010100110111` and `00010011010111` agree on every inhe
 
 The census tested 49 distinct rules against 137 sets of available operators: the original grammar, every binary operator individually and every unordered pair. Of **6,713** combinations, **1,160** were certified possible, **5,553** certified impossible and **0** unresolved. Each possible result includes a predictor and a verified minimum bit length. The eight exclusions in the last row were archived uniform draws. The panel also includes deliberately constructed tasks, so these counts describe this benchmark. [Results by rule](../experiments/distinction_005d/evidence/worlds.csv) · [Results by operator set](../experiments/distinction_005d/evidence/registries.csv) · [Completeness proof](../experiments/distinction_005d/THEOREM.md)
 
-## Reproduce the census
+## Reproduce the experiments
 
 From the repository root, on Linux with Python 3.12 and GNU `sha256sum`, run
 
 ```sh
+python -m experiments.distinction_006a.replay
 python -m experiments.distinction_005d.reproduce
 ```
 
-The command verifies the archived hashes, regenerates the results in a temporary directory and independently checks the minimum sizes, all-length certificates and failure controls. [Replay code](../experiments/distinction_005d/reproduce.py) · [CI runs](https://github.com/Bropdrop/VCE/actions/workflows/distinction-005d.yml)
+The 005D command verifies the archived hashes, regenerates the results in a temporary directory and independently checks the minimum sizes, all-length certificates and failure controls. [Replay code](../experiments/distinction_005d/reproduce.py) · [CI runs](https://github.com/Bropdrop/VCE/actions/workflows/distinction-005d.yml)
 
 ## What remains open
 
-The experiments establish operator necessity relative to a supplied language and a stated budget. The cost study measured discovery, verification and execution separately; a shorter predictor can cost more overall on a short run. Autonomous grammar invention, transfer to other world families and a general speed advantage remain open. The proposed blinded single-model study has not run. [Cost comparison](../experiments/distinction_005c/README.md) · [Proposed study](../NEXT_EXPERIMENT.json)
+The experiments establish operator necessity relative to a supplied language and a stated budget. The cost study measured discovery, verification and execution separately; a shorter predictor can cost more overall on a short run. 006A tests transfer from words to trees under a supplied common local interface. General transfer, autonomous grammar invention and a general speed advantage remain open. The proposed blinded single-model study has not run. [Cost comparison](../experiments/distinction_005c/README.md) · [Proposed study](../NEXT_EXPERIMENT.json)

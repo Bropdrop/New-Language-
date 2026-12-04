@@ -1,0 +1,15 @@
+{
+  "milestone": "DISTINCTION-006A",
+  "experimental_unit": "8 allocated word-to-tree episodes, with possible repetition of local functions across episodes",
+  "claims": [
+    {"claim":"Source-only induction can retain and revise executable fragments useful on held-out local rules with a shared interface.","scope":"constructively sampled clusters; full local observations; supplied recurrence and instructions","evidence":"evidence/train.json"},
+    {"claim":"Final learned memory added 30 capped hard related fits and two control fits over restart.","denominators":{"hard":64,"easy":32,"control":32},"evidence":"evidence/score.json"},
+    {"claim":"Swapping b and c in the final definitions tied the final library on total capped fits (78 each).","evidence":"evidence/score.json"},
+    {"claim":"Within this cohort, original library assignments achieved more hard fits than 39088 of 40320 reassignments of the same libraries.","status":"retrospective descriptive comparison","evidence":"audit/assignments.json"},
+    {"claim":"127 of 128 target occurrences have locally and inductively certified programs; 49 of those exceed the final three-token cap.","scope":"every finite ordered tree with that fixed deterministic local combiner","evidence":"THEOREM.md"},
+    {"claim":"The final library reduced combined source and transfer description length, but target-only encoding cost 12 extra bits and expanded execution used 296 more primitive steps on target probes.","evidence":"evidence/score.json"}
+  ],
+  "experimental_model_calls":0,
+  "paid_inference_calls":0,
+  "unestablished":["general conceptual evolving intelligence","autonomous grammar invention","learned recursions or input interfaces","zero-shot transfer","general speed advantage","blinded model performance"]
+}
