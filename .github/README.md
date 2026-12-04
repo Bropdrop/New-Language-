@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 30 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 31 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · How much can words tell us about graphs?
+## Latest result · Can the learner choose what to remember?
+
+DISTINCTION-010A let the learner decide which of eight objects could share a code. On all twelve fresh tasks it found a contradiction in the starting representation and certified the smallest number of classes needed to preserve all observed responses. The learned codes solved **48/48** route and assignment batches that kept the source relation and **4/24** when it was independently redrawn. [Source example and transfer breakdown](../experiments/distinction_010a/README.md)
+
+Keeping raw source answers gave exactly the same predictions. The fitted encoders saved **85 installed bits** but cost **10,798 more ticks** overall. Both graph objectives and the encoder language were supplied. Invention of the representation mechanism and independent-family transfer remain open. [Economic comparison and proof](../experiments/distinction_010a/README.md#what-did-constructing-the-representation-buy)
+
+## How much can words tell us about graphs?
 
 DISTINCTION-009C found two legal memory layouts that agree on **every finite word** and give opposite answers for one pair of vertices on a three-vertex graph. The 341 source answers admit 94 layouts and four possible matrices. Three graph-bit observations are necessary and sufficient in the worst case for this example. [Proof and executable counterexample](../experiments/distinction_009c/README.md)
 

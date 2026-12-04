@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest audit establishes when the word observations determine a graph prediction and gives an all-word counterexample when they cannot. [009C results](experiments/distinction_009c/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment derives the smallest sufficient object partition from observations, then compares it with raw memory and an optimal source-free prediction model on route and assignment tasks. [010A results](experiments/distinction_010a/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -77,6 +77,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 [009B · Choose the memory layout](experiments/distinction_009b/README.md) tested one investigator that constructed recursive relations and another that chose how many positions to track. The latter independently recovered two inward-moving coordinates on twelve known source assignments. The checker exhausted 104,085 programs and proved correctness of the accepted layouts on all finite graphs with the assigned walk semantics. Zero-label reuse solved 24/24 related graphs and 2/24 graphs with fresh matchings. The definition substrate was supplied. No independently withheld family was evaluated. [Proof](experiments/distinction_009b/THEOREM.md) · [Frozen custody packet](experiments/distinction_009b/CUSTODY.md)
 
 [009C · Determine what word evidence identifies on graphs](experiments/distinction_009c/README.md) exhibited two admissible layouts with identical behaviour on every word and different predictions on a three-vertex graph. All 94 layouts fitting the example’s 341 observations yield four matrices. Three graph bits suffice in the worst case and are necessary on the identity branch. A separate audit recovered all 48 prior conditional matrices, including 22 failures on redrawn matchings. Independent custody remains outstanding. [Proof](experiments/distinction_009c/THEOREM.md) · [External numerical checks](experiments/distinction_009c/SCORING.md)
+
+[010A · Choose what information to retain](experiments/distinction_010a/README.md) certified twelve learned partitions with two to five classes. Reuse was exact on 48/48 batches preserving the relation, 4/24 on independent redraws, and 24/24 on a nontransitive alternative with probes. Raw observations performed identically at lower cost. The learner constructed encoders in a supplied grammar. These development families do not satisfy the external custody requirement.
 
 ## Replays and proposed work
 
