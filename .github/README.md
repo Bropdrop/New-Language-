@@ -2,9 +2,15 @@
 
 When two states look identical to a predictor but produce different outcomes, what extra measurement would let it tell them apart? VCE began with rings of binary cells and now also studies whether an investigator can retain useful definitions across tasks. A deterministic investigator can observe populations, propose a measurement and submit a predictor. A separate checker tests the contradiction, the repair and the cost of expressing it.
 
-[Research guide · all 15 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 16 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can a learned concept help on a different task?
+## Latest result · When should an investigator use what it learned?
+
+DISTINCTION-006B carried frozen word-trained definitions into an online installation decision and a four-input grid benchmark. On 32-task streams, deciding from past savings cost **4,716 bits**, compared with **4,652** for never installing and **4,682** for installing immediately. The proof bounds the cost of a wrong decision for every prefix. [Results and proof](../experiments/distinction_006b/README.md)
+
+On the grid, the investigator observed a contradiction for all 960 rules. Learned definitions gave certified three-instruction repairs on **3,017 of 7,680 library–rule comparisons**. Equally sized definitions chosen without source experience solved **3,101**. Each positive repair works for every positive grid shape after one update. The grid family was designed for development. CEI additionally requires useful concept construction and reuse on independently held-out families excluded from vocabulary, search and evaluation design. [Acceptance record](../experiments/distinction_006b/CEI_ACCEPTANCE.md) · [Evidence](../experiments/distinction_006b/evidence/grid_score.json)
+
+## Can a learned concept help on a different task?
 
 A deterministic investigator learned short pieces of code while solving word problems, then reused them to predict the outputs of trees. Across eight fresh episodes, the learned dictionaries brought **30 of 64 hard related tree tasks** within a three-instruction limit. Starting over solved **0 of 64** at that limit. A same-size control that swapped two inputs in each learned definition solved **29 of 64**. Both the useful reuse and the close control result are part of the finding. [DISTINCTION-006A and worked example](../experiments/distinction_006a/README.md)
 
@@ -30,6 +36,7 @@ The census tested 49 distinct rules against 137 sets of available operators: the
 From the repository root, on Linux with Python 3.12 and GNU `sha256sum`, run
 
 ```sh
+python -m experiments.distinction_006b.replay
 python -m experiments.distinction_006a.replay
 python -m experiments.distinction_005d.reproduce
 ```
