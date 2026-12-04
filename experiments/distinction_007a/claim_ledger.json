@@ -1,0 +1,37 @@
+{
+  "scope": "Offline public development, studies predeclared separately",
+  "primary_eight_query": {
+    "experimental_panel": "960 previously published four-essential rules at eight source checkpoints",
+    "fixed_learned_repairs": 136,
+    "balance_learned_repairs": 235,
+    "joint_learned_repairs": 463,
+    "joint_matched_control_repairs": [571,389,547,455],
+    "paired_vs_fixed": {"wins":397,"losses":70,"ties":7213},
+    "wrong_predictions_joint_learned":7200,
+    "bound": "At most 256 exact complete rules per eight-query deterministic policy on the unrestricted 65,536-rule domain",
+    "evidence":"evidence/report.json"
+  },
+  "verified_deployment": {
+    "sessions":3072,
+    "incorrect_verified_releases":0,
+    "observations_per_verified_release":16,
+    "grammar":"Supplied binary splits and bounded learned-macro programs; conditional expressions synthesized by minimum-bit dynamic programming",
+    "evidence":"deployment/evidence/report.json"
+  },
+  "eight_query_calibration": {
+    "calibration_tasks":738,
+    "test_tasks":810,
+    "comparisons":6480,
+    "selected_repairs":131,
+    "four_control_mean":45,
+    "coverage_selection_without_calibration_labels":133,
+    "equal_size_word_menu_ablation":[148,131],
+    "unconditional_release_at_eight":false,
+    "limitation":"All nine-candidate winners were originally source-free definitions; positive same-family selection effect did not beat the coverage heuristic.",
+    "evidence":"calibration/evidence/report.json"
+  },
+  "independent_family_primary_endpoint":null,
+  "experimental_model_calls":0,
+  "paid_inference_calls":0,
+  "unestablished":["general learned-memory superiority","autonomous primitive invention","general execution speed advantage","state-of-the-art ranking","CEI"]
+}
