@@ -1,0 +1,10 @@
+{
+  "python": "3.12.14",
+  "system": "Linux",
+  "machine": "x86_64",
+  "wall_seconds": 16.022,
+  "user_seconds": 15.813,
+  "system_seconds": 0.204,
+  "max_rss_KiB": 35044,
+  "scope": "One full replay including source fitting, target evaluation and independent numerical audit. Linux maximum child RSS, not summed simultaneous usage. Timing is outside the deterministic evidence and the deployment tariff."
+}

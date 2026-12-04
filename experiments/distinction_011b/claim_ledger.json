@@ -1,0 +1,59 @@
+{
+  "source": "011A component-size fixed development control",
+  "source_graphs": 64,
+  "witness": [
+    1,
+    8
+  ],
+  "fit_count": 4,
+  "primary_downstream_objectives": 2,
+  "widths": [
+    8,
+    12,
+    16,
+    20
+  ],
+  "aligned_rows": 2236928,
+  "whole_profiles": {
+    "aligned": {
+      "alternate": 0,
+      "catalogue": 8,
+      "learned": 8,
+      "matched_parity": 0,
+      "prior": 8,
+      "raw_source": 0
+    },
+    "reversed": {
+      "alternate": 0,
+      "catalogue": 0,
+      "learned": 0,
+      "matched_parity": 0,
+      "prior": 0,
+      "raw_source": 0
+    }
+  },
+  "cold_aligned_fleet_ticks": {
+    "structural": {
+      "learned": 258735,
+      "catalogue": 127717,
+      "prior": 112024,
+      "dense": 11324186
+    },
+    "unrestricted": {
+      "learned": 132885288,
+      "catalogue": 132749406,
+      "prior": 132733713,
+      "dense": 129285402
+    }
+  },
+  "independent_family_cei": "NOT_RUN",
+  "external_families": 0,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0,
+  "open_claims": [
+    "experience advantage over population prior",
+    "substrate invention",
+    "unassisted task adaptation",
+    "independent family transfer"
+  ]
+}
