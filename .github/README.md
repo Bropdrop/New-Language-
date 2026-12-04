@@ -2,9 +2,15 @@
 
 When two states look identical to a predictor but produce different outcomes, what extra measurement would let it tell them apart? VCE began with rings of binary cells and now also studies whether an investigator can retain useful definitions across tasks. A deterministic investigator can observe populations, propose a measurement and submit a predictor. A separate checker tests the contradiction, the repair and the cost of expressing it.
 
-[Research guide · all 19 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 20 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · When can an investigator certify a rule early?
+## Latest result · When should a learner switch away from stale memory?
+
+DISTINCTION-007C followed 32 development streams for 512 targets each. Using feedback from completed, certified tasks, the learner switched to a policy with lower expected query cost in **97 of 97** changes where its previous specialist had become stale. The median delay was 15 tasks. All 131,072 target releases across eight comparison arms passed independent certification. [Workload and certificates](../experiments/distinction_007c/README.md)
+
+With source queries, storage, computation and switching charged, the governor used **15,495,673 ticks**, versus 17,666,405 for learning once at launch and 16,832,299 for the label-free mixture. Eager updating was 6,628 ticks cheaper than the governor, and the mixture won on rapidly changing streams. These outcomes concern a fixed tariff and one public development family. [Paired costs and limits](../experiments/distinction_007c/evidence/report.json)
+
+## When can an investigator certify a rule early?
 
 **Reliability.** An unrestricted four-input truth table still requires sixteen observations. For a rule built from positive AND and OR, ten observations suffice in the worst case and some rules require all ten. The minimax policy certified 142 of the 168 monotone rules by observation eight. It returned two compatible completions whenever the evidence was incomplete. [Proof and census](../experiments/distinction_007b/THEOREM.md)
 
@@ -56,6 +62,7 @@ The census tested 49 distinct rules against 137 sets of available operators: the
 From the repository root, on Linux with Python 3.12 and GNU `sha256sum`, run
 
 ```sh
+python -m experiments.distinction_007c.replay
 python -m experiments.distinction_007b.replay
 python -m experiments.distinction_007a.replay
 python -m experiments.distinction_006c.reproduce
