@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 33 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 34 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can the learner explain which resource is missing?
+## Latest result · Can a learner repair a language that has failed?
+
+DISTINCTION-010D repaired both 010C failures. Three collisions proved that one hidden measurement lost necessary information on one task. An odd eight-row face proved that one nonlinear call lacked the expressiveness needed on the other. The investigator constructed repairs on all twelve fresh tasks outside its inherited language and kept that language on four fresh tasks already within it. All 44 independently capped sessions withheld unconditional release. [Repairs, receipts and limits](../experiments/distinction_010d/README.md)
+
+Necessity proofs and full-domain checks cost 82,736 ticks for the fleet including discovery, against 1,527,849 for the same programs with a newly compiled exhaustive index. Complete raw memory cost 21,941 ticks for prediction alone. A warm index checked faster in tariff units, and a supplementary algebraic checker also avoided enumeration. [Economic comparison](../experiments/distinction_010d/README.md#what-did-the-proof-cost)
+
+## Can the learner explain which resource is missing?
 
 DISTINCTION-010C tested sensing and computation separately. On 16 assignments the investigator kept the inherited language four times, added only a measurement four times, added only an operation four times and added both four times. Every extension carried an observed exclusion certificate. All 16 passed full-domain checking. Two out-of-class controls also looked uniquely identified after nine observations; the independent gate caught both mistakes. [Example and release limits](../experiments/distinction_010c/README.md)
 

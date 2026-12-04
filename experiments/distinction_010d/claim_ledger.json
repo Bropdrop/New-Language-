@@ -1,0 +1,46 @@
+{
+  "milestone": "DISTINCTION-010D",
+  "fresh_units": 16,
+  "fresh_upgrades_required": 12,
+  "fresh_exclusions_observed": 12,
+  "fresh_exclusions_by_nine": 3,
+  "unconditional_fresh_releases": 16,
+  "withheld_partial_sessions": 44,
+  "source_observations_primary": 256,
+  "control_results": [
+    "010C c*d repaired with two hidden inputs and one product",
+    "010C a*b*c repaired with one hidden input and cubic",
+    "rank-four quadratic requires higher nonlinear tier",
+    "quartic outside repair grammar"
+  ],
+  "finite_audit": {
+    "compatible_nine_prefixes": 208,
+    "excluding_nine_prefixes": 304,
+    "inherited": 352,
+    "literal_scopes": [
+      8200,
+      65552,
+      65552,
+      65552,
+      524320
+    ],
+    "released": 32768,
+    "whole_tables": 65536,
+    "withheld": 32768
+  },
+  "fleet_costs": {
+    "catalogue": 36470,
+    "exhaustive": 1527849,
+    "proof": 82736,
+    "raw": 21941
+  },
+  "supplementary_algebraic_cost": 75837,
+  "unestablished": [
+    "guaranteed nine-answer detection",
+    "discovery cheaper than raw or catalogue prediction",
+    "invention of the computational substrate",
+    "independently withheld-family transfer"
+  ],
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
