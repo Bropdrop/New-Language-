@@ -2,9 +2,15 @@
 
 When two states look identical to a predictor but produce different outcomes, what extra measurement would let it tell them apart? VCE began with rings of binary cells and now also studies whether an investigator can retain useful definitions across tasks. A deterministic investigator can observe populations, propose a measurement and submit a predictor. A separate checker tests the contradiction, the repair and the cost of expressing it.
 
-[Research guide · all 17 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 18 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Does source experience improve memory?
+## Latest result · Can the learner decide what to ask and when to trust its answer?
+
+DISTINCTION-007A lets the investigator choose observations, revise its measurements when contradicted, and exhibit competing programs when the data leave alternatives. On 960 public grid rules evaluated at eight source checkpoints, it obtained **463 certified repairs with eight queries**, up from **136** with fixed queries. Four matched control memories averaged **490.5** with the same adaptive policy. [Active learner and complete finite audit](../experiments/distinction_007a/README.md)
+
+Two separately frozen tests addressed different failures. A verified deployment mode requested more evidence, repaired counterexamples, and issued **3,072 exact releases in 3,072 sessions** after sixteen queries. At the original eight-query budget, calibration-selected memory obtained **131 repairs** on 6,480 held-out development comparisons versus **45** for the average matched control and **133** for a coverage-based selector. Under eight queries, predictions remain provisional. [Release tests](../experiments/distinction_007a/deployment/README.md) · [Memory test](../experiments/distinction_007a/calibration/README.md)
+
+## Does source experience improve memory?
 
 In DISTINCTION-006C, word-trained memory produced **136 certified repairs** across 7,680 checkpoint–task comparisons on the public grid panel. Four source-free memories matched for definition size averaged **97.5 repairs**. An evaluator with access to reserved outcomes reached **211** by selecting one dictionary per checkpoint for the whole family. The learned arm required more search than the average control, and its lossless archive cost more than restarting. [Paired results and costs](../experiments/distinction_006c/README.md)
 
@@ -42,6 +48,7 @@ The census tested 49 distinct rules against 137 sets of available operators: the
 From the repository root, on Linux with Python 3.12 and GNU `sha256sum`, run
 
 ```sh
+python -m experiments.distinction_007a.replay
 python -m experiments.distinction_006c.reproduce
 python -m experiments.distinction_006b.replay
 python -m experiments.distinction_006a.replay

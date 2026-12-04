@@ -48,6 +48,10 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [006C · Measure the contribution of source experience](experiments/distinction_006c/README.md) froze all responses to an eight-probe transcript before evaluation. On the public development family the learned dictionaries exceeded the four matched controls by **0.5013 percentage points** in certified repairs. The privileged oracle attained 211 repairs versus 136 for learned memory. Search, execution, installation and full description cost are reported separately. The independent-family score remains unmeasured. [Custodian and timestamp requirements](experiments/distinction_006c/FUTURE_EVALUATION.md) · [Matched comparisons and oracle](experiments/distinction_006c/evidence/development.json)
 
+## Choosing observations and correcting failures
+
+[007A · Autonomous observation and measurement learning](experiments/distinction_007a/README.md) contrasts targeted representation tests with fixed and disagreement-only queries. At eight observations the three learned-memory variants produced 463, 136 and 235 repairs respectively on the same 7,680 comparisons. An independent verifier checked every conditional policy branch and the entire public four-input function domain. The portable investigator can be driven one answer at a time. The [verified deployment mode](experiments/distinction_007a/deployment/README.md) adds counterexample-driven synthesis of branching programs and requires complete evidence for exact release. The [same-budget memory test](experiments/distinction_007a/calibration/README.md) froze calibrated choices before scoring equivalence-class-disjoint tasks. It retains both the advantage over matched controls and the loss to a coverage-based choice. All studies are development evidence.
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -70,6 +74,9 @@ python -m experiments.distinction_006b.replay
 
 # Rebuild the matched-memory study and test the independent custody protocol
 python -m experiments.distinction_006c.reproduce
+
+# Rebuild the active learner and independently verify both correction tests
+python -m experiments.distinction_007a.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)
