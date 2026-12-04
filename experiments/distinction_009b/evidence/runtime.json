@@ -1,0 +1,11 @@
+{
+  "seconds": {
+    "archived_certificates": 2.274533,
+    "source_construction": 1.117982,
+    "graph_fitting": 0.515993,
+    "layout_selection": 8.595466,
+    "regenerated_certificates": 1.631989
+  },
+  "parent_peak_kib": 28228,
+  "largest_child_peak_kib": 23948
+}

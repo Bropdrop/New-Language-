@@ -1,0 +1,71 @@
+{
+  "milestone": "DISTINCTION-009B",
+  "baseline": "6c900ccb0246e09bf289e7df18c332ebc5a4a96c",
+  "scope": "Offline development. Twelve relabellings of one source template. Two public graph generators.",
+  "prospective_primary": {
+    "protocol": "c0eeaa0",
+    "preallocation_probe_correction": "63b5bca",
+    "frozen_design": "caeef97",
+    "allocation_commitment": "36cbc8d",
+    "source_freeze": "6c4f9d7",
+    "target_freeze": "37dd892",
+    "sources_exact": "12/12",
+    "base_controls": "2/2",
+    "outside_grammar_excluded": "1/1",
+    "bounded_universe": 632867
+  },
+  "layout_followup": {
+    "designed_after_primary_results": true,
+    "protocol": "fb05c24",
+    "frozen_design": "1ff0534",
+    "fresh_graph_commitment": "4563e96",
+    "layout_freeze": "bdaa283",
+    "source_condition": "retrospective",
+    "new_graph_condition": "prospective",
+    "positive_sources": "12/12",
+    "coordinates_selected": [
+      0,
+      1,
+      2
+    ],
+    "bounded_universe": 104085,
+    "consistent_layouts_per_matching": 2,
+    "concatenation_challenge_consistent": 0
+  },
+  "proof": "Distinct equal-count prefixes refute all fixed finite one-pass states with counts. Generated inward-coordinate bodies recognize exactly the assigned matching walk language on arbitrary finite graphs. The substrate supplies graph access, variable coordinates, equality and movement.",
+  "measured": {
+    "clauses_related": "17/48",
+    "clauses_matched_mean": "3.5/48",
+    "clauses_source_free": "10/48",
+    "clauses_fresh": "2/24",
+    "clauses_fresh_source_free": "5/24",
+    "clauses_refuted": 48,
+    "clauses_abstained": 5,
+    "layouts_related": "24/24",
+    "layouts_matched_mean": "2.5/24",
+    "layouts_source_free": "4/24",
+    "layouts_fresh": "2/24",
+    "layouts_fresh_source_free": "2/24",
+    "layouts_fresh_refuted": 22,
+    "scored_resource_exhaustions": 0
+  },
+  "independent_custodied_families": 0,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0,
+  "limitations": [
+    "No autonomous invention of the search substrate",
+    "No independent-family score or external custody record",
+    "No unrestricted grammar exclusion",
+    "No general acquisition or speed advantage",
+    "Written proof and executable certificates, no proof-assistant compilation"
+  ],
+  "evidence": [
+    "evidence/summary.json",
+    "evidence/costs.json",
+    "evidence/source-verification.json",
+    "evidence/graph-verification.json",
+    "evidence/layout-census.json",
+    "evidence/layout-graphs.json",
+    "evidence/controls.json"
+  ]
+}
