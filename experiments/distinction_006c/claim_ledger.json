@@ -1,0 +1,19 @@
+{
+  "milestone": "DISTINCTION-006C",
+  "scope": "Offline development rehearsal on the previously published 006B grid tasks",
+  "development_comparison": {
+    "distinct_tasks": 960,
+    "source_checkpoints": 8,
+    "learned_repairs": 136,
+    "matched_repairs": [109, 74, 114, 93],
+    "learned_minus_mean_matched_rate": "77/15360",
+    "privileged_oracle_repairs": 211,
+    "evidence": "evidence/development.json"
+  },
+  "economic_result": "Learned memory saved 58.5 lossless archive bits versus the mean matched control. Its archive cost 492 more bits than restart, and it required more search than the mean control.",
+  "operator_class": "Compositional macros in a supplied language",
+  "future_qualification": "Independent custody, externally timestamped design and hidden-family commitment, frozen submissions, timestamped public release, audited access and family fidelity.",
+  "independent_family_transfer": {"families_evaluated":0,"primary_endpoint":null,"status":"unmeasured"},
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

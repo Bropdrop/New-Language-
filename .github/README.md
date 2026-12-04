@@ -2,9 +2,15 @@
 
 When two states look identical to a predictor but produce different outcomes, what extra measurement would let it tell them apart? VCE began with rings of binary cells and now also studies whether an investigator can retain useful definitions across tasks. A deterministic investigator can observe populations, propose a measurement and submit a predictor. A separate checker tests the contradiction, the repair and the cost of expressing it.
 
-[Research guide · all 16 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 17 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · When should an investigator use what it learned?
+## Latest result · Does source experience improve memory?
+
+In DISTINCTION-006C, word-trained memory produced **136 certified repairs** across 7,680 checkpoint–task comparisons on the public grid panel. Four source-free memories matched for definition size averaged **97.5 repairs**. An evaluator with access to reserved outcomes reached **211** by selecting one dictionary per checkpoint for the whole family. The learned arm required more search than the average control, and its lossless archive cost more than restarting. [Paired results and costs](../experiments/distinction_006c/README.md)
+
+The effect on independently held-out families remains **unmeasured**. The separate future protocol requires an independent custodian, a timestamped cryptographic commitment to the hidden cohort, a frozen investigator and a publicly auditable release. [Future evaluation protocol](../experiments/distinction_006c/FUTURE_EVALUATION.md)
+
+## When should an investigator use what it learned?
 
 DISTINCTION-006B carried frozen word-trained definitions into an online installation decision and a four-input grid benchmark. On 32-task streams, deciding from past savings cost **4,716 bits**, compared with **4,652** for never installing and **4,682** for installing immediately. The proof bounds the cost of a wrong decision for every prefix. [Results and proof](../experiments/distinction_006b/README.md)
 
@@ -36,6 +42,7 @@ The census tested 49 distinct rules against 137 sets of available operators: the
 From the repository root, on Linux with Python 3.12 and GNU `sha256sum`, run
 
 ```sh
+python -m experiments.distinction_006c.reproduce
 python -m experiments.distinction_006b.replay
 python -m experiments.distinction_006a.replay
 python -m experiments.distinction_005d.reproduce

@@ -46,6 +46,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [006B · Decide when to install learned memory](experiments/distinction_006b/README.md) froze the next action before disclosing each task's answers. Its cost exceeded both static strategies at 32 tasks per stream. In the accompanying four-input development family, learned macros adapted to 932 of 960 grid rules in at least one library. Source-free controls adapted to 950. All positive repairs have local truth and all-shape certificates. A smaller base-only encoding also beat the six-bit callable encoding in total storage. [Proof and costs](experiments/distinction_006b/THEOREM.md) · [Long-term CEI acceptance standard](experiments/distinction_006b/CEI_ACCEPTANCE.md)
 
+[006C · Measure the contribution of source experience](experiments/distinction_006c/README.md) froze all responses to an eight-probe transcript before evaluation. On the public development family the learned dictionaries exceeded the four matched controls by **0.5013 percentage points** in certified repairs. The privileged oracle attained 211 repairs versus 136 for learned memory. Search, execution, installation and full description cost are reported separately. The independent-family score remains unmeasured. [Custodian and timestamp requirements](experiments/distinction_006c/FUTURE_EVALUATION.md) · [Matched comparisons and oracle](experiments/distinction_006c/evidence/development.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -65,6 +67,9 @@ python -m experiments.distinction_006a.replay
 
 # Rebuild pre-label decisions and certify four-input adaptations
 python -m experiments.distinction_006b.replay
+
+# Rebuild the matched-memory study and test the independent custody protocol
+python -m experiments.distinction_006c.reproduce
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)
