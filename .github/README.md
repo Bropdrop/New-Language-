@@ -1,6 +1,6 @@
-# VCE
+# Verified Concept Evolution (VCE)
 
-When two states look identical to a predictor but produce different outcomes, what extra measurement would let it tell them apart? VCE began with rings of binary cells and now also studies whether an investigator can retain useful definitions across tasks. A deterministic investigator can observe populations, propose a measurement and submit a predictor. A separate checker tests the contradiction, the repair and the cost of expressing it.
+VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
 [Research guide · all 20 milestones and the independent review](../RESEARCH.md)
 
@@ -9,6 +9,12 @@ When two states look identical to a predictor but produce different outcomes, wh
 DISTINCTION-007C followed 32 development streams for 512 targets each. Using feedback from completed, certified tasks, the learner switched to a policy with lower expected query cost in **97 of 97** changes where its previous specialist had become stale. The median delay was 15 tasks. All 131,072 target releases across eight comparison arms passed independent certification. [Workload and certificates](../experiments/distinction_007c/README.md)
 
 With source queries, storage, computation and switching charged, the governor used **15,495,673 ticks**, versus 17,666,405 for learning once at launch and 16,832,299 for the label-free mixture. Eager updating was 6,628 ticks cheaper than the governor, and the mixture won on rapidly changing streams. These outcomes concern a fixed tariff and one public development family. [Paired costs and limits](../experiments/distinction_007c/evidence/report.json)
+
+Reproduce the verified 007C checkpoint from the repository root with Python 3.12 on Linux. The replay regenerates the recorded decisions and checks the releases and costs. [Merged experiment (PR #21)](https://github.com/Bropdrop/VCE/pull/21) · [Verification on main](https://github.com/Bropdrop/VCE/actions/runs/47280582259)
+
+```sh
+python -m experiments.distinction_007c.replay
+```
 
 ## When can an investigator certify a rule early?
 
@@ -62,7 +68,6 @@ The census tested 49 distinct rules against 137 sets of available operators: the
 From the repository root, on Linux with Python 3.12 and GNU `sha256sum`, run
 
 ```sh
-python -m experiments.distinction_007c.replay
 python -m experiments.distinction_007b.replay
 python -m experiments.distinction_007a.replay
 python -m experiments.distinction_006c.reproduce
