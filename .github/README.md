@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 31 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 32 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can the learner choose what to remember?
+## Latest result · Can the learner discover what machinery a task needs?
+
+DISTINCTION-010B gave the investigator local editing instructions and word labels. It wrote different programs for nested pairs, equal counts and repeated packets. In the packet task it assigned a spare symbol the meaning of a completed pair. All 23,877 descriptions without that symbol failed under the same two-rule budget. The programs earned all-length certificates on **12/12** fresh assignments, including four that needed a supplementary reachability proof. [Programs, proof and failed primary condition](../experiments/distinction_010b/README.md)
+
+The parity control reversed the comparison: the entire rewrite grammar failed and a two-state automaton succeeded. On longer concatenation inputs the learned programs solved 12/12 complete profiles; a source-free prior solved 1/12. A source-assisted baseline supplied with the family catalogue also solved 12/12 at a lower cost. The rewrite substrate and development families were supplied. [Reuse and invoices](../experiments/distinction_010b/README.md#did-reuse-pay-for-construction)
+
+## Can the learner choose what to remember?
 
 DISTINCTION-010A let the learner decide which of eight objects could share a code. On all twelve fresh tasks it found a contradiction in the starting representation and certified the smallest number of classes needed to preserve all observed responses. The learned codes solved **48/48** route and assignment batches that kept the source relation and **4/24** when it was independently redrawn. [Source example and transfer breakdown](../experiments/distinction_010a/README.md)
 

@@ -1,0 +1,32 @@
+{
+  "milestone": "DISTINCTION-010B",
+  "fresh_assignments": 12,
+  "distinct_observed_fresh_languages": 11,
+  "observed_count_collisions": 8,
+  "primary_fresh_all_length_certificates": 8,
+  "supplemental_fresh_all_length_certificates": 4,
+  "fresh_verified_reserved": 258048,
+  "wrong_fresh_reserved": 0,
+  "unassisted_profile_results": {
+    "catalogue_fit": 12,
+    "dfa": 0,
+    "permuted": 0,
+    "raw": 0,
+    "rewrite": 12,
+    "source_free": 1
+  },
+  "bounded_exclusion": "no four-symbol program in 23877 descriptions fits any packet assignment",
+  "retained_failures": [
+    "all-irreducible condition on four packets",
+    "no rewrite fit for parity",
+    "no two-state fit for twelve fresh assignments"
+  ],
+  "scope": "task-specific mechanism construction in supplied terminating rewrite calculus",
+  "unestablished": [
+    "autonomous substrate invention",
+    "independently withheld-family transfer",
+    "general speed advantage"
+  ],
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
