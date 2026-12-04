@@ -1,0 +1,137 @@
+{
+  "corrupt_response": {
+    "reason": "false label or query schedule",
+    "status": "rejected"
+  },
+  "deleted_boundary": {
+    "unresolved": 10
+  },
+  "eight_query_threshold": {
+    "completions": [
+      61160,
+      65512
+    ],
+    "observations": [
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "status": "provisional"
+  },
+  "fabricated_release": {
+    "reason": "uncertified release",
+    "status": "rejected"
+  },
+  "indistinguishable_outside_contract": {
+    "alternative": 65470,
+    "flipped_input": 6,
+    "monotone_table": 65534,
+    "observations": [
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "raw_status": "provisional"
+  },
+  "invalid_program_literal": {
+    "reason": "invalid positive conjunction",
+    "status": "rejected"
+  },
+  "membership_claim_on_external_oracle": {
+    "reason": "restricted broker requires a validated positive program",
+    "status": "rejected"
+  },
+  "missing_comparator_task": {
+    "reason": "target session coverage",
+    "status": "rejected"
+  },
+  "observed_order_reversal": {
+    "reason": "contradictory transcript",
+    "status": "rejected"
+  },
+  "over_budget": {
+    "reason": "invalid budget",
+    "status": "rejected"
+  },
+  "premature_leaf": {
+    "reason": "frozen query policy",
+    "status": "rejected"
+  },
+  "unearned_source_memory": {
+    "reason": "unearned memory",
+    "status": "rejected"
+  },
+  "unrestricted_budget_0_8_15_16": [
+    "provisional",
+    "provisional",
+    "provisional",
+    "exact_unrestricted"
+  ],
+  "zero_target_weight": {
+    "exact_release": 32896,
+    "observations": [
+      6,
+      15,
+      10,
+      22,
+      12,
+      24,
+      26,
+      28
+    ]
+  }
+}

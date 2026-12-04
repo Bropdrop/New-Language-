@@ -1,0 +1,33 @@
+{
+  "milestone": "DISTINCTION-007B",
+  "contracts": {
+    "unrestricted": {
+      "status": "proved_and_api_checked",
+      "necessary_distinct_observations": 16,
+      "raw_rules_checked": 65536
+    },
+    "positive_dnf": {
+      "status": "proved_and_independently_enumerated",
+      "family_size": 168,
+      "minimax_worst_depth": 10,
+      "certified_by_8_under_minimax": 142,
+      "ambiguous_by_8_under_minimax": 26
+    }
+  },
+  "experience": {
+    "status": "fewer_target_queries_on_structured_development_workload",
+    "episodes": 8,
+    "learned_minus_matched_target_queries": -947,
+    "learned_minus_label_free_mixture_target_queries": -499,
+    "learned_minus_mixture_including_training": 473,
+    "total_cost_advantage_at_tested_horizon": "unsupported_against_mixture",
+    "incorrect_context_choices": 1
+  },
+  "independent_transfer": {
+    "status": "unmeasured",
+    "eligible_families": 0
+  },
+  "new_primitives": 0,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

@@ -1,0 +1,521 @@
+{
+  "experience": {
+    "correct_contexts": 7,
+    "distinct_sampled_targets": 58,
+    "end_to_end_queries": {
+      "learned": 3877,
+      "matched": 4824,
+      "minimax": 4096,
+      "mixture": 3404,
+      "oracle": 2905,
+      "uniform": 3678
+    },
+    "episodes": [
+      {
+        "distinct_draws": 26,
+        "episode": 0,
+        "expected_per_task": {
+          "learned": "491803/81619",
+          "matched": "501595/81619",
+          "minimax": "687372/81619",
+          "mixture": "514928/81619",
+          "oracle": "491803/81619",
+          "uniform": "588497/81619"
+        },
+        "matched_memory": 7,
+        "memory": 5,
+        "regime": 5,
+        "source_queries": 122,
+        "target_queries": {
+          "learned": 385,
+          "matched": 389,
+          "minimax": 540,
+          "mixture": 394,
+          "oracle": 385,
+          "uniform": 459
+        }
+      },
+      {
+        "distinct_draws": 22,
+        "episode": 1,
+        "expected_per_task": {
+          "learned": "491803/81619",
+          "matched": "499867/81619",
+          "minimax": "690636/81619",
+          "mixture": "528944/81619",
+          "oracle": "491803/81619",
+          "uniform": "604049/81619"
+        },
+        "matched_memory": 6,
+        "memory": 7,
+        "regime": 7,
+        "source_queries": 123,
+        "target_queries": {
+          "learned": 401,
+          "matched": 409,
+          "minimax": 545,
+          "mixture": 435,
+          "oracle": 401,
+          "uniform": 495
+        }
+      },
+      {
+        "distinct_draws": 26,
+        "episode": 2,
+        "expected_per_task": {
+          "learned": "491803/81619",
+          "matched": "684151/81619",
+          "minimax": "690444/81619",
+          "mixture": "508784/81619",
+          "oracle": "491803/81619",
+          "uniform": "602321/81619"
+        },
+        "matched_memory": 0,
+        "memory": 6,
+        "regime": 6,
+        "source_queries": 126,
+        "target_queries": {
+          "learned": 392,
+          "matched": 532,
+          "minimax": 529,
+          "mixture": 400,
+          "oracle": 392,
+          "uniform": 459
+        }
+      },
+      {
+        "distinct_draws": 24,
+        "episode": 3,
+        "expected_per_task": {
+          "learned": "3799/709",
+          "matched": "5503/709",
+          "minimax": "5772/709",
+          "mixture": "5018/709",
+          "oracle": "3799/709",
+          "uniform": "4994/709"
+        },
+        "matched_memory": 7,
+        "memory": 0,
+        "regime": 0,
+        "source_queries": 120,
+        "target_queries": {
+          "learned": 314,
+          "matched": 482,
+          "minimax": 513,
+          "mixture": 439,
+          "oracle": 314,
+          "uniform": 441
+        }
+      },
+      {
+        "distinct_draws": 22,
+        "episode": 4,
+        "expected_per_task": {
+          "learned": "506011/81619",
+          "matched": "680215/81619",
+          "minimax": "673356/81619",
+          "mixture": "530288/81619",
+          "oracle": "491803/81619",
+          "uniform": "590225/81619"
+        },
+        "matched_memory": 2,
+        "memory": 7,
+        "regime": 4,
+        "source_queries": 124,
+        "target_queries": {
+          "learned": 388,
+          "matched": 527,
+          "minimax": 532,
+          "mixture": 413,
+          "oracle": 388,
+          "uniform": 452
+        }
+      },
+      {
+        "distinct_draws": 27,
+        "episode": 5,
+        "expected_per_task": {
+          "learned": "3799/709",
+          "matched": "5785/709",
+          "minimax": "5451/709",
+          "mixture": "5060/709",
+          "oracle": "3799/709",
+          "uniform": "5213/709"
+        },
+        "matched_memory": 1,
+        "memory": 2,
+        "regime": 2,
+        "source_queries": 124,
+        "target_queries": {
+          "learned": 359,
+          "matched": 507,
+          "minimax": 492,
+          "mixture": 473,
+          "oracle": 359,
+          "uniform": 464
+        }
+      },
+      {
+        "distinct_draws": 26,
+        "episode": 6,
+        "expected_per_task": {
+          "learned": "3799/709",
+          "matched": "5815/709",
+          "minimax": "5505/709",
+          "mixture": "4922/709",
+          "oracle": "3799/709",
+          "uniform": "5255/709"
+        },
+        "matched_memory": 3,
+        "memory": 1,
+        "regime": 1,
+        "source_queries": 121,
+        "target_queries": {
+          "learned": 339,
+          "matched": 519,
+          "minimax": 490,
+          "mixture": 440,
+          "oracle": 339,
+          "uniform": 468
+        }
+      },
+      {
+        "distinct_draws": 24,
+        "episode": 7,
+        "expected_per_task": {
+          "learned": "3799/709",
+          "matched": "5539/709",
+          "minimax": "5100/709",
+          "mixture": "4685/709",
+          "oracle": "3799/709",
+          "uniform": "4844/709"
+        },
+        "matched_memory": 5,
+        "memory": 3,
+        "regime": 3,
+        "source_queries": 112,
+        "target_queries": {
+          "learned": 327,
+          "matched": 487,
+          "minimax": 455,
+          "mixture": 410,
+          "oracle": 327,
+          "uniform": 440
+        }
+      }
+    ],
+    "expected_per_task": {
+      "learned": "330638638/57867871",
+      "matched": "1762694725/231471484",
+      "minimax": "931380351/115735742",
+      "mixture": "3083477311/462942968",
+      "oracle": "329379454/57867871",
+      "uniform": "1674192821/231471484"
+    },
+    "occurrences_per_arm": 512,
+    "paired_vs_learned": {
+      "matched": {
+        "equal": 134,
+        "fewer": 326,
+        "more": 52
+      },
+      "mixture": {
+        "equal": 155,
+        "fewer": 301,
+        "more": 56
+      }
+    },
+    "query_break_even_targets_per_episode": 129,
+    "sampled_tasks": 512,
+    "source_queries": 972,
+    "target_queries": {
+      "learned": 2905,
+      "matched": 3852,
+      "minimax": 4096,
+      "mixture": 3404,
+      "oracle": 2905,
+      "uniform": 3678
+    }
+  },
+  "independent_transfer": {
+    "eligible_families": 0,
+    "status": "unmeasured"
+  },
+  "reliability": {
+    "boundary_minimum_histogram": {
+      "1": 2,
+      "2": 4,
+      "3": 12,
+      "4": 32,
+      "5": 46,
+      "6": 22,
+      "7": 32,
+      "8": 16,
+      "10": 2
+    },
+    "checked_leaves": 1848,
+    "distinct_trees": 11,
+    "orbits": 17,
+    "policy_census": {
+      "0": {
+        "ambiguous_at_eight": 90,
+        "certified_by_eight": 78,
+        "depth_histogram": {
+          "2": 1,
+          "4": 1,
+          "5": 3,
+          "6": 11,
+          "7": 17,
+          "8": 45,
+          "9": 38,
+          "10": 30,
+          "11": 18,
+          "12": 4
+        }
+      },
+      "1": {
+        "ambiguous_at_eight": 90,
+        "certified_by_eight": 78,
+        "depth_histogram": {
+          "2": 1,
+          "4": 1,
+          "5": 3,
+          "6": 11,
+          "7": 17,
+          "8": 45,
+          "9": 38,
+          "10": 30,
+          "11": 18,
+          "12": 4
+        }
+      },
+      "2": {
+        "ambiguous_at_eight": 90,
+        "certified_by_eight": 78,
+        "depth_histogram": {
+          "2": 1,
+          "4": 1,
+          "5": 3,
+          "6": 11,
+          "7": 17,
+          "8": 45,
+          "9": 37,
+          "10": 33,
+          "11": 16,
+          "12": 4
+        }
+      },
+      "3": {
+        "ambiguous_at_eight": 89,
+        "certified_by_eight": 79,
+        "depth_histogram": {
+          "2": 1,
+          "5": 6,
+          "6": 9,
+          "7": 17,
+          "8": 46,
+          "9": 36,
+          "10": 28,
+          "11": 23,
+          "12": 2
+        }
+      },
+      "4": {
+        "ambiguous_at_eight": 118,
+        "certified_by_eight": 50,
+        "depth_histogram": {
+          "3": 1,
+          "4": 1,
+          "5": 10,
+          "6": 15,
+          "7": 19,
+          "8": 4,
+          "9": 23,
+          "10": 34,
+          "11": 40,
+          "12": 12,
+          "13": 7,
+          "14": 2
+        }
+      },
+      "5": {
+        "ambiguous_at_eight": 118,
+        "certified_by_eight": 50,
+        "depth_histogram": {
+          "3": 1,
+          "4": 1,
+          "5": 11,
+          "6": 12,
+          "7": 23,
+          "8": 2,
+          "9": 16,
+          "10": 39,
+          "11": 42,
+          "12": 12,
+          "13": 7,
+          "14": 2
+        }
+      },
+      "6": {
+        "ambiguous_at_eight": 117,
+        "certified_by_eight": 51,
+        "depth_histogram": {
+          "3": 1,
+          "4": 1,
+          "5": 11,
+          "6": 12,
+          "7": 23,
+          "8": 3,
+          "9": 15,
+          "10": 35,
+          "11": 46,
+          "12": 12,
+          "13": 7,
+          "14": 2
+        }
+      },
+      "7": {
+        "ambiguous_at_eight": 117,
+        "certified_by_eight": 51,
+        "depth_histogram": {
+          "3": 1,
+          "4": 1,
+          "5": 11,
+          "6": 12,
+          "7": 23,
+          "8": 3,
+          "9": 14,
+          "10": 38,
+          "11": 44,
+          "12": 12,
+          "13": 7,
+          "14": 2
+        }
+      },
+      "minimax": {
+        "ambiguous_at_eight": 26,
+        "certified_by_eight": 142,
+        "depth_histogram": {
+          "6": 14,
+          "7": 60,
+          "8": 68,
+          "9": 22,
+          "10": 4
+        }
+      },
+      "mixture": {
+        "ambiguous_at_eight": 102,
+        "certified_by_eight": 66,
+        "depth_histogram": {
+          "4": 3,
+          "5": 10,
+          "6": 8,
+          "7": 25,
+          "8": 20,
+          "9": 25,
+          "10": 33,
+          "11": 40,
+          "12": 4
+        }
+      },
+      "uniform": {
+        "ambiguous_at_eight": 61,
+        "certified_by_eight": 107,
+        "depth_histogram": {
+          "5": 4,
+          "6": 21,
+          "7": 38,
+          "8": 44,
+          "9": 23,
+          "10": 30,
+          "11": 8
+        }
+      }
+    },
+    "source": 108,
+    "tables": 168,
+    "target": 60
+  },
+  "work": {
+    "audit_census_prediction_bits": 29568,
+    "audit_closure_dp_totals": {
+      "candidate_inputs": 1304688,
+      "informative_splits": 400884,
+      "states": 83391
+    },
+    "audit_full_table_membership_tests": 65536,
+    "audit_sample_and_source_observations": 21812,
+    "broker_conjunction_tests": {
+      "learned": 5727,
+      "matched": 7016,
+      "minimax": 7647,
+      "mixture": 6424,
+      "oracle": 5731,
+      "source": 1830,
+      "uniform": 6926
+    },
+    "experimental_model_calls": 0,
+    "learner_closure_position_tests": 348992,
+    "packed_shape_and_input_bits_per_policy": 1003,
+    "paid_inference_calls": 0,
+    "planning_totals": {
+      "candidate_inputs": 1304688,
+      "informative_splits": 400884,
+      "states": 83391
+    },
+    "predictor_bits_per_release": 16,
+    "preorder_wire_bytes_per_policy": 335,
+    "retained_index_bits_per_episode": 3,
+    "sample_trace_bits_per_query_fixed_width": 5,
+    "sampled_arm_queries": 20840,
+    "sampled_arm_sessions": 3072,
+    "selector_likelihood_factors": 1024,
+    "separate_policy_builds": 11,
+    "source_queries": 972,
+    "source_sessions": 128,
+    "standalone_archive_bits": {
+      "learned": {
+        "final_tables": 10240,
+        "installed_choices": 24,
+        "labelled_traces": 19385,
+        "policy_bank": 9027,
+        "total": 38676
+      },
+      "matched": {
+        "final_tables": 10240,
+        "installed_choices": 24,
+        "labelled_traces": 24120,
+        "policy_bank": 9027,
+        "total": 43411
+      },
+      "minimax": {
+        "final_tables": 8192,
+        "installed_choices": 0,
+        "labelled_traces": 20480,
+        "policy_bank": 1003,
+        "total": 29675
+      },
+      "mixture": {
+        "final_tables": 8192,
+        "installed_choices": 0,
+        "labelled_traces": 17020,
+        "policy_bank": 1003,
+        "total": 26215
+      },
+      "oracle": {
+        "final_tables": 8192,
+        "installed_choices": 24,
+        "labelled_traces": 14525,
+        "policy_bank": 8024,
+        "total": 30765
+      },
+      "uniform": {
+        "final_tables": 8192,
+        "installed_choices": 0,
+        "labelled_traces": 18390,
+        "policy_bank": 1003,
+        "total": 27585
+      }
+    }
+  }
+}

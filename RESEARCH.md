@@ -52,6 +52,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [007A · Autonomous observation and measurement learning](experiments/distinction_007a/README.md) contrasts targeted representation tests with fixed and disagreement-only queries. At eight observations the three learned-memory variants produced 463, 136 and 235 repairs respectively on the same 7,680 comparisons. An independent verifier checked every conditional policy branch and the entire public four-input function domain. The portable investigator can be driven one answer at a time. The [verified deployment mode](experiments/distinction_007a/deployment/README.md) adds counterexample-driven synthesis of branching programs and requires complete evidence for exact release. The [same-budget memory test](experiments/distinction_007a/calibration/README.md) froze calibrated choices before scoring equivalence-class-disjoint tasks. It retains both the advantage over matched controls and the loss to a coverage-based choice. All studies are development evidence.
 
+[007B · Certify restricted rules and isolate the value of experience](experiments/distinction_007b/README.md) proves a sharp ten-observation worst-case bound for four-input monotone rules under a program-backed contract. Every unrestricted table still needs sixteen observations. Relevant source experience saved 499 target observations against the optimal label-free workload mixture across 512 paired tasks. It cost 972 source observations. Independent-family transfer remains unmeasured. [Certificates](experiments/distinction_007b/THEOREM.md) · [Causal comparison](experiments/distinction_007b/evidence/report.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -77,6 +79,9 @@ python -m experiments.distinction_006c.reproduce
 
 # Rebuild the active learner and independently verify both correction tests
 python -m experiments.distinction_007a.replay
+
+# Rebuild and certify conditional releases and the paired source-cost comparison
+python -m experiments.distinction_007b.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)

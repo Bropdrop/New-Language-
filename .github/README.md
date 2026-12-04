@@ -2,9 +2,17 @@
 
 When two states look identical to a predictor but produce different outcomes, what extra measurement would let it tell them apart? VCE began with rings of binary cells and now also studies whether an investigator can retain useful definitions across tasks. A deterministic investigator can observe populations, propose a measurement and submit a predictor. A separate checker tests the contradiction, the repair and the cost of expressing it.
 
-[Research guide · all 18 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 19 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can the learner decide what to ask and when to trust its answer?
+## Latest result · When can an investigator certify a rule early?
+
+**Reliability.** An unrestricted four-input truth table still requires sixteen observations. For a rule built from positive AND and OR, ten observations suffice in the worst case and some rules require all ten. The minimax policy certified 142 of the 168 monotone rules by observation eight. It returned two compatible completions whenever the evidence was incomplete. [Proof and census](../experiments/distinction_007b/THEOREM.md)
+
+**Causal learning value.** Across 512 paired development tasks, a policy chosen from source experience used **2,905 target observations**, versus 3,852 for matched memory and 3,404 for the optimal label-free mixture. Acquiring the experience cost 972 extra observations. The learned arm therefore used **473 more observations overall** than the mixture at the tested horizon. [Experiment and costs](../experiments/distinction_007b/README.md)
+
+**Independent transfer.** Zero independently custodied families have been evaluated. A separate protocol specifies the design freeze, timestamped commitment and auditable release needed to measure this endpoint. [Independent evaluation protocol](../experiments/distinction_006c/FUTURE_EVALUATION.md)
+
+## Can the learner decide what to ask and when to trust its answer?
 
 DISTINCTION-007A lets the investigator choose observations, revise its measurements when contradicted, and exhibit competing programs when the data leave alternatives. On 960 public grid rules evaluated at eight source checkpoints, it obtained **463 certified repairs with eight queries**, up from **136** with fixed queries. Four matched control memories averaged **490.5** with the same adaptive policy. [Active learner and complete finite audit](../experiments/distinction_007a/README.md)
 
@@ -48,6 +56,7 @@ The census tested 49 distinct rules against 137 sets of available operators: the
 From the repository root, on Linux with Python 3.12 and GNU `sha256sum`, run
 
 ```sh
+python -m experiments.distinction_007b.replay
 python -m experiments.distinction_007a.replay
 python -m experiments.distinction_006c.reproduce
 python -m experiments.distinction_006b.replay
