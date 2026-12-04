@@ -1,0 +1,54 @@
+{
+  "seed": "a1c5b48f8361765a1d30e58bcdd11a8c3828e6a634b23a8c7dc456193a76a694",
+  "salt": "0a8e0ed407a7403c22b3354e6a238305d5b66133eb5c00587a61f30f78fb46c9",
+  "tables": [
+    1448432982,
+    2859100842,
+    4008438766,
+    2523502230,
+    346476759,
+    1576383708,
+    975467687,
+    3385426635
+  ],
+  "draws": [
+    [
+      1448432982,
+      true
+    ],
+    [
+      2859100842,
+      true
+    ],
+    [
+      4008438766,
+      true
+    ],
+    [
+      2523502230,
+      true
+    ],
+    [
+      346476759,
+      true
+    ],
+    [
+      1576383708,
+      true
+    ],
+    [
+      975467687,
+      true
+    ],
+    [
+      3385426635,
+      true
+    ]
+  ],
+  "status": "allocated",
+  "protocol_sha256": "55bb94ce3c610f790d54f23ef666ea593966548c6d5201b7137c12ea22436e7b",
+  "master": "1c70d04ba834e80693ed37021aca830e44bfbeb0e3b746cd64644a3ce1ebe1dc",
+  "rejected": [],
+  "confirm_source": "28463e9c97ab61a780b8f64a83a1e5461a453e27429e2634e876702c8be122cd",
+  "confirm_protocol": "0b2faf951c49e2c234b509ff835e2f864daa4dbdc62f2ab0c14373ec60d9c5b8"
+}

@@ -1,0 +1,48 @@
+{
+  "milestone": "DISTINCTION-005C",
+  "starting_main": "ed14e2b25da820f728774b862b5ee55bf3d9cb90",
+  "preserved_files": 292,
+  "units_per_cohort": {"structured_tables": 4, "uniform_tables": 4},
+  "initial": {
+    "diagnosed": 8,
+    "operators_selected": 0,
+    "structured_extended_40_certified_repairs": 4,
+    "uniform_extended_40_certified_impossibilities": 1,
+    "uniform_extended_40_unresolved": 3,
+    "base_256_certified_repairs": 5,
+    "base_256_unresolved": 3
+  },
+  "fresh_confirmation": {
+    "diagnosed": 8,
+    "spacing_policy_registrations": 0,
+    "rank_policy_registrations": 3,
+    "selected_binary_tables": [14, 8, 13],
+    "structured_base_40_certified_impossibilities": 3,
+    "structured_base_40_unresolved": 1,
+    "structured_extended_40_certified_repairs": 4,
+    "uniform_base_40_certified_impossibilities": 4,
+    "uniform_extended_40_certified_impossibilities": 4,
+    "uniform_base_256_certified_repairs": 1,
+    "uniform_base_256_unresolved": 3
+  },
+  "certification": {
+    "registry_path_pairs_per_projection": 1397511,
+    "positive_ring_lengths": "All, by grouped polynomial comparison for each of the 24 distinct world/predictor entries.",
+    "horizon": 1,
+    "finite_executable_predictions": 3145680,
+    "reserved_predictions": 2260944,
+    "unique_world_state_observations": 14352,
+    "experimental_model_calls": 0,
+    "paid_inference_calls": 0
+  },
+  "cost_scope": "Complete wire prices, per-world discovery counters, independent registry and predictor checking, charged implementation mechanism and host-specific cold CPU estimates.",
+  "limitations": [
+    "The structured distribution contains compact extended programs by construction.",
+    "The 40-bit exclusion is sufficient. A matched projected direction with no successful synthesis is unresolved.",
+    "Minimum wire lengths and uniqueness of the selected operators remain open.",
+    "There is no impossibility theorem at 256 bits here.",
+    "The second cohort was motivated by the first. Its results do not update first-cohort scores.",
+    "The generic operator dispatcher was already installed. Human implementation and audit labor was not measured.",
+    "General efficiency, blinded investigator performance, autonomous grammar invention and cross-family transfer remain unestablished."
+  ]
+}
