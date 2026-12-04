@@ -1,0 +1,40 @@
+{
+  "milestone": "DISTINCTION-007E",
+  "fresh_sites": 6,
+  "fresh_streams": 192,
+  "fresh_paired_tasks": 98304,
+  "ordinary": {
+    "admitted": 0,
+    "abstained": 6,
+    "cheaper_backend_choices": 6,
+    "gate_minus_eager_ticks": 970818,
+    "gate_minus_always_ticks": -1479083,
+    "cheaper_than_eager": false
+  },
+  "high_install_price": {
+    "admitted": 4,
+    "abstained": 2,
+    "cheaper_backend_choices": 5,
+    "missed_profitable_purchases": 1,
+    "gate_minus_eager_ticks": -1353990,
+    "gate_minus_always_ticks": 1211917,
+    "gate_minus_rotated_history_ticks": -1537830,
+    "gate_minus_label_free_price_rule_ticks": 1206487
+  },
+  "reliability": {
+    "anchor_releases": 196608,
+    "gated_releases": 196608,
+    "incorrect_releases": 0,
+    "contract": "canonical monotone positive programs"
+  },
+  "costs": {
+    "gate_ticks_per_site_including_provisioning": 161803,
+    "historical_increment_if_purchased": 48504194,
+    "queries_in_that_acquisition": 302587,
+    "new_dedicated_source_queries": 0
+  },
+  "independently_held_out_families": 0,
+  "new_operators": 0,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

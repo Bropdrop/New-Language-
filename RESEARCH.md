@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks whether a learner can fit its own threshold for replacing stale memory and earn back the cost of fitting it. [007D results and limitations](experiments/distinction_007d/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks whether verified past costs justify purchasing additional learning at all. [007E decisions and limits](experiments/distinction_007e/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -58,6 +58,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [007D · Learn when to update](experiments/distinction_007d/README.md) compares thresholds learned from completed certificates with eager updating. Adaptive thresholds changed 214 times and saved 30,017 operating ticks on the primary cohort, but raised the fully charged cost by 402,169 ticks. The primary volatile test also failed. All releases passed; a written eager-relative excess-cost bound holds under the common-stream and tariff assumptions. [Proof](experiments/distinction_007d/THEOREM.md) · [Costs and controls](experiments/distinction_007d/evidence/report.json)
 
+[007E · Decide whether to pay for additional learning](experiments/distinction_007e/README.md) compares a one-time admission decision with unchanged eager and always-active deployments. Six correct abstentions at the original price still cost 970,818 ticks more than eager. At a higher installation price the gate beat eager, but the label-free price rule and always activating were cheaper. [Frozen protocol](experiments/distinction_007e/PROTOCOL.md) · [Acquisition-inclusive invoices](experiments/distinction_007e/evidence/report.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -92,6 +94,9 @@ python -m experiments.distinction_007c.replay
 
 # Refit thresholds and independently verify costs, bounded excess and releases
 python -m experiments.distinction_007d.replay
+
+# Rebuild verified cost receipts and check priced admissions and abstentions
+python -m experiments.distinction_007e.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)
