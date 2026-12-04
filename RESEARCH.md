@@ -1,0 +1,60 @@
+# VCE research guide
+
+The DISTINCTION series asks three questions. Can observations prove that a representation loses information? Can an investigator construct a measurement that repairs prediction? Under a fixed expression budget, can it prove which operators the repair requires?
+
+A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
+
+## Finding and repairing information loss
+
+| Milestone | Verified result |
+|---|---|
+| [001 · Supplied-grammar pilot](THEORY.txt) | A known homometric pair has equal population and pair statistics but yields 4 and 8 ones after three updates. A parity count repairs prediction. The work saving from retaining counterexamples was effectively zero; the nonlinear control exhausted all 128 single-parity templates. [Research note](Missing_Distinction_Research_Note.pdf) · [Attribution](sources.json) |
+| [002A · An author-supplied extension](experiments/distinction_002a/README.md) | Counting consecutive triples separates an eight-cell pair. An independent verifier checked the supplied one-step repair on all 131,070 states of lengths 1–16. |
+| [002B · A second extension](experiments/distinction_002b/README.md) | Two six-cell states agree even after the triple count is added. A derived signed count of local patterns repairs prediction after two updates, with zero errors on the same 131,070-state domain. |
+
+## Learning from observations
+
+| Milestone | Verified result |
+|---|---|
+| [003A · Rule-withheld pilot](experiments/distinction_003a/README.md) | Each query strategy produced **4/4 exact fresh predictors and 0/4 investigator-certified extensions**. The independent review found that the pairs chosen by the guided policy had identical four-cell pattern counts, so no four-input rule could distinguish them by one-step population. [Review and replay](reviews/distinction_003a_2026-12-02/README.md) |
+| [003B · Witness reachability](experiments/distinction_003b/README.md) | Selecting pairs by differences in public measurements earned certificates on **5/8** fresh worlds at length 12 and **7/8** at length 13 under each seed. All 160 submissions, including controls, predicted exactly. |
+| [003C · Complete diagnosis](experiments/distinction_003c/README.md) | Under a shared linear coefficient assumption, checking pairs whose feature differences span all possible differences detects every representation failure in the domain. For a fixed four-input table, six length-14 observations suffice to diagnose one-step population loss at any positive initial ring length. |
+| [003D · Complete prediction](experiments/distinction_003d/README.md) | Nine observations suffice to identify the all-length one-step population predictor for any of the 65,536 four-input rules. Two tables agree on the first eight queries of this schedule but require different predictors. Global query optimality remains open. |
+
+## Extending the diagnosis to five inputs
+
+| Milestone | Verified result |
+|---|---|
+| [004A · Challenge the inherited representation](experiments/distinction_004a/README.md) | With a supplied vocabulary of five-cell patterns, the investigator observed a contradiction and repaired prediction in **8/8 fresh worlds**. The three controls all admitted inherited-only predictors. |
+| [004B · Make a negative diagnosis conclusive](experiments/distinction_004b/README.md) | Five-input AND passes every length-14 comparison yet has a witness at length 15. Twelve public population observations decide whether the inherited representation loses information anywhere for a fixed five-input rule. |
+| [004C · Diagnose and identify the repair](experiments/distinction_004c/README.md) | Five further observations bring the total to 17 and identify the complete one-step population predictor. The coefficients apply across all positive initial lengths for the same rule. |
+
+## Selecting operators under a budget
+
+| Milestone | Verified result |
+|---|---|
+| [005A · Withhold the pattern vocabulary](experiments/distinction_005a/README.md) | Without the five-input motif list, the investigator diagnosed and repaired **8/8 fresh worlds**. All eight measurements were compositions of existing operators. |
+| [005B · Charge for a new operator](experiments/distinction_005b/README.md) | On the deliberately chosen five-input AND task, registration gave a 35-bit predictor. Every base expression needs at least 45 bits; a 243-bit base expression succeeded. Neither arm found a 40-bit repair on the four fresh tables. |
+| [005C · Select an operator on unfamiliar tasks](experiments/distinction_005c/README.md) | The first cohort selected zero operators. On a separate confirmation, better witness comparisons justified OR, AND and implication on **3/4 structured worlds**. On **4/4 uniform worlds** both 40-bit grammars were proved insufficient. Raising the base limit to 256 bits solved one of the four. |
+| [005D · Exhaust all single operators and pairs](experiments/distinction_005d/README.md) | At 40 bits, target-specific selection solved **1/49** rules with the base grammar, **25/49** with at most one operator and **41/49** with at most two. Every positive case has an all-length certificate and an independently checked minimum price. [Per-target optima](experiments/distinction_005d/evidence/worlds.csv) · [Per-registry coverage](experiments/distinction_005d/evidence/registries.csv) |
+
+In 005D, **certified impossible** means exhaustive coverage excludes every expression allowed by that budget. **Unresolved** is the outcome available when search or verification is incomplete. All 6,713 cases in the completed census were decided; deliberately capped controls exercise the unresolved outcome. The retrospective census leaves the original investigators' scores intact. [Protocol](experiments/distinction_005d/PROTOCOL.md) · [Controls](experiments/distinction_005d/evidence/controls.json) · [Claim ledger](experiments/distinction_005d/claim_ledger.json)
+
+## Replays and proposed work
+
+Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
+
+```sh
+# Verify the committed 001 pilot evidence
+python verify.py
+
+# Replay both 005C cohorts and the raised-budget comparison outcomes
+python -m experiments.distinction_005c.replay
+
+# Regenerate and independently check the 005D operator census
+python -m experiments.distinction_005d.reproduce
+```
+
+The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)
+
+GitHub displays the [current project overview](.github/README.md). The [original README](README.md) and [early roadmap](ROADMAP.md) are historical records whose bytes are checked by the experiment manifests.
