@@ -30,5 +30,20 @@
     "costlier if every site fully remeasures the image",
     "zero gross gain at ordinary tariff",
     "no independent-family evidence"
-  ]
+  ],
+  "post_freeze_transport_sensitivity": {
+    "additional_sender_source_bytes": 418,
+    "fault_controls": {
+      "bad_reply_length": "price-only fallback, 96 exact releases",
+      "empty": "price-only fallback, 96 exact releases",
+      "foreign_same_width_reply": "price-only fallback, 96 exact releases",
+      "old_larger_version": "price-only fallback, 96 exact releases",
+      "truncated": "price-only fallback, 96 exact releases"
+    },
+    "framed_shared_minus_price": -1635620,
+    "framed_shared_total": 68618615,
+    "registration_and_sender_ticks": 1309794,
+    "scope": "post-freeze paired complete-delivery sensitivity and physical fault controls",
+    "unchanged_primary_deployments": 256
+  }
 }

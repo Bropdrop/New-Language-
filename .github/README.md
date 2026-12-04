@@ -6,7 +6,7 @@ VCE studies how a learner can tell that its measurements miss information, const
 
 ## Latest result · Can many deployments share the cost of one proof?
 
-DISTINCTION-008B issued eight economic certificates for a fleet of 256 deployments. Reusing them saved **2,945,414 ticks (4.19%)** against the simple price-only rule after charging generation, verification, distribution, storage and invalidation. Reissuing the same proof at every site cost **2,795,763 ticks more than price-only**. Sharing stayed ahead from deployment 30 through 256. [Cost curve and paired comparison](../experiments/distinction_008b/README.md)
+DISTINCTION-008B issued eight economic certificates for a fleet of 256 deployments. Reusing them saved **2,945,414 ticks (4.19%)** against the simple price-only rule after charging generation, verification, distribution, storage and invalidation. Reissuing the same proof at every site cost **2,795,763 ticks more than price-only**. Sharing stayed ahead from deployment 30 through 256. A separately priced sender that handles missing or truncated packets retained 1,635,620 ticks of savings. [Cost curve and paired comparison](../experiments/distinction_008b/README.md)
 
 All gross savings came from one of the four contract types. Frequent version changes or full runtime remeasurement at each site erased the advantage. Both primary arms certified all 24,576 assigned tasks. Independently withheld-family transfer remains unmeasured. [Validity assumptions](../experiments/distinction_008b/THEOREM.md) · [Complete invoices](../experiments/distinction_008b/evidence/report.json)
 

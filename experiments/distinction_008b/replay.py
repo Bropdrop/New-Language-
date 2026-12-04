@@ -2,7 +2,7 @@
 import hashlib
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from . import controls,plot,run,verify
+from . import controls,plot,run,transport_audit,verify
 
 
 def main():
@@ -29,6 +29,7 @@ def main():
             raise ValueError("incorrect cost figure")
         (folder/"report.json").write_bytes(verify.encode(report))
         (folder/"controls.json").write_bytes(verify.encode(controls.checks(folder,report)))
+        (folder/"transport.json").write_bytes(verify.encode(transport_audit.audit(folder,report)))
         if {f.name for f in folder.iterdir()}!={f.name for f in archive.iterdir()}:
             raise ValueError("incomplete evidence")
         for path in folder.iterdir():
