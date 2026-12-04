@@ -1,0 +1,35 @@
+{
+  "milestone": "DISTINCTION-005D",
+  "starting_main": "6f59784e6909095251c3076a41972c3c86491b43",
+  "preserved_files": 332,
+  "scope": "One update at every positive binary ring length. Forty total wire bits, original scalar grammar, up to two distinct binary declarations, ten instructions and six shifts per path. Exhaustive on witnessed targets.",
+  "panel": {"declared_descriptions":74,"unique_tables":49,"tables_with_observed_full_K_failure":49},
+  "census": {
+    "available_registries":137,
+    "cells":6713,
+    "certified_possible":1160,
+    "certified_impossible":5553,
+    "unresolved":0,
+    "exact_used_possible":240,
+    "minimum_declaration_count":{"zero":1,"one":24,"two":16,"impossible_through_two":8},
+    "best_fixed_singleton_coverage":13,
+    "best_fixed_pair_coverage":20,
+    "005b_and_best_bits":35,
+    "005b_and_unique_minimum_paid_set":[8]
+  },
+  "certification": {
+    "method":"Independent raw field syntax coverage, exact scalar enumeration, modular necessary price bound matched to each exact integer cyclic-polynomial witness",
+    "finite_oracle_queries":6909,
+    "direct_small_ring_cases":122400,
+    "production_exhaustions":0,
+    "experimental_model_calls":0,
+    "paid_inference_calls":0
+  },
+  "limitations":[
+    "Strict pair necessity is established on 16 constructed tasks, conditional on the stated budget and grammar.",
+    "No claim about three operators, larger expression budgets, or repeated updates.",
+    "Earlier sampled worlds and their historical scores are preserved; these are new retrospective classifications.",
+    "The accelerated complete search uses an observed K collision. A missing collision is unresolved by this procedure.",
+    "The covered panel supplies no population success-rate estimate. Autonomous grammar invention, transfer and general speed advantage remain unestablished."
+  ]
+}

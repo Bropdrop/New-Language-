@@ -1,0 +1,50 @@
+table (hex),origins,at most 0: verdict,at most 0: minimum bits,at most 0: all cheapest paid sets,at most 1: verdict,at most 1: minimum bits,at most 1: all cheapest paid sets,at most 2: verdict,at most 2: minimum bits,at most 2: all cheapest paid sets
+80000000,005B AND / fold 7 4,certified_impossible,,[],certified_possible,35,[[8]],certified_possible,35,[[8]]
+99996666,005B sparse parity,certified_possible,25,[[]],certified_possible,25,[[]],certified_possible,25,[[]]
+9aa99a9a,005C evidence 1,certified_impossible,,[],certified_possible,35,[[2]],certified_possible,35,[[2]]
+44414144,005C evidence 2,certified_impossible,,[],certified_possible,35,[[2]],certified_possible,35,[[2]]
+69699669,005C evidence 3,certified_impossible,,[],certified_possible,35,[[11]],certified_possible,35,[[11]]
+d77d7d7d,005C evidence 4,certified_impossible,,[],certified_possible,35,[[7]],certified_possible,35,[[7]]
+f71c666f,005C evidence 5,certified_impossible,,[],certified_impossible,,[],certified_impossible,,[]
+d6a37ce5,005C evidence 6,certified_impossible,,[],certified_impossible,,[],certified_impossible,,[]
+f642dc65,005C evidence 7,certified_impossible,,[],certified_impossible,,[],certified_impossible,,[]
+f37a82a6,005C evidence 8,certified_impossible,,[],certified_impossible,,[],certified_impossible,,[]
+56555556,005C confirmation 1,certified_impossible,,[],certified_possible,35,[[14]],certified_possible,35,[[14]]
+aa6a6aaa,005C confirmation 2,certified_impossible,,[],certified_possible,35,[[8]],certified_possible,35,[[8]]
+eeebebee,005C confirmation 3,certified_impossible,,[],certified_possible,35,[[13]],certified_possible,35,[[13]]
+96699696,005C confirmation 4,certified_impossible,,[],certified_possible,35,[[2]],certified_possible,35,[[2]]
+14a6d0d7,005C confirmation 5,certified_impossible,,[],certified_impossible,,[],certified_impossible,,[]
+5df5b4dc,005C confirmation 6,certified_impossible,,[],certified_impossible,,[],certified_impossible,,[]
+3a2474a7,005C confirmation 7,certified_impossible,,[],certified_impossible,,[],certified_impossible,,[]
+c9c982cb,005C confirmation 8,certified_impossible,,[],certified_impossible,,[],certified_impossible,,[]
+11111110,fold 1 2 / fold 14 1,certified_impossible,,[],certified_possible,39,"[[1],[2],[13],[14]]",certified_possible,39,"[[1],[2],[13],[14],[1,2],[1,13],[1,14],[2,14]]"
+a8a8a888,fold 1 4 / fold 14 8,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[1,4],[8,14]]"
+ffffffdf,fold 1 7 / fold 14 11,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[1,7],[11,14]]"
+22222202,fold 1 8 / fold 14 4,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[1,8],[4,14]]"
+75757555,fold 1 11 / fold 14 7,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[1,11],[7,14]]"
+fffffffe,fold 1 13,certified_impossible,,[],certified_possible,35,[[14]],certified_possible,35,[[14]]
+abababaa,fold 1 14 / fold 14 13,certified_impossible,,[],certified_possible,39,"[[1],[2],[13],[14]]",certified_possible,39,"[[1],[2],[13],[14],[1,13],[1,14],[2,14],[13,14]]"
+54555454,fold 2 1 / fold 13 2,certified_impossible,,[],certified_possible,39,"[[1],[2],[13],[14]]",certified_possible,39,"[[1],[2],[13],[14],[1,2],[1,13],[2,13],[2,14]]"
+8aaa8a8a,fold 2 4 / fold 13 8,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[2,4],[8,13]]"
+ddfddddd,fold 2 7 / fold 13 11,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[2,7],[11,13]]"
+00200000,fold 2 8 / fold 13 4,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[2,8],[4,13]]"
+57775757,fold 2 11 / fold 13 7,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[2,11],[7,13]]"
+eeefeeee,fold 2 13 / fold 13 14,certified_impossible,,[],certified_possible,39,"[[1],[2],[13],[14]]",certified_possible,39,"[[1],[2],[13],[14],[1,13],[2,13],[2,14],[13,14]]"
+babbbaba,fold 2 14,certified_impossible,,[],certified_possible,35,[[13]],certified_possible,35,[[13]]
+15151115,fold 4 1 / fold 11 2,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[1,4],[2,11]]"
+44444044,fold 4 2 / fold 11 1,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[1,11],[2,4]]"
+ffff7fff,fold 4 7,certified_impossible,,[],certified_possible,35,[[11]],certified_possible,35,[[11]]
+88880888,fold 4 8 / fold 11 4,certified_impossible,,[],certified_possible,39,"[[4],[8]]",certified_possible,39,"[[4],[8],[4,7],[4,8],[4,11],[8,11]]"
+d5d555d5,fold 4 11 / fold 11 7,certified_impossible,,[],certified_possible,39,"[[7],[11]]",certified_possible,39,"[[7],[11],[4,7],[4,11],[7,11],[8,11]]"
+fffffbff,fold 4 13 / fold 11 14,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[4,13],[11,14]]"
+aeaeaaae,fold 4 14 / fold 11 13,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[4,14],[11,13]]"
+04000000,fold 7 1 / fold 8 2,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[1,7],[2,8]]"
+55515151,fold 7 2 / fold 8 1,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[1,8],[2,7]]"
+aa2a2a2a,fold 7 8 / fold 8 4,certified_impossible,,[],certified_possible,39,"[[4],[8]]",certified_possible,39,"[[4],[8],[4,7],[4,8],[7,8],[8,11]]"
+f7777777,fold 7 11 / fold 8 7,certified_impossible,,[],certified_possible,39,"[[7],[11]]",certified_possible,39,"[[7],[11],[4,7],[7,8],[7,11],[8,11]]"
+eeeaeaea,fold 7 13 / fold 8 14,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[7,13],[8,14]]"
+bfbbbbbb,fold 7 14 / fold 8 13,certified_impossible,,[],certified_impossible,,[],certified_possible,39,"[[7,14],[8,13]]"
+dd5d5d5d,fold 8 11,certified_impossible,,[],certified_possible,35,[[7]],certified_possible,35,[[7]]
+a2a222a2,fold 11 8,certified_impossible,,[],certified_possible,35,[[4]],certified_possible,35,[[4]]
+00010000,fold 13 1,certified_impossible,,[],certified_possible,35,[[2]],certified_possible,35,[[2]]
+45454544,fold 14 2,certified_impossible,,[],certified_possible,35,[[1]],certified_possible,35,[[1]]
