@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 24 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 25 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can many deployments share the cost of one proof?
+## Latest result · When does a reused certificate stop authorizing work?
+
+DISTINCTION-008C checked a signed economic certificate before dispatch and again before publishing a result. All 256 authorized deployments reproduced their 24,576 task results. Across 36 event orderings, effective revocation, expiry or a tracked runtime change prevented the next protected decision. A real worker completed 96 private tasks just as its grant was revoked; none was published. [Fault and recovery results](../experiments/distinction_008c/README.md) · [Conditional proof](../experiments/distinction_008c/THEOREM.md)
+
+The security layer cost **105,178,789 ticks**, exceeding the **2,945,414 ticks** that 008B had saved. The original manifest trusts four project helpers. A supplementary signed profile detected changes to all four. Independent-family transfer remains unmeasured. [Fleet invoice](../experiments/distinction_008c/evidence/report.json) · [Dependency audit](../experiments/distinction_008c/evidence/dependency.json)
+
+## Can many deployments share the cost of one proof?
 
 DISTINCTION-008B issued eight economic certificates for a fleet of 256 deployments. Reusing them saved **2,945,414 ticks (4.19%)** against the simple price-only rule after charging generation, verification, distribution, storage and invalidation. Reissuing the same proof at every site cost **2,795,763 ticks more than price-only**. Sharing stayed ahead from deployment 30 through 256. A separately priced sender that handles missing or truncated packets retained 1,635,620 ticks of savings. [Cost curve and paired comparison](../experiments/distinction_008b/README.md)
 
