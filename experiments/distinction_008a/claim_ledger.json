@@ -1,0 +1,84 @@
+{
+  "milestone": "DISTINCTION-008A",
+  "comparator": "unmodified 007E price-only on a common host",
+  "eligible_actions": [
+    "007C eager",
+    "007D safeguarded adaptive"
+  ],
+  "written_results": [
+    "pathwise two-action value bound",
+    "short-horizon first-32 agreement",
+    "common-full-minimum exact extra-cost identity",
+    "prior-optimal EVPI chord bound"
+  ],
+  "finite_contracts": {
+    "backend": {
+      "general/no_buy": 273,
+      "general/open": 2799,
+      "locked/no_buy": 3072
+    },
+    "contracts": 6144,
+    "general_veto_through": {
+      "1/128": 73,
+      "1/8192": 64,
+      "32/128": 33,
+      "32/8192": 32,
+      "8/128": 37,
+      "8/8192": 34
+    },
+    "information": {
+      "1/no_pay": 3345,
+      "1/open": 2799,
+      "161803/no_pay": 3443,
+      "161803/open": 2701,
+      "48504194/no_pay": 6144,
+      "positive_below_service_quote": 98
+    },
+    "public_measured_max_spread": 1372
+  },
+  "primary_development_sites": 6,
+  "secondary_development_sites": 10,
+  "paired_workloads": 119680,
+  "realized_primary_by_tariff": {
+    "128": {
+      "proof_minus_price": 88560,
+      "investigation_minus_price": 1059378,
+      "greenfield_investigation": 145172420
+    },
+    "8192": {
+      "proof_minus_price": 88560,
+      "investigation_minus_price": 1426632,
+      "greenfield_investigation": 163485441
+    }
+  },
+  "secondary_proof_cheaper_at_128": 0,
+  "secondary_proof_cheaper_at_8192": 7,
+  "primary_proof_cheaper_sites_per_tariff": [
+    0,
+    0
+  ],
+  "incorrect_certified_releases": 0,
+  "target_counts": {
+    "distinct_task_assignments": 119680,
+    "independently_replayed_anchor_queries": 1449867,
+    "independently_replayed_anchor_releases": 239360,
+    "investigate_queries": 1209642,
+    "investigate_releases": 196608,
+    "price_queries": 1449867,
+    "price_releases": 239360,
+    "proof_queries": 1449867,
+    "proof_releases": 239360
+  },
+  "tariff": "bits, primitive-work proxies and posted query/installation fees",
+  "additional_source_queries": 0,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0,
+  "independently_withheld_families": 0,
+  "new_operators": 0,
+  "unestablished": [
+    "economic dominance of proof governance over price-only",
+    "an advantage for arbitrary mechanisms",
+    "general speed advantage",
+    "independent-family CEI transfer"
+  ]
+}
