@@ -2,9 +2,19 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 23 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 24 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · When can the learner rule out buying more information?
+## Latest result · Can many deployments share the cost of one proof?
+
+DISTINCTION-008B issued eight economic certificates for a fleet of 256 deployments. Reusing them saved **2,945,414 ticks (4.19%)** against the simple price-only rule after charging generation, verification, distribution, storage and invalidation. Reissuing the same proof at every site cost **2,795,763 ticks more than price-only**. Sharing stayed ahead from deployment 30 through 256. [Cost curve and paired comparison](../experiments/distinction_008b/README.md)
+
+All gross savings came from one of the four contract types. Frequent version changes or full runtime remeasurement at each site erased the advantage. Both primary arms certified all 24,576 assigned tasks. Independently withheld-family transfer remains unmeasured. [Validity assumptions](../experiments/distinction_008b/THEOREM.md) · [Complete invoices](../experiments/distinction_008b/evidence/report.json)
+
+```sh
+python -m experiments.distinction_008b.replay
+```
+
+## When can the learner rule out buying more information?
 
 DISTINCTION-008A bounded how much a site could save by choosing between two certified policies before seeing its workload. It ruled out the optional learner on **3,345 of 6,144 public contracts**. On 98 further contracts, even perfect information could save less than the posted monitoring fee. For one 96-task deployment the ceiling was 51,708 ticks against a 161,803-tick fee. [Proof and contract assumptions](../experiments/distinction_008a/THEOREM.md) · [Results](../experiments/distinction_008a/README.md)
 
