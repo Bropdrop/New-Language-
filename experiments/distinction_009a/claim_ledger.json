@@ -1,0 +1,108 @@
+{
+  "milestone": "DISTINCTION-009A",
+  "comparison": "development",
+  "baseline": "9ae9a2699ef10fd70a8f59d2d02c904f1eefd525",
+  "source": {
+    "unit": "allocated binary source task",
+    "n": 12,
+    "distinct_functions": 11,
+    "all_word_exact": 12,
+    "witnessed_order_sensitive_extensions": 11,
+    "installed": 11,
+    "certified_minimum_state_counts_for_installed": {
+      "2": 1,
+      "3": 10
+    },
+    "count_sufficient_outside_base_syntax": 1,
+    "fixed_base_controls_exact": "2/2",
+    "resource_exhaustions": 0,
+    "example": {
+      "block": 1,
+      "observed": {
+        "01": 0,
+        "10": 1
+      },
+      "terminal_states": {
+        "01": 2,
+        "10": 1
+      },
+      "table": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "accepting": [
+        1
+      ]
+    }
+  },
+  "exclusion": "An observed equal-count, unequal-label pair excludes all predictors confined to symbol counts at every description budget. Observed distinguishing suffixes additionally prove a minimum reachable state count in the deterministic streaming grammar.",
+  "transfer": {
+    "unit": "12 paired source blocks",
+    "target_tasks": 84,
+    "submissions": 672,
+    "probes_per_task": 16,
+    "related_exact_of_48": {
+      "learned": 28,
+      "empty": 0,
+      "reassigned": 2,
+      "size_matched": [
+        4,
+        3,
+        8,
+        5
+      ],
+      "source_free_distribution": 28
+    },
+    "independent_draws_from_development_generator_exact_of_24": {
+      "learned": 1,
+      "empty": 0,
+      "reassigned": 2,
+      "size_matched": [
+        1,
+        0,
+        3,
+        1
+      ],
+      "source_free_distribution": 10
+    },
+    "parity_control_exact_each_arm": "12/12",
+    "learned_refuted": 25,
+    "learned_abstained": 18,
+    "learned_minus_mean_matched_related": 23,
+    "blocks_strictly_better": 10,
+    "blocks_equal": 2,
+    "certification": "Reachable-product equivalence on every finite word for an exact verdict. Shortest counterexample for a refutation."
+  },
+  "economics": {
+    "source_observations": 404,
+    "source_symbols": 1376,
+    "learned_archive_including_install_bits": 1752,
+    "empty_archive_bits": 1836,
+    "learned_archive_plus_source_reply_bits": 2156,
+    "mean_matched_archive_bits": 1983.25,
+    "finding": "Including even the source replies reverses the saving over empty and size-matched memories."
+  },
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0,
+  "independently_custodied_families": 0,
+  "scope": "Constructed order-sensitive transitions within a supplied register language. Family design, suffix policy and constructor were authored. Independent-family CEI transfer, autonomous invention of the state mechanism and a general economic or speed advantage remain unestablished.",
+  "evidence": [
+    "evidence/source.json",
+    "evidence/memory.json",
+    "evidence/target.json",
+    "evidence/verification.json",
+    "evidence/costs.json",
+    "evidence/controls.json",
+    "evidence/vm.json"
+  ]
+}

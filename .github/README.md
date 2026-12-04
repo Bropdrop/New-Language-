@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 27 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 28 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can two authorities independently govern the same deployment?
+## Latest result · Can an investigator construct a measurement that remembers order?
+
+In DISTINCTION-009A, the investigator received a language that counts letters and a way to define a state update. On 11 of 12 source tasks it observed words with the same counts and different labels, built the update from suffix observations, and produced a predictor independently certified on every finite word. For example, `01` and `10` both contain one of each letter, but their observed labels were 0 and 1. The twelfth source depended only on counts. [Executable example and proof](../experiments/distinction_009a/README.md)
+
+On 48 unfamiliar development tasks derived from the source graphs, retained updates yielded **28 exact predictors**, versus **5 on average** for size-matched memories and **2** for reassigned memories. A source-free model of the development distribution also solved 28 and did better on newly drawn graphs. The learned archive saved 84 bits over empty memory before charging for 404 source observations. Independent-family transfer still requires a custodian and a separate precommitted evaluation. [Paired outcomes and full costs](../experiments/distinction_009a/evidence/verification.json) · [Custody protocol](../experiments/distinction_006c/FUTURE_EVALUATION.md)
+
+## Can two authorities independently govern the same deployment?
 
 DISTINCTION-008E ran the same 256 workers behind the VCE gate and a deployment profile built on WolfAlibi’s admission and atomic journal code. Each reproduced all **24,576 certified results**. Both withheld 96 privately completed results when revocation committed before publication. The unchanged WolfAlibi action gate signed a counter increment; the new profile supplied job and publication semantics. [Protected effects and trust boundary](../experiments/distinction_008e/ASSURANCE.md)
 

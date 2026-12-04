@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment reproduces protected dispatch and publication with two different authority implementations and measures both tariff costs and actual storage operations. [008E results](experiments/distinction_008e/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment constructs an order-sensitive state update from observed contradictions and tests whether retaining it helps solve unfamiliar word tasks. [009A results](experiments/distinction_009a/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -70,6 +70,10 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [008E · Govern the same fleet with two authority implementations](experiments/distinction_008e/README.md) replicated the 256 deployments under VCE’s dedicated 008D gate and a new profile using WolfAlibi’s native admission and signed two-store transaction. Both preserved effective revocation and recovered at the tested commit boundaries, with independently verified signed results. The unmodified WolfAlibi counter gate has narrower scope. On this machine the two fleets made 3,116 and 8,573 sync calls respectively. [Machine measurements](experiments/distinction_008e/evidence/platform.json) · [Separate CEI requirements](experiments/distinction_008e/CEI_HANDOFF.md)
 
+## Constructing an executable concept from observations
+
+[009A · Learn what to remember about a word](experiments/distinction_009a/README.md) began with symbol counts, a generic register and no catalogue of target operators. Eleven of twelve source tasks yielded an observed contradiction, a minimum-state executable repair and an all-word certificate. Reuse solved 28 of 48 related development tasks versus 5 on average with size-matched controls. A source-free distribution model also solved 28 and surpassed learned memory on newly drawn graphs. Charging source acquisition erased the description saving over empty memory. [Proof and exclusion scope](experiments/distinction_009a/THEOREM.md) · [Claim ledger](experiments/distinction_009a/claim_ledger.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -119,6 +123,9 @@ python -m pip install --only-binary=:all: --require-hashes -r experiments/distin
 python -m experiments.distinction_008c.replay
 python -m experiments.distinction_008d.replay
 bash experiments/distinction_008e/reproduce.sh
+
+# Reconstruct source updates and verify every development reuse outcome
+python -m experiments.distinction_009a.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)
