@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 35 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 36 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can a learner tell which computational resource applies?
+## Latest result · Can a learner build the readout its representation needs?
+
+DISTINCTION-011B revisited a graph task where the learner already retained enough information. It proved the old readout lost a distinction, constructed a bit-by-bit accumulator and certified it on every source graph. The frozen accumulator also solved two-queue scheduling and balanced-word recognition on all 2,236,928 aligned inputs. A different accumulator that fit every source answer failed on both target tasks. [Witness, executable and matched controls](../experiments/distinction_011b/README.md)
+
+At 20 bits each task had 1,048,576 possible inputs. With trusted structural certificates the two symbolic services cost 162,337 ticks against 10,593,694 for dense memory. Raw storage remained cheaper under unrestricted certification. A supplied population routine matched the learned operation at lower cost, and reversing the target semantics defeated reuse. Independent-family CEI evaluation remains **NOT_RUN**. [Economics and limits](../experiments/distinction_011b/README.md#when-was-it-cheaper-than-raw-storage)
+
+## Can a learner tell which computational resource applies?
 
 DISTINCTION-011A gave one worker the same six-bit interface for event sequences, graph connectivity, scheduling and check codes. On 16 fresh development tasks it certified 10 representation extensions and executable repairs, kept count alone twice, and proved its entire portfolio insufficient four times. A separate control produced a sufficient measurement with no executable readout in the portfolio. [Task results and exclusions](../experiments/distinction_011a/README.md)
 

@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks which computational resource can solve an anonymous task and whether retaining its answers directly is cheaper. [011A results](experiments/distinction_011a/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment constructs a missing readout from elementary instructions and tests its reuse in scheduling and word recognition. [011B results](experiments/distinction_011b/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -87,6 +87,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 [010D · Repair a failed language with checkable evidence](experiments/distinction_010d/README.md) repaired both 010C controls and all twelve fresh out-of-language assignments. All 44 short sessions declined release. The full-table audit covered the 32,768 admissible tables and 32,768 refusals. Proof carrying reduced the cold cost of explanatory release against enumeration, while raw prediction and catalogue synthesis remained cheaper. [Proof](experiments/distinction_010d/THEOREM.md) · [Invoices](experiments/distinction_010d/evidence/costs.json)
 
 [011A · Select among heterogeneous mechanisms](experiments/distinction_011a/README.md) tested chronological state, graph connectivity, scheduling and inherited counts on the same input interface. The worker repaired 10/16 fresh tasks, kept count alone on two, and proved all available executable programs failed on four. Raw memory served all tasks at lower total cost. Independent-family evaluation remains **NOT_RUN**. [Reproduction](experiments/distinction_011a/README.md#reproduction) · [Custody](experiments/distinction_011a/CUSTODY.md)
+
+[011B · Construct and reuse a missing readout](experiments/distinction_011b/README.md) recovered an executable readout for the 011A component-size control. It solved eight aligned queue and bracket profiles up to 20 bits. An equally source-accurate alternative failed on all eight. The catalogue and source-free population routine matched the learned operation at lower cost. Independent-family evaluation remains **NOT_RUN**. [Proof](experiments/distinction_011b/THEOREM.md) · [Invoices](experiments/distinction_011b/evidence/report.json)
 
 ## Replays and proposed work
 
