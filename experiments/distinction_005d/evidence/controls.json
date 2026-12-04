@@ -1,0 +1,20 @@
+{
+  "capped_search_and_replay": "unresolved",
+  "without_contradiction": "unresolved",
+  "feasible_despite_incomplete_minimum": "certified_possible",
+  "omitted_feasible_wire": "missing possible wire or modular collision",
+  "forged_shorter_witness": "impossible lower bound for witness",
+  "missing_second_definition": "truncated encoding",
+  "duplicate_definitions": "second definition",
+  "corrupted_certified_target": "all-length polynomial mismatch",
+  "corrupt_observation": "false observation",
+  "rational_multi_term_control": {
+    "wire": "0010011101110100111000000010001",
+    "bits": 31,
+    "denominator": 2
+  },
+  "signed_scalar_control": {
+    "wire": "01011001000011100111000000010001",
+    "bits": 32
+  }
+}
