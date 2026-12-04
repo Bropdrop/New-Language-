@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment measures when many deployments can profit from one verified, version-bound economic certificate. [008B fleet results and limits](experiments/distinction_008b/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment tests when a signed certificate remains valid at dispatch and publication, and what those checks cost. [008C results and trust assumptions](experiments/distinction_008c/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -64,6 +64,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [008B · Amortize proof-carrying deployment](experiments/distinction_008b/README.md) deployed eight version-bound certificates across 256 sites. Sharing saved 2,945,414 ticks against price-only. Regenerating the proof per site lost 2,795,763. The advantage depended on the mix of contracts, version lifetime and runtime trust. Both arms retained exact releases on the development family. [Cumulative costs](experiments/distinction_008b/costs.svg) · [Ledger](experiments/distinction_008b/claim_ledger.json)
 
+[008C · Authorize a signed proof at both deployment boundaries](experiments/distinction_008c/README.md) tested revocation, expiry, measured runtime drift, delivery faults and interrupted commits. The authorized fleet reproduced all 24,576 task results. Signed enforcement cost 102,233,375 ticks more than price-only. A separately commissioned profile also checked four imported broker helpers. Independent-family transfer and WolfAlibi interoperability remain untested. [Written proof](experiments/distinction_008c/THEOREM.md) · [Public signed evidence](experiments/distinction_008c/evidence/authenticated.json)
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
@@ -107,6 +109,10 @@ python -m experiments.distinction_008a.replay
 
 # Regenerate the versioned certificates and paired fleet invoices
 python -m experiments.distinction_008b.replay
+
+# Install the pinned Linux crypto provider and verify the signed deployments
+python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
+python -m experiments.distinction_008c.replay
 ```
 
 The proposed blinded study would test a single model on hidden worlds, with equal-budget comparisons and whole world families held out. The deterministic milestones establish results for particular rules, grammars and budgets. No experimental model calls or paid inference were used. [Study specification](NEXT_EXPERIMENT.json) · [Fresh-session packet and isolation requirements](experiments/distinction_003a/RUN_MODEL.md)

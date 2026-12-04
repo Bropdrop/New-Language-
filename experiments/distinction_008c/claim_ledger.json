@@ -1,0 +1,87 @@
+{
+  "milestone": "DISTINCTION-008C",
+  "prior_allocation_reused": true,
+  "primary": {
+    "changes_from_price": 64,
+    "economics": {
+      "incremental_budget_to_tie": 2945414,
+      "live_verifications": 1290,
+      "one_scan": 135027,
+      "original_shared": 67308821,
+      "price_only": 70254235,
+      "protected_minus_price": 102233375,
+      "protected_total": 172487610,
+      "scans": 513,
+      "security": {
+        "buffers_parse": 1472660,
+        "client_software": 2924544,
+        "db_reserved_storage_and_state": 2101248,
+        "fleet_software": 120112,
+        "journal_io_and_checks": 6580992,
+        "log_retention": 10551296,
+        "message_hashing": 2146732,
+        "repeat_semantic_issuance": 72482,
+        "retained_grants_and_admin_evidence": 243088,
+        "role_generation_provision_retire": 15360,
+        "runtime_measurement": 69268851,
+        "signatures": 8503296,
+        "traffic": 1178128
+      },
+      "security_total": 105178789,
+      "signed_bytes_transmitted": 147266,
+      "signs": 786,
+      "transactions": 779,
+      "zero_signature_and_two_generation_scans_minus_price": 24731282
+    },
+    "experimental_model_calls": 0,
+    "independent_signatures": {
+      "admin": 266,
+      "gate": 512,
+      "issuer": 8
+    },
+    "independently_held_out_families": 0,
+    "order_count": 266,
+    "output_errors": 0,
+    "paid_inference_calls": 0,
+    "sites": 256,
+    "target_queries": 146910,
+    "target_releases": 24576
+  },
+  "integrity": "conditional written proof and independent numerical/signature checks",
+  "faults": {
+    "lifecycle_orderings": 36,
+    "process_death_boundaries": 4,
+    "two_writer_races": 2,
+    "worker_interruptions_before_targets": 1,
+    "private_results_withheld_after_revocation": 96
+  },
+  "supplementary_dependency_qualification": {
+    "additional_measured_files": [
+      "experiments/distinction_007b/experiment.py",
+      "experiments/distinction_007c/collect.py",
+      "experiments/distinction_008a/run.py",
+      "experiments/distinction_008b/run.py",
+      "experiments/distinction_008c/qualified.py"
+    ],
+    "clean_verified_task_results": 96,
+    "detected_helper_changes": [
+      "experiments/distinction_007b/experiment.py",
+      "experiments/distinction_007c/collect.py",
+      "experiments/distinction_008a/run.py",
+      "experiments/distinction_008b/run.py"
+    ],
+    "independently_verified_profile_and_receipts": 3,
+    "projected_extra_measurement_ticks_for_779_checks": 34952951,
+    "status": "post-freeze supplementary deployment; outside primary fleet denominator"
+  },
+  "economic_advantage_preserved": false,
+  "independently_custodied_families": 0,
+  "limitations": [
+    "protected effects are journal commits",
+    "trust OS, loader, authority clock and non-rollback state",
+    "primary trusts four imported helpers",
+    "unfenced intermediate changes can escape endpoint hashing",
+    "administrative commands take effect upon application",
+    "no WolfAlibi interoperability trial"
+  ]
+}

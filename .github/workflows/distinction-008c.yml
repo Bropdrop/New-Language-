@@ -1,0 +1,26 @@
+name: Verify DISTINCTION-008C
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  signed-proof-lifecycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install pinned Ed25519 implementation
+        run: >-
+          python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
+      - name: Verify signed authority, interruptions and economic results
+        run: python -m experiments.distinction_008c.replay
