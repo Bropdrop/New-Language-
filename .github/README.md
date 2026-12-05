@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 42 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 43 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Does an improved generator help discover the next improvement?
+## Latest result · Can a learned generator discover useful proposals sooner?
+
+DISTINCTION-012D froze eight source and twelve target devices before training. The learned generator constructed a three-equation proposal in one step. It made execution more expensive. Carrying the generator and resetting it reached the same useful policies on 3/12 devices, with reset faster on all three. A fixed validation optimizer succeeded on 5/12 at the lowest complete acquisition cost. [Paired results, costs and replay](../experiments/distinction_012d/README.md)
+
+Independent governance and independently withheld-family CEI evaluation both remain **NOT_RUN**. [Public handoffs and external evidence needed](../experiments/distinction_012d/HANDOFF.md)
+
+## Does an improved generator help discover the next improvement?
 
 DISTINCTION-012C froze the workloads for three generations before evaluating any modification. Six of twelve mutable lineages found a second improvement over their inherited solver. All six found the same improvement when only their generator was reset. Three lineages spent less by stopping sooner after discovering the same winner. The fixed archive had the lowest complete invoice. Independent-family CEI evaluation remains **NOT_RUN**. [Matched controls, budgets and replay](../experiments/distinction_012c/README.md)
 
