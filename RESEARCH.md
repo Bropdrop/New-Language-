@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment evolves both a task solver and its proposal generator inside a signed authority boundary. [012B results](experiments/distinction_012b/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment tests whether a generator improved in one generation discovers a better improvement in the next, using frozen future workloads and equal complete budgets. [012C results](experiments/distinction_012c/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -99,6 +99,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 [012A · Improve concept discovery with discovered identities](experiments/distinction_012a/README.md) learned device-specific equations and certified that skipping redundant word factors always preserves the least executable solution. Against repeated cold search the change repaid its total cost. Shared indexing was cheaper on this workload. [Theorem](experiments/distinction_012a/THEOREM.md)
 
 [012B · Governed evolution of task and meta policies](experiments/distinction_012b/README.md) retained a branching archive and demonstrated eight changed descendant proposals. Fixed-generator search used less reserved work. Three of four policies met the publication condition in a two-key development authority. [External operator handoff](experiments/distinction_012b/GOVERNANCE.md)
+
+[012C · Test compounding discovery](experiments/distinction_012c/README.md) matched the inherited solver and reset only the generator across twelve trajectories. Six found an additional G2 improvement; none exceeded its generator-reset counterpart. Three reduced post-discovery exploration costs. The fixed archive spent least overall. [Workload commitment](experiments/distinction_012c/evidence/workload-commitment.json) · [Paired results](experiments/distinction_012c/evidence/comparison.json)
 
 ## Replays and proposed work
 

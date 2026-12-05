@@ -2,9 +2,13 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 41 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 42 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can the investigator improve the way it proposes changes?
+## Latest result · Does an improved generator help discover the next improvement?
+
+DISTINCTION-012C froze the workloads for three generations before evaluating any modification. Six of twelve mutable lineages found a second improvement over their inherited solver. All six found the same improvement when only their generator was reset. Three lineages spent less by stopping sooner after discovering the same winner. The fixed archive had the lowest complete invoice. Independent-family CEI evaluation remains **NOT_RUN**. [Matched controls, budgets and replay](../experiments/distinction_012c/README.md)
+
+## Can the investigator improve the way it proposes changes?
 
 DISTINCTION-012B let a task solver and its proposal generator evolve within a bounded language, drawing on HyperAgents’ branching archive. Changing the generator produced eight different admitted descendants. The fixed-generator control was cheaper on the reserved tasks. A signed authority boundary required separate approval for publication, admitted three of four policies and withheld the fourth. Independent administrative deployment and independent-family CEI remain **NOT_RUN**. [Experiment, source study and operator handoff](../experiments/distinction_012b/README.md)
 
