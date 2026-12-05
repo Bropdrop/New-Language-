@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 37 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 38 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · When does the evidence establish a concept's meaning for reuse?
+## Latest result · Can a learner identify the relationship to a new sensor?
+
+DISTINCTION-011D gave the investigator a two-pin sensor with an unknown Boolean mapping. It kept every compatible source and sensor interpretation and built calibration fixtures from raw pin settings. Without an anchor, at most three readings identified every one of the 16 mappings. No single permitted reading could guarantee identification. When one setting could never be driven, the investigator exhibited two indistinguishable mappings and refused the transfer. [Proof, executable example and controls](../experiments/distinction_011d/README.md)
+
+The adaptive policy made 768 correct releases in 1,024 reset sessions, against 640 for the single-query policy. Neither made an incorrect release. On 64 equal-service requests, adaptivity saved 384 instrument ticks but cost 276,110 more ticks after planning, verification and storage. Independent-family CEI evaluation remains **NOT_RUN**. [Full costs and assumptions](../experiments/distinction_011d/README.md#did-cheaper-measurements-pay-for-the-machinery)
+
+## When does the evidence establish a concept's meaning for reuse?
 
 DISTINCTION-011C kept every program compatible with the source answers. All four full-source fits agreed on relative queue load. Two gave opposite absolute deadline decisions for eight-bit input 3. A four-tick Boolean observation settled the whole deadline profile under either reply; graph labels alone could never settle it. [Certificate, counterexample and query](../experiments/distinction_011c/README.md)
 
