@@ -59,6 +59,6 @@ Each experiment publishes its own assumptions, frozen protocol, claims, proof or
 
 ## Explore the research
 
-[Complete milestone index](../RESEARCH.md) · [Early New Language pilot](../README.md) · [Related research and attribution](../experiments/distinction_012b/SOURCES.md) · [Detailed overview through 012D](./MILESTONE_OVERVIEW_2026-12-05.md)
+[Cite VCE](../CITATION.cff) · [Complete milestone index](../RESEARCH.md) · [Early New Language pilot](../README.md) · [Related research and attribution](../experiments/distinction_012b/SOURCES.md) · [Detailed overview through 012D](./MILESTONE_OVERVIEW_2026-12-05.md)
 
 **We welcome scientific scrutiny.** The goal is not to count experiments; it is to establish exactly what a learner can construct, what those constructions prove, when transfer is justified, and where the approach fails.

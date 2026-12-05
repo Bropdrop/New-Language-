@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this software and include the Git commit and DISTINCTION milestone you reproduced."
+type: software
+title: "Verified Concept Evolution (VCE)"
+authors:
+  - name: "Verified Concept Evolution project"
+repository-code: "https://github.com/Bropdrop/VCE"
