@@ -1,0 +1,50 @@
+{
+  "source_hypotheses": 4,
+  "joint_interpretations": 64,
+  "environment_relationships": 16,
+  "constructed_fixtures": 76,
+  "results": {
+    "1": {
+      "correct": 640,
+      "extra_queries": {
+        "0": 640,
+        "1": 384
+      },
+      "refusals": {
+        "depth or spend cap": 128,
+        "unobservable": 256
+      },
+      "refused": 384,
+      "wrong": 0,
+      "cold_open_table_bound": null,
+      "anchored_open_table_bound": 18,
+      "all_fleet_ticks": 11523501,
+      "matched_fleet_ticks": 7474881,
+      "matched_extra_price": 1152
+    },
+    "3": {
+      "correct": 768,
+      "extra_queries": {
+        "0": 512,
+        "1": 256,
+        "2": 128,
+        "3": 128
+      },
+      "refusals": {
+        "unobservable": 256
+      },
+      "refused": 256,
+      "wrong": 0,
+      "cold_open_table_bound": 15,
+      "anchored_open_table_bound": 12,
+      "all_fleet_ticks": 14708933,
+      "matched_fleet_ticks": 7750991,
+      "matched_extra_price": 768
+    }
+  },
+  "optimality": "Minimum worst-case instrument price within bounded grammar, depth, authority and spend",
+  "independent_family_evaluation": "NOT_RUN",
+  "external_families": 0,
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

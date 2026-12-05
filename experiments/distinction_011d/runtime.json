@@ -1,0 +1,9 @@
+{
+  "wall_seconds": 3.291,
+  "user_seconds": 3.236,
+  "system_seconds": 0.055,
+  "max_rss_KiB": 26012,
+  "python": "3.12.14",
+  "system": "Linux",
+  "scope": "One full local replay including both policy families, independent checks and adversarial controls. Linux child peak RSS; host-specific and separate from deployment tariffs."
+}
