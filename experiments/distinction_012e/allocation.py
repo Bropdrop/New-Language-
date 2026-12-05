@@ -95,4 +95,3 @@ def allocate(folder):
 
 if __name__ == "__main__":
     allocate(EVID)
-
