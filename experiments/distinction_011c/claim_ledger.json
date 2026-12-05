@@ -1,0 +1,58 @@
+{
+  "compatible": {
+    "full": 4,
+    "sparse": 15
+  },
+  "decisions": {
+    "full": {
+      "AMBIGUOUS": 16,
+      "CERTIFIED": 64,
+      "RESOLVABLE": 16
+    },
+    "sparse": {
+      "AMBIGUOUS": 6,
+      "CERTIFIED": 12,
+      "RESOLVABLE": 6
+    }
+  },
+  "domain": "Fixed 011B description grammar and the predeclared target adapters",
+  "economy": "Minimum posted price for guaranteed resolution by at most one permitted observation",
+  "experimental_model_calls": 0,
+  "external_families": 0,
+  "independent_family_evaluation": "NOT_RUN",
+  "paid_inference_calls": 0,
+  "scores": {
+    "abstain": {
+      "correct": 0,
+      "observation_price": 0,
+      "queries": 0,
+      "refused": 744,
+      "sessions": 744,
+      "wrong": 0
+    },
+    "first-fit": {
+      "correct": 532,
+      "observation_price": 0,
+      "queries": 0,
+      "refused": 0,
+      "sessions": 744,
+      "wrong": 212
+    },
+    "investigator": {
+      "correct": 590,
+      "observation_price": 1040,
+      "queries": 154,
+      "refused": 154,
+      "sessions": 744,
+      "wrong": 0
+    },
+    "meter-first": {
+      "correct": 590,
+      "observation_price": 1104,
+      "queries": 154,
+      "refused": 154,
+      "sessions": 744,
+      "wrong": 0
+    }
+  }
+}

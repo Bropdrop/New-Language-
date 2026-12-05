@@ -1,0 +1,9 @@
+{
+  "wall_seconds": 2.72,
+  "user_seconds": 2.656,
+  "system_seconds": 0.061,
+  "max_rss_KiB": 23280,
+  "python": "3.12.14",
+  "platform": "Linux",
+  "scope": "One complete replay including temporary evidence and independent audit. Linux child max RSS is not simultaneous total memory. Timing is host-specific and outside the observation tariff."
+}
