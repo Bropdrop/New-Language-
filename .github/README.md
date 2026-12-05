@@ -2,9 +2,13 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 39 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 40 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Does a learned relationship still hold?
+## Latest result · Can a discovered concept improve discovery itself?
+
+DISTINCTION-012A learned 25 equations about its own candidate programs and used them to skip 8,296 redundant executions on 144 subsequent requests. An independent exhaustive checker confirmed every shortest solution and exclusion. Learning saved 52,090 charged ticks against repeated semantic search; building a shared catalogue without learning was cheaper overall. [Proof, controls and costs](../experiments/distinction_012a/README.md)
+
+## Does a learned relationship still hold?
 
 DISTINCTION-011E monitored a previously calibrated sensor over three epochs. With one challenge per epoch, active testing exposed 30 of 36 changes, compared with 20 for a fixed coverage order. At the larger budget both exposed all 36 when every fixture was available. Forbidding descending inputs made 12 changes observationally indistinguishable from an unchanged sensor. Across the paired sessions the monitor certified 527 complete profiles, refused 953, and made zero incorrect releases under the stated contract. Active selection cost more under the full tariff. [Results, counterexamples and replay](../experiments/distinction_011e/README.md)
 
