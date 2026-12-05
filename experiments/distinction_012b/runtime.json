@@ -1,1 +1,1 @@
-{"child_cpu_seconds":5.005,"max_child_rss_kib":20848,"scope":"single local replay, signatures, controls, staged CLI; uncontrolled host","wall_seconds":5.005}
+{"child_cpu_seconds":4.962,"max_child_rss_kib":21408,"scope":"single local replay of 07367a3 including staged CLI and control suite; uncontrolled Linux host","wall_seconds":4.956}
