@@ -1,0 +1,1 @@
+{"cpu_seconds": 5.963, "max_child_rss_kib": 25128, "python": "3.12.14", "scope": "Single complete local replay including historical regression, independent audit, negative controls and temporary tables; uncontrolled Linux host.", "seconds": 5.969}

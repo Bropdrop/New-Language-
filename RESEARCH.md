@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment measures when a learned proposal generator discovers a useful solver improvement on fresh, precommitted devices. [012D results](experiments/distinction_012d/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The current solver-search reference is the fixed validation optimizer. A one-profile learner reduced target measurement costs but missed the savings and total-cost thresholds on a fresh 24-device pilot. [Benchmark](benchmarks/README.md) · [012E results](experiments/distinction_012e/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -103,6 +103,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 [012C · Test compounding discovery](experiments/distinction_012c/README.md) matched the inherited solver and reset only the generator across twelve trajectories. Six found an additional G2 improvement; none exceeded its generator-reset counterpart. Three reduced post-discovery exploration costs. The fixed archive spent least overall. [Workload commitment](experiments/distinction_012c/evidence/workload-commitment.json) · [Paired results](experiments/distinction_012c/evidence/comparison.json)
 
 [012D · Constructive generator edits](experiments/distinction_012d/README.md) held solver ancestry and budgets fixed across twelve new devices. The learned constructor reached the same material proposals as reset, more slowly on all three successful devices. A fixed validation optimizer succeeded on five and spent least. [Invoices and failure records](experiments/distinction_012d/evidence/comparison.json) · [Independent governance and custody handoffs](experiments/distinction_012d/HANDOFF.md)
+
+[012E · Approximating optimizer costs](experiments/distinction_012e/README.md) compared learned, shuffled and source-free estimates with exact validation and the inherited solver. Source training cost 5,815,157 ticks. The fixed reference preserved the full 012D decision receipts. [Evidence and cost components](experiments/distinction_012e/evidence/comparison.json)
 
 ## Replays and proposed work
 
