@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment constructs a missing readout from elementary instructions and tests its reuse in scheduling and word recognition. [011B results](experiments/distinction_011b/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment asks when all compatible concepts agree on a target, when disagreement requires abstention and when one priced observation can settle it. [011C results](experiments/distinction_011c/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -89,6 +89,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 [011A · Select among heterogeneous mechanisms](experiments/distinction_011a/README.md) tested chronological state, graph connectivity, scheduling and inherited counts on the same input interface. The worker repaired 10/16 fresh tasks, kept count alone on two, and proved all available executable programs failed on four. Raw memory served all tasks at lower total cost. Independent-family evaluation remains **NOT_RUN**. [Reproduction](experiments/distinction_011a/README.md#reproduction) · [Custody](experiments/distinction_011a/CUSTODY.md)
 
 [011B · Construct and reuse a missing readout](experiments/distinction_011b/README.md) recovered an executable readout for the 011A component-size control. It solved eight aligned queue and bracket profiles up to 20 bits. An equally source-accurate alternative failed on all eight. The catalogue and source-free population routine matched the learned operation at lower cost. Independent-family evaluation remains **NOT_RUN**. [Proof](experiments/distinction_011b/THEOREM.md) · [Invoices](experiments/distinction_011b/evidence/report.json)
+
+[011C · Certify the meaning needed for reuse](experiments/distinction_011c/README.md) kept every source-compatible program and checked every attainable reply before buying a calibration observation. Across the full and sparse lanes it made 590 correct releases and withheld 154; first fit was wrong 212 times. Equal source fits can agree everywhere for one target and disagree for another. [Proof](experiments/distinction_011c/THEOREM.md) · [Frozen plans](experiments/distinction_011c/evidence/plans.json)
 
 ## Replays and proposed work
 

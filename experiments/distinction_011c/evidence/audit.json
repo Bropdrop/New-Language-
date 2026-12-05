@@ -1,0 +1,104 @@
+{
+  "full": {
+    "compatible": 4,
+    "decisions": {
+      "AMBIGUOUS": 16,
+      "CERTIFIED": 64,
+      "RESOLVABLE": 16
+    },
+    "independent_source_descriptions": 4032,
+    "requests": 24,
+    "scores": {
+      "abstain": {
+        "observation_price": 0,
+        "queries": 0,
+        "refused": 384,
+        "sessions": 384
+      },
+      "first-fit": {
+        "correct": 320,
+        "observation_price": 0,
+        "queries": 0,
+        "sessions": 384,
+        "wrong": 64
+      },
+      "investigator": {
+        "correct": 320,
+        "observation_price": 320,
+        "queries": 64,
+        "refused": 64,
+        "sessions": 384
+      },
+      "meter-first": {
+        "correct": 320,
+        "observation_price": 384,
+        "queries": 64,
+        "refused": 64,
+        "sessions": 384
+      }
+    },
+    "source_rows": 64,
+    "verifier_pair_tests": 3968,
+    "work": {
+      "profile_batch_units": 35993216,
+      "query_predictions": 496,
+      "resolution_members_checked": 3968,
+      "resolution_queries_tested": 992,
+      "source_class_comparisons": 32256,
+      "source_descriptions": 4032,
+      "source_fold_steps": 5376,
+      "target_bits_classified": 13421616
+    }
+  },
+  "sparse": {
+    "compatible": 15,
+    "decisions": {
+      "AMBIGUOUS": 6,
+      "CERTIFIED": 12,
+      "RESOLVABLE": 6
+    },
+    "independent_source_descriptions": 4032,
+    "requests": 6,
+    "scores": {
+      "abstain": {
+        "observation_price": 0,
+        "queries": 0,
+        "refused": 360,
+        "sessions": 360
+      },
+      "first-fit": {
+        "correct": 212,
+        "observation_price": 0,
+        "queries": 0,
+        "sessions": 360,
+        "wrong": 148
+      },
+      "investigator": {
+        "correct": 270,
+        "observation_price": 720,
+        "queries": 90,
+        "refused": 90,
+        "sessions": 360
+      },
+      "meter-first": {
+        "correct": 270,
+        "observation_price": 720,
+        "queries": 90,
+        "refused": 90,
+        "sessions": 360
+      }
+    },
+    "source_rows": 4,
+    "verifier_pair_tests": 24056,
+    "work": {
+      "profile_batch_units": 45240,
+      "query_predictions": 1860,
+      "resolution_members_checked": 5580,
+      "resolution_queries_tested": 372,
+      "source_class_comparisons": 16128,
+      "source_descriptions": 4032,
+      "source_fold_steps": 2688,
+      "target_bits_classified": 11565
+    }
+  }
+}

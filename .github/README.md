@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 36 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 37 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can a learner build the readout its representation needs?
+## Latest result · When does the evidence establish a concept's meaning for reuse?
+
+DISTINCTION-011C kept every program compatible with the source answers. All four full-source fits agreed on relative queue load. Two gave opposite absolute deadline decisions for eight-bit input 3. A four-tick Boolean observation settled the whole deadline profile under either reply; graph labels alone could never settle it. [Certificate, counterexample and query](../experiments/distinction_011c/README.md)
+
+With full and partial source evidence, the investigator made 590 correct releases and 154 justified refusals across 744 finite hypothetical sessions. Always choosing the first fit produced 212 wrong releases. The guarantees depend on a fixed concept within the declared grammar and a shared target interpretation. Independent-family CEI evaluation remains **NOT_RUN**. [Comparisons and limits](../experiments/distinction_011c/README.md#reliability-and-query-costs)
+
+## Can a learner build the readout its representation needs?
 
 DISTINCTION-011B revisited a graph task where the learner already retained enough information. It proved the old readout lost a distinction, constructed a bit-by-bit accumulator and certified it on every source graph. The frozen accumulator also solved two-queue scheduling and balanced-word recognition on all 2,236,928 aligned inputs. A different accumulator that fit every source answer failed on both target tasks. [Witness, executable and matched controls](../experiments/distinction_011b/README.md)
 

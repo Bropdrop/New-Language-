@@ -1,0 +1,40 @@
+{
+  "inconsistent": {
+    "release": null,
+    "status": "INCONSISTENT"
+  },
+  "outside_family": {
+    "answers": [
+      1,
+      0
+    ],
+    "matching_permitted_probes": 124,
+    "task": "deadline",
+    "width": 12,
+    "word": 0
+  },
+  "partial_separator": {
+    "branch": 0,
+    "pair": [
+      218,
+      2600
+    ],
+    "query": 5
+  },
+  "rejections": {
+    "expensive or nonresolving query": "target certificate, witness or policy",
+    "fabricated agreement": "target certificate, witness or policy",
+    "false query partition": "query semantics or tariff",
+    "forbidden meter": "unauthorized probe",
+    "invented broker reply": "session scope, disclosure or release",
+    "missing compatible program": "incomplete version space",
+    "one separated pair with a mixed response branch": "posterior still disagrees",
+    "over budget": "unauthorized probe",
+    "second observation": "invalid or repeated probe",
+    "tampered freeze": "changed frozen plans",
+    "unattainable response": "reply outside version space",
+    "unrequested observation": "no observation authorized for this decision",
+    "wrong released answer": "target certificate, witness or policy",
+    "wrong target witness": "target certificate, witness or policy"
+  }
+}
