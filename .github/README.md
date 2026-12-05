@@ -2,9 +2,15 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 38 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 39 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can a learner identify the relationship to a new sensor?
+## Latest result · Does a learned relationship still hold?
+
+DISTINCTION-011E monitored a previously calibrated sensor over three epochs. With one challenge per epoch, active testing exposed 30 of 36 changes, compared with 20 for a fixed coverage order. At the larger budget both exposed all 36 when every fixture was available. Forbidding descending inputs made 12 changes observationally indistinguishable from an unchanged sensor. Across the paired sessions the monitor certified 527 complete profiles, refused 953, and made zero incorrect releases under the stated contract. Active selection cost more under the full tariff. [Results, counterexamples and replay](../experiments/distinction_011e/README.md)
+
+Independent-family CEI evaluation remains **NOT_RUN**. A frozen monitor and scorer are ready for an independent custodian. [Public handoff and custody requirements](../experiments/distinction_011e/CUSTODY.md)
+
+## Can a learner identify the relationship to a new sensor?
 
 DISTINCTION-011D gave the investigator a two-pin sensor with an unknown Boolean mapping. It kept every compatible source and sensor interpretation and built calibration fixtures from raw pin settings. Without an anchor, at most three readings identified every one of the 16 mappings. No single permitted reading could guarantee identification. When one setting could never be driven, the investigator exhibited two indistinguishable mappings and refused the transfer. [Proof, executable example and controls](../experiments/distinction_011d/README.md)
 
