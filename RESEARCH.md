@@ -1,6 +1,6 @@
 # Verified Concept Evolution research guide
 
-The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment learns equivalences among candidate concepts and proves when using them to change the search itself saves work. [012A results](experiments/distinction_012a/README.md)
+The DISTINCTION series follows a learner from detecting missing information and repairing predictions to selecting operators, retaining useful definitions and deciding when to switch away from stale memory. The latest experiment evolves both a task solver and its proposal generator inside a signed authority boundary. [012B results](experiments/distinction_012b/README.md)
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
@@ -97,6 +97,8 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 [011E · Monitor a calibrated relationship](experiments/distinction_011e/README.md) observed 30 of 36 changes with one open challenge per epoch, versus 20 for fixed coverage. Twelve changes were undetectable under ordered-only access. An unchanged reading at one epoch could still leave incompatible forecasts. The independently controlled family evaluation remains **NOT_RUN**. [Release proof](experiments/distinction_011e/THEOREM.md) · [Frozen handoff](experiments/distinction_011e/CUSTODY.md)
 
 [012A · Improve concept discovery with discovered identities](experiments/distinction_012a/README.md) learned device-specific equations and certified that skipping redundant word factors always preserves the least executable solution. Against repeated cold search the change repaid its total cost. Shared indexing was cheaper on this workload. [Theorem](experiments/distinction_012a/THEOREM.md)
+
+[012B · Governed evolution of task and meta policies](experiments/distinction_012b/README.md) retained a branching archive and demonstrated eight changed descendant proposals. Fixed-generator search used less reserved work. Three of four policies met the publication condition in a two-key development authority. [External operator handoff](experiments/distinction_012b/GOVERNANCE.md)
 
 ## Replays and proposed work
 

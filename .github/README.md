@@ -2,9 +2,13 @@
 
 VCE studies how a learner can tell that its measurements miss information, construct a measurement that repairs a prediction, and decide whether a learned concept is worth retaining. Each offline experiment publishes the observations, the learning procedure and an independent check of its claims.
 
-[Research guide · all 40 milestones and the independent review](../RESEARCH.md)
+[Research guide · all 41 milestones and the independent review](../RESEARCH.md)
 
-## Latest result · Can a discovered concept improve discovery itself?
+## Latest result · Can the investigator improve the way it proposes changes?
+
+DISTINCTION-012B let a task solver and its proposal generator evolve within a bounded language, drawing on HyperAgents’ branching archive. Changing the generator produced eight different admitted descendants. The fixed-generator control was cheaper on the reserved tasks. A signed authority boundary required separate approval for publication, admitted three of four policies and withheld the fourth. Independent administrative deployment and independent-family CEI remain **NOT_RUN**. [Experiment, source study and operator handoff](../experiments/distinction_012b/README.md)
+
+## Can a discovered concept improve discovery itself?
 
 DISTINCTION-012A learned 25 equations about its own candidate programs and used them to skip 8,296 redundant executions on 144 subsequent requests. An independent exhaustive checker confirmed every shortest solution and exclusion. Learning saved 52,090 charged ticks against repeated semantic search; building a shared catalogue without learning was cheaper overall. [Proof, controls and costs](../experiments/distinction_012a/README.md)
 
