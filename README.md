@@ -1,10 +1,4 @@
-# Verified Concept Evolution (VCE) — Foundational New Language pilot
-
-> **Start with the current VCE project overview:** [.github/README.md](.github/README.md) · [Full verified research index](RESEARCH.md) · [Independent reviewer guide](REVIEWER_GUIDE.md).
->
-> This document preserves the original research pilot and its evidence. For recent concept construction, semantic transfer and bounded self-improvement results, use the current overview and research index above.
-
-## Original New Language research
+# New Language
 
 **Research into finding what a representation cannot distinguish, and developing a more useful language of explanation.**
 
