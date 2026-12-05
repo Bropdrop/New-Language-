@@ -4,7 +4,7 @@ This project publishes deterministic research experiments, mathematical argument
 
 ## Review one central positive claim: 012A
 
-**Claim:** On a finite deterministic six-state device, a learned equality of whole-state program transformations can be oriented into a search filter that does not remove any shortest solution. The experiment measured 8,296 avoided candidate executions and 52,090 net ticks saved against repeated cold semantic search at the declared 144-request horizon. A shared catalogue still won overall.
+**Claim:** On a finite deterministic six-state device, a learned equality of whole-state program transformations can be oriented into a search filter that preserves the first shortest word for every reachable transformation. The experiment measured 8,296 avoided candidate executions and 52,090 net ticks saved against repeated cold semantic search at the declared 144-request horizon. A shared catalogue still won overall.
 
 - [Experiment, results and assumptions](experiments/distinction_012a/README.md)
 - [Proof of contextual substitution and least-word preservation](experiments/distinction_012a/THEOREM.md)
@@ -22,7 +22,7 @@ Try to find a counterexample to the proof's assumptions (for example, hidden sid
 - [Frozen design](experiments/distinction_012c/PROTOCOL.md)
 - Reproduce: `python -m experiments.distinction_012c.replay`
 
-Challenge the comparators, budget equivalence, leakage boundaries and generalization limits. Four known development devices are not four independently custodied research families.
+Challenge the comparators, budget equivalence, leakage boundaries and generalization limits. The twelve trajectories come from three streams on each of four known development devices. In the fresh 012D follow-up, reset found the same useful proposals on the same three of twelve devices and found them sooner in each case. Run `python -m experiments.distinction_012d.replay` to check that comparison and the stronger fixed generator. [012D workload, comparisons and costs](experiments/distinction_012d/README.md)
 
 ## Review transfer uncertainty: 011C
 

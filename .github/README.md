@@ -17,7 +17,9 @@ In **DISTINCTION-012A**, an investigator discovered that two action programs had
 132  ==  03      (equivalent state transformations)
 ```
 
-Because `03` is shorter, it could exclude candidates containing `132` without losing the shortest solutions. Across four development devices, **25 learned identities eliminated 8,296 candidate executions** on 144 later requests. Every shortest solution and bounded exclusion matched an independent exhaustive checker. The learned cold-search implementation saved **52,090 fully charged experimental ticks** against the original cold-search baseline; a shared semantic catalogue was cheaper still.
+Because `03` is shorter, it could exclude candidates containing `132` while preserving the first shortest solution for each reachable transformation. Across four development devices, **25 learned identities eliminated 8,296 candidate executions** on 144 later requests. Every shortest solution and bounded exclusion matched an independent exhaustive checker. The learned cold-search implementation saved **52,090 fully charged experimental ticks** against the original cold-search baseline; a shared semantic catalogue was cheaper still.
+
+Changing the proposal generator itself gave a different result. In **012C**, six of twelve lineages found a second improvement. Resetting just the generator found the same improvement in all six. [Paired intervention and costs](../experiments/distinction_012c/README.md)
 
 [Read the experiment, proof, matched controls and costs](../experiments/distinction_012a/README.md) · [Inspect the substitution theorem](../experiments/distinction_012a/THEOREM.md)
 
@@ -29,18 +31,19 @@ Because `03` is shorter, it could exclude candidates containing `132` without lo
 | Can it refuse concept transfer when meaning is uncertain? | **011C:** 590 correct releases, 154 refusals, **0 incorrect** across 744 finite counterfactual sessions. | [Ambiguity and cheapest resolving queries](../experiments/distinction_011c/README.md) |
 | Can a discovered concept improve subsequent concept discovery? | **012A:** 25 verified program identities preserved shortest solutions and reduced charged cold-search cost. | [Search-preservation theorem](../experiments/distinction_012a/THEOREM.md) |
 | Does an improved proposal generator compound the improvement? | **012C:** **0/12** preregistered paired causal meta-improvement successes. The fixed evolutionary archive was cheaper. | [Negative result and matched resets](../experiments/distinction_012c/README.md) |
+| Does learning to propose several equations at once help? | **012D:** Across twelve fresh devices, carry and reset found the same qualifying policies on the same three devices. Reset found them sooner each time. A fixed generator succeeded on five. | [Frozen workloads, invoices and replay](../experiments/distinction_012d/README.md) |
 | Can protected effects use separately verified authority decisions? | **008E:** VCE and a WolfAlibi-based development profile each governed 256 deployments; production independent administration remains untested. | [Assurance boundary and limitations](../experiments/distinction_008e/ASSURANCE.md) |
 
 **These are distinct experiments, not independent replications by external research teams.** The word *independent* in experiment reports often refers to a separately implemented numerical checker, not organizational independence.
 
 ## Reproduce and challenge the claims
 
-Use a clean checkout and Python 3.11+ for the standard-library experiments below. From the repository root:
+Use a clean checkout and Python 3.12 on Linux with GNU `sha256sum`. Run these commands from the repository root.
 
 ```bash
 python -m experiments.distinction_012a.replay
 python -m experiments.distinction_012c.replay
-python -m experiments.distinction_011c.replay
+python -m experiments.distinction_012d.replay
 ```
 
 Each experiment publishes its own assumptions, frozen protocol, claims, proof or certificate, controls and reproduction commands. Some other experiments require additional pinned dependencies or host capabilities; follow their individual instructions.
@@ -56,6 +59,6 @@ Each experiment publishes its own assumptions, frozen protocol, claims, proof or
 
 ## Explore the research
 
-[Complete milestone index](../RESEARCH.md) · [Early New Language pilot](../README.md) · [Related research and attribution](../experiments/distinction_012b/SOURCES.md) · [Previous detailed project landing page](MILESTONE_OVERVIEW_2026-12-05.md)
+[Complete milestone index](../RESEARCH.md) · [Early New Language pilot](../README.md) · [Related research and attribution](../experiments/distinction_012b/SOURCES.md) · [Detailed overview through 012D](./MILESTONE_OVERVIEW_2026-12-05.md)
 
 **We welcome scientific scrutiny.** The goal is not to count experiments; it is to establish exactly what a learner can construct, what those constructions prove, when transfer is justified, and where the approach fails.
