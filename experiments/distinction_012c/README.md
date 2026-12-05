@@ -31,7 +31,7 @@ The unchanged generator still searches and can improve its solver. Fixed and mut
 
 ## When were the future workloads fixed?
 
-The project committed the actual 144 validation and 288 reserved vectors in all 36 batches, with no within-device overlap, before evaluating a modification. The workload digest is `0a7f3bdbd08fec2bea0850a7152d54914de2ea0e0f3db03180ab5468cd43e1ae`. Then the implementation and tariffs were frozen. All 180 primary and counterfactual session selections were committed before opening reserved scoring. Repeating selection with every reserved vector and reserved digest removed gave byte-identical decisions. [Workload freeze](https://github.com/Bropdrop/VCE/commit/6b55760) · [Method freeze](https://github.com/Bropdrop/VCE/commit/36d08f9) · [Selection freeze](https://github.com/Bropdrop/VCE/commit/94a12a0)
+The project committed the actual 144 validation and 288 reserved vectors in all 36 batches, with no within-device overlap, before evaluating a modification. The workload digest is `0a7f3bdbd08fec2bea0850a7152d54914de2ea0e0f3db03180ab5468cd43e1ae`. The original [protocol bytes](preregistered-protocol.json) remain hashed in the frozen design; the displayed Markdown moves one trailing space into a line break. Then the implementation and tariffs were frozen. All 180 primary and counterfactual session selections were committed before opening reserved scoring. Repeating selection with every reserved vector and reserved digest removed gave byte-identical decisions. [Workload freeze](https://github.com/Bropdrop/VCE/commit/6b55760) · [Method freeze](https://github.com/Bropdrop/VCE/commit/36d08f9) · [Selection freeze](https://github.com/Bropdrop/VCE/commit/94a12a0)
 
 ## Reproduce
 

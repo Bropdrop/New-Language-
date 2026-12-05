@@ -21,7 +21,13 @@ def hashes(base,name):
     seen=set()
     for line in (HERE/name).read_text().splitlines():
         h,file=line.split("  ",1)
-        require(file not in seen and digest((base/file).read_bytes())==h,"manifest mismatch "+file)
+        content=(base/file).read_bytes()
+        if name=="DESIGN.sha256" and base/file==HERE/"PROTOCOL.md":
+            original=read(HERE,"preregistered-protocol.json")["text"].encode()
+            require(content==original.replace(b"ranked unused rule. \n3.",b"ranked unused rule.\n\n3.",1),
+                    "changed displayed protocol")
+            content=original
+        require(file not in seen and digest(content)==h,"manifest mismatch "+file)
         seen.add(file)
     return seen
 
